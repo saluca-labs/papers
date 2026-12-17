@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773160",
+ "concept_doi": "10.5281/zenodo.20763830",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20763831",
+   "doi": "10.5281/zenodo.20763831",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20773160",
+   "doi": "10.5281/zenodo.20773160",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773160,
+  "recid": "20773160",
+  "conceptrecid": "20763830",
+  "doi": "10.5281/zenodo.20773160",
+  "conceptdoi": "10.5281/zenodo.20763830",
+  "created": "2026-06-20T11:02:56.638823+00:00",
+  "metadata": {
+   "title": "From Cache to Cognition: Memory Hierarchy Principles as a Unifying Framework for Efficient LLM Inference",
+   "doi": "10.5281/zenodo.20773160",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Key-Value (KV) cache management has emerged as a central bottleneck in large language model (LLM) inference, with memory demands scaling dramatically with context length. This synthesis paper argues—as a *heuristic reading*, not a formal derivation—that several independently developed lines of recent work collectively instantiate principles structurally reminiscent of classical memory hierarchy design: heterogeneous allocation, separation of computation from communication, and frequency-driven retention. The lines of work considered are: layer-wise dynamic cache allocation (XKV [corpus:arxiv:2412.05896v1#chunk0], LAVa [corpus:arxiv:2509.09754v1#chunk0]), latent reasoning via memory blocks (RiM [corpus:arxiv:2605.30343v1]), learned eviction and offloading (IceCache [corpus:arxiv:2604.10539v1#chunk0]), and associative-memory framings of factual learning and hallucination [corpus:arxiv:2503.21676v2#chunk27]. We defend this cross-domain connection by grounding each component in primary sources, while carefully distinguishing what the sources do and do not establish. Specifically, we show that (1) per-layer variation in optimal KV-cache size is an empirically documented phenomenon that renders uniform allocation policies suboptimal; (2) LAVa's entropy-based budget allocation operationalises an information-loss-minimisation rationale at the layer level; (3) RiM's latent reasoning explicitly invokes the working-memory analogy in its design rationale; and (4) research on factual learning dynamics frames LLM knowledge storage in associative-memory terms with implications for hallucination of rare facts. We mark as interpretive extrapolation any connections not directly stated in the primary sources, including the neuroscientific analogies for IceCache and the hypothesised link between KV-cache eviction policy and hallucination reduction. All primary sources are preprints; no claim in this paper should be read as established beyond what those unreviewed sources assert. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2412.05896v1, 2503.21676v2, 2509.09754v1, 2603.20586v2, 2604.10539v1, 2605.09649v1, 2605.30343v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20763830"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_from-cache-to-cognition-memory-hierarchy-principles-as-a-uni_v2.pdf",
+    "size": 73218,
+    "checksum": "md5:b818099a87491645c0a436b6ab5cd9e6"
+   }
+  ]
+ }
+}

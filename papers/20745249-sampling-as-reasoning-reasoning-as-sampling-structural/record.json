@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745846",
+ "concept_doi": "10.5281/zenodo.20745249",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745250",
+   "doi": "10.5281/zenodo.20745250",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745846",
+   "doi": "10.5281/zenodo.20745846",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745846,
+  "recid": "20745846",
+  "conceptrecid": "20745249",
+  "doi": "10.5281/zenodo.20745846",
+  "conceptdoi": "10.5281/zenodo.20745249",
+  "created": "2026-06-18T11:02:38.274220+00:00",
+  "metadata": {
+   "title": "Sampling as Reasoning, Reasoning as Sampling: Structural Bridges and Their Limits Across Generative Models and Language Reasoning",
+   "doi": "10.5281/zenodo.20745846",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Recent advances in diffusion models, probabilistic inference, and large language model (LLM) reasoning share a recurring observation: the quality of generated outputs depends critically on the structure of the sampling procedure, not only on the underlying model. This synthesis paper identifies and critically examines three structural parallels across these domains as a **heuristic reading** of the primary sources, not as a derivation from a shared formal framework. We carefully delimit where analogies are supported by evidence and where they remain conjecture. First, antithetic sampling in diffusion models—pairing Gaussian noise z with its negation −z—yields strongly negatively correlated outputs across diverse architectures and datasets, constituting a plug-and-play variance reduction technique; we note the structural resemblance to contrastive output generation but find no primary-source evidence extending this principle to LLM reasoning. Second, power-distribution sampling over base LLMs elicits reasoning-like outputs (on benchmarks reported in a single preprint, without formal guarantees) without additional training, bearing a surface resemblance to importance sampling, though formal equivalence is not established. Third, learned inference networks for sequential Monte Carlo reduce variance in importance-weighted estimates over graphical models via amortized proposals, a design principle that shares surface structure with step-proposal policies in chain-of-thought generation, though formal analogy is not established by the sources. Throughout, we document a faithfulness gap in LLM-based formal proof generation that resists resolution by validity-checking alone. We argue these parallels, even when imprecise, motivate concrete falsifiable hypotheses for future experimental work. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745249"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_sampling-as-reasoning-reasoning-as-sampling-structural-bridg_v2.pdf",
+    "size": 74891,
+    "checksum": "md5:b81cb20d9c3b64a77727157a642fe389"
+   }
+  ]
+ }
+}

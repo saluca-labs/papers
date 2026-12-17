@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745805",
+ "concept_doi": "10.5281/zenodo.20738293",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20738294",
+   "doi": "10.5281/zenodo.20738294",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20745805",
+   "doi": "10.5281/zenodo.20745805",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745805,
+  "recid": "20745805",
+  "conceptrecid": "20738293",
+  "doi": "10.5281/zenodo.20745805",
+  "conceptdoi": "10.5281/zenodo.20738293",
+  "created": "2026-06-18T11:01:16.722925+00:00",
+  "metadata": {
+   "title": "From Cache to Cognition: Structural Parallels and Divergences Between KV Cache Memory Management and Working Memory in Large Language Model Inference",
+   "doi": "10.5281/zenodo.20745805",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Key-Value (KV) cache memory management has emerged as a critical bottleneck in large language model (LLM) inference, with cache footprints scaling from approximately 5 GB to 40 GB as sequence length grows from 1×10³ to 8×10³ tokens on LLaMA-3.1-8B at batch size 10 (as reported in a preprint; not peer-reviewed) [corpus:arxiv:2412.05896v1#chunk3]. Recent systems address this through complementary but distinct strategies: layer-wise heterogeneous budget allocation (XKV, MEDA), sequence-wise token eviction driven by learned retention scores (MKA, IceCache), and latent working-memory blocks that decouple internal reasoning from autoregressive token generation (RiM). This paper offers a **heuristic reading** — not a formal derivation — of these engineering developments through the lens of cognitive working memory. The shared pressure to selectively retain high-utility state under strict resource constraints provides a useful organising vocabulary, but the parallel is structural and analogical rather than mechanistic or causal. We delineate where the analogy is productive, where it breaks down, and what specific empirical tests would strengthen or falsify each bridge claim. All claims are grounded in cited preprints, which are unreviewed and framed as such throughout. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2503.21676v2, 2605.30343v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20738293"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_from-cache-to-cognition-structural-parallels-and-divergences_v2.pdf",
+    "size": 72770,
+    "checksum": "md5:af9e86a9267df899be7f9f068a19295d"
+   }
+  ]
+ }
+}

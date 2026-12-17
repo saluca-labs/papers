@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/23874601",
+ "concept_doi": "10.5281/zenodo.23874600",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "23874601",
+   "doi": "10.5281/zenodo.23874601",
+   "version": "0.1",
+   "publication_date": "2026-11-02",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 23874601,
+  "recid": "23874601",
+  "conceptrecid": "23874600",
+  "doi": "10.5281/zenodo.23874601",
+  "conceptdoi": "10.5281/zenodo.23874600",
+  "created": "2026-11-07T17:11:02.222052+00:00",
+  "metadata": {
+   "title": "ARTEX and Agentic Offensive Frameworks: A Detection Engineering Analysis of Machine-Speed Intrusion Activity",
+   "doi": "10.5281/zenodo.23874601",
+   "publication_date": "2026-11-02",
+   "description": "<p>Between late August 2026 and October 2026, Google Threat Intelligence Group and Mandiant observed multiple threat actors weaponising open-source, multi-agent pentesting frameworks, principally ARTEX, to conduct highly automated intrusions across the attack lifecycle. ARTEX, originally developed by the GitHub user Autumn-27 and written in Go with an embedded Next.js web console, abstracts the attack lifecycle across six specialised sub-agents that leverage APIs from frontier and open source models to translate high-level tactical goals into actionable machine commands. The intrusions are notable not for novel techniques but for their compressed execution velocity. The underlying mechanics, including compromised credentials, SQL injection, Kerberoasting, DCSync and Pass-the-Hash, remain standard adversary tradecraft. The defensive challenge lies in detecting the execution pattern and velocity rather than the individual techniques. This working paper maps the observable behavioural patterns documented in the source to four Sigma detection rules covering probe file creation, account creation with ArtexProbe naming conventions, rapid webshell deployment via MySQL general log poisoning, and high-volume web directory fuzzing. It also identifies what remains invisible to defenders, including the LLM orchestration layer itself, and notes the limitations of detections built on burst timing when adversaries may soon trade velocity for stealth.</p><p><strong>Working draft 0.1, machine drafted.</strong> Companion detection content is in <a href=\"https://github.com/saluca-labs/detection-content\">saluca-labs/detection-content</a> under Apache-2.0.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca LLC"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "detection engineering",
+    "ai security",
+    "sigma rules",
+    "threat detection",
+    "blue team"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/",
+     "relation": "isDerivedFrom",
+     "resource_type": "publication-report",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://github.com/saluca-labs/detection-content",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "url"
+    }
+   ],
+   "version": "0.1",
+   "resource_type": {
+    "title": "Report",
+    "type": "publication",
+    "subtype": "report"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "23874600"
+      }
+     }
+    ]
+   },
+   "notes": "MACHINE-DRAFTED WORKING PAPER (Saluca edition_detection, on Cristian's Telegram press of the detection choice for https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/). Built from the primary source and a launcher assessment whose quotes were string-checked against it; nothing was reproduced or detonated, no rule has run against real telemetry, and Sigma rules are schema-checked only. It must be read and edited by the named human author before publication. The report text is CC-BY-4.0; the detection content and tooling are Apache-2.0 per the repository LICENSE. Prepared with AI assistance."
+  },
+  "files": [
+   {
+    "filename": "artex-and-friends-enter-agenti-v0.1.pdf",
+    "size": 45042,
+    "checksum": "md5:fa89be7e17b61c1aff3f8a2b02576517"
+   },
+   {
+    "filename": "detection-content-2026-11-artex-and-friends-enter-agenti-source.zip",
+    "size": 1473765,
+    "checksum": "md5:ad6660134a20ab5103684eeb62190eea"
+   },
+   {
+    "filename": "artex-and-friends-enter-agenti-v0.1.md",
+    "size": 28196,
+    "checksum": "md5:b23a490f86bffe000b7b593bc7b65ad5"
+   }
+  ]
+ }
+}

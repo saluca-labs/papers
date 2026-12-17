@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20526006",
+ "concept_doi": "10.5281/zenodo.20525512",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525513",
+   "doi": "10.5281/zenodo.20525513",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20526006",
+   "doi": "10.5281/zenodo.20526006",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20526006,
+  "recid": "20526006",
+  "conceptrecid": "20525512",
+  "doi": "10.5281/zenodo.20526006",
+  "conceptdoi": "10.5281/zenodo.20525512",
+  "created": "2026-06-03T11:09:32.844131+00:00",
+  "metadata": {
+   "title": "Governance Without Grounding: How Information Structure, Identity Continuity, and Noise Correlation Jointly Determine Whether Collective Systems Can Be Trusted and Corrected",
+   "doi": "10.5281/zenodo.20526006",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural problem appears across several recent preprints spanning economics, social physics, and computational governance: collective systems — whether markets, deliberating human groups, hiring pipelines, online communities, or networks of autonomous agents — can arrive at and sustain wrong equilibria, and the mechanisms that are supposed to correct those equilibria often fail in predictable, mechanism-specific ways. This paper offers a heuristic reading (not a derivation) of six to seven findings from the corpus, organised around a shared diagnostic: correction failure is not random but is structured by three interacting properties of the information environment — (1) the correlation structure of errors propagating through a collective, (2) the persistence of identity required for sanction-based feedback to function, and (3) the strategic incentives that determine whether agents share the private signals that could break a wrong consensus. We draw on preprints in econ.TH, physics.soc-ph, and cs.CY. The central thesis is that correction mechanisms — reputation systems, information-sharing platforms, social influence, and content moderation — share a common vulnerability: they are calibrated against independent errors, but real collective errors are correlated, persistent, and strategically reinforced. The primary falsification path is a controlled experiment or natural experiment in which the correlation structure of errors is manipulated while holding the magnitude of individual errors constant, and the rate of collective correction is measured; if correlation structure does not predict correction rate independently of error magnitude, the thesis is overturned. The synthesis is a candidate reading, not a paradigm-level claim. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.09784, 2605.21129, 2605.26703, 2605.27371, 2605.29621, 2605.29749, 2605.30169, 2605.30522, 2605.31072, 2606.02348</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525512"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260603_question_governance-without-grounding-correlated-errors-identity-correction_v2.pdf",
+    "size": 70432,
+    "checksum": "md5:7e8d5868c0577e79a761b689015552bd"
+   }
+  ]
+ }
+}

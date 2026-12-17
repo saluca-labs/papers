@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20526004",
+ "concept_doi": "10.5281/zenodo.20525506",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525507",
+   "doi": "10.5281/zenodo.20525507",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20526004",
+   "doi": "10.5281/zenodo.20526004",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20526004,
+  "recid": "20526004",
+  "conceptrecid": "20525506",
+  "doi": "10.5281/zenodo.20526004",
+  "conceptdoi": "10.5281/zenodo.20525506",
+  "created": "2026-06-03T11:09:23.346432+00:00",
+  "metadata": {
+   "title": "Classifying Stacks, Principal Bundles, and the Geometry of Internal Structure: A Synthesis of Recent Advances in Localic, Operadic, and Categorical Classification",
+   "doi": "10.5281/zenodo.20526004",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern appears across several recent preprints in category theory, algebraic topology, and quantum algebra: the problem of *classifying* a family of mathematical objects—bundles, representations, algebras, or logical theories—by constructing a universal or classifying object that parameterizes the entire family, together with a *coherence* or *rigidity* result establishing that the classification is essentially unique or that the classifying object carries a canonical structure. This paper synthesizes five to seven specific findings from the recent arXiv corpus (primary categories math.CT, math.AT, math.QA, math.LO) into a candidate reading of this pattern as a *structural mechanism*: the interplay between **internal categorical structure**, **principal bundle data**, and **coherence constraints** that together determine when a moduli problem admits a classifying object with controlled geometry. The thesis is presented as a heuristic reading, not a derivation from a single formalism, because the sources span distinct technical frameworks. The synthesis identifies four specific sub-claims: (1) localic categories classify bundles with logical structure via a lax-geometric stack condition [corpus:arxiv:2606.02025]; (2) Frobenius algebra structure in monoidal 2-categories provides the coherence mechanism for promoting object-level duals to bimodule-level duals [corpus:arxiv:2606.02046]; (3) operadic models for mapping class groups classify Galois actions on higher-genus surfaces through a presentation theorem [corpus:arxiv:2606.01466]; (4) the projective equivalence of Knizhnik-Zamolodchikov and Hitchin connections classifies flat structures on conformal blocks bundles [corpus:arxiv:2605.20097]; and (5) the modular invariance of quasi-lisse vertex algebras produces a classification of conformal block dimensions [corpus:arxiv:2605.29921]. Falsification paths for each sub-claim are made concrete. The principal limitation is that all sources are read at abstract level only, and the proposed unifying mechanism—lax-geometric stack structure as a common substrate—is a candidate analogy operating at the level of shared structural vocabulary (classifying object, coherence condition, rigidity), not a proved theorem and not a claim of mechanistic equivalence across domains. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.20097, 2605.20407, 2605.22071, 2605.26972, 2605.27244, 2605.29921, 2605.30262, 2606.01466, 2606.02025, 2606.02046</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525506"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260603_mister-terrific_classifying-stacks-bundles-coherence-internal-structure_v2.pdf",
+    "size": 82832,
+    "checksum": "md5:2a11ed1f5d45e86c3e12f955e432474f"
+   }
+  ]
+ }
+}

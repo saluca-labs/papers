@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981499",
+ "concept_doi": "10.5281/zenodo.20525500",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525501",
+   "doi": "10.5281/zenodo.20525501",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20525999",
+   "doi": "10.5281/zenodo.20525999",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  },
+  {
+   "recid": "22981499",
+   "doi": "10.5281/zenodo.22981499",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981499,
+  "recid": "22981499",
+  "conceptrecid": "20525500",
+  "doi": "10.5281/zenodo.22981499",
+  "conceptdoi": "10.5281/zenodo.20525500",
+  "created": "2026-09-26T21:08:43.264891+00:00",
+  "metadata": {
+   "title": "Representation Before Action: How Dynamics-Aware Perception, Tactile Grounding, and Instruction Granularity Define the Upstream Bottleneck in Robot Generalization",
+   "doi": "10.5281/zenodo.22981499",
+   "publication_date": "2026-09-26",
+   "description": "<p>This version corrects one citation error found by an automated check and confirmed by hand: PhySwarm, a paper listed among those considered and excluded, was cited under the identifier 2605.01597, which belongs to an unrelated paper; the correct identifier is <a href=\"https://arxiv.org/abs/2606.01597\">arXiv:2606.01597</a>. No claim of the synthesis changes. Dashes were also normalised and labels referring to an internal review rubric removed. This version has not had a full claim-by-claim audit.</p>\n<p>A persistent structural pattern across recent robotics preprints is that generalization failures in robot learning are predominantly <em>upstream</em> failures, they originate in how the robot represents the world before any action is computed, not in the action-selection mechanism itself. This paper synthesizes five to seven findings from recent cs.RO and cs.HC preprints to argue that three complementary upstream bottlenecks, dynamics-aware visual representation, physics-grounded tactile encoding, and fine-grained language supervision, each independently constrain downstream policy generalization, and that addressing any one in isolation yields bounded gains. This is offered as a <strong>heuristic reading</strong>, not a formal derivation: the three bottlenecks share a structural pattern (richer upstream signal → more decodable downstream behavior) but are not unified by a single formalism, and the analogies drawn across modalities are structural rather than mechanistic.</p>\n<p>The corpus spans cs.RO and cs.HC preprints from May-June 2026, with supporting evidence from eess.SY on sample complexity. Key falsifiable claims include: (1) dynamics-aware visual encoders trained on image-language-3D flow triplets outperform static encoders by up to +22.5% in out-of-distribution manipulation scenarios, but only under the simulation and limited real-world conditions reported in the abstract <a href=\"https://arxiv.org/abs/2605.30350\">arXiv:2605.30350</a>; (2) Center-of-Pressure tactile representations achieve zero-shot sim-to-real transfer on contact-rich tasks where coarse binary-contact baselines fail, evaluated on two tasks with a single multi-fingered hand platform <a href=\"https://arxiv.org/abs/2605.28812\">arXiv:2605.28812</a>; (3) fine-grained instruction supervision follows an inverted-U mixing curve, peaking at FG:Raw = 1:2 to 1:1 and reaching 86.8% success in simulation only <a href=\"https://arxiv.org/abs/2605.27284\">arXiv:2605.27284</a>; (4) embodied VR feedback reshapes neural representations to yield r = 0.762 motor-imagery decoding correlation versus r = 0.672 for screen feedback, with improvements of 8.9-13.0% across movement dimensions, in a ten-participant human BCI study <a href=\"https://arxiv.org/abs/2605.29677\">arXiv:2605.29677</a>. The primary falsification path is: train matched policies on identical downstream tasks with and without each upstream enrichment, controlling for policy architecture and data volume, and test whether gains persist under held-out embodiment transfer.</p>\n<p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-03, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525500"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_representation-before-action-how-dynamics-aware-perception-tactile_v3.pdf",
+    "size": 72748,
+    "checksum": "md5:bf19fec32821307bc8de5b2ac323f7f0"
+   }
+  ]
+ }
+}

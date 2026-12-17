@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520122",
+ "concept_doi": "10.5281/zenodo.20519747",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519748",
+   "doi": "10.5281/zenodo.20519748",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520122",
+   "doi": "10.5281/zenodo.20520122",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520122,
+  "recid": "20520122",
+  "conceptrecid": "20519747",
+  "doi": "10.5281/zenodo.20520122",
+  "conceptdoi": "10.5281/zenodo.20519747",
+  "created": "2026-06-03T04:09:48.366418+00:00",
+  "metadata": {
+   "title": "Architecture-Matched Monitoring and the Representation Gap: Why VLA Failure Signatures, Perception Encoding, and Safety Certification Must Be Co-Designed",
+   "doi": "10.5281/zenodo.20520122",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Vision-Language-Action (VLA) models are increasingly deployed as the cognitive core of physical robots, yet their failure modes, perceptual representations, and runtime safety mechanisms are almost universally designed and evaluated in isolation. This paper synthesises five to seven specific findings from recent robotics, human-computer interaction, and systems-control preprints to argue a single defensible thesis: **the gap between a VLA's internal representational structure and the monitoring or certification apparatus placed around it is itself a primary source of deployment fragility — not a secondary concern to be patched post hoc.** We advance this thesis as a heuristic reading of the evidence, not a formal derivation; the cited findings are consistent with the thesis but do not uniquely entail it. We draw on empirical evidence that VLA architectures produce architecture-specific failure signatures at the motor-command level [corpus:arxiv:2605.28726], that visual encoders trained without dynamics awareness leave motion understanding to downstream policies that then fail under distribution shift [corpus:arxiv:2605.30350], that fine-grained language supervision reshapes policy behaviour in ways coarse goal-level data cannot [corpus:arxiv:2605.27284], that belief-space safety filters require explicit conformal-prediction certification to handle inference error [corpus:arxiv:2606.02562], and that world-task factorisation provides a principled structural decomposition that could — subject to hardware validation — align these concerns [corpus:arxiv:2606.02027]. Secondary evidence from swarm fault-tolerance [corpus:arxiv:2606.01970] and in-flight reinforcement learning [corpus:arxiv:2606.01478] is used narrowly to bound the latency budget available to any monitoring approach; the structural analogy between those multi-agent contexts and single-robot VLA deployment is argued explicitly in the Discussion rather than assumed. The falsification path is concrete: if architecture-matched monitors do not outperform generic monitors on held-out hardware trials, or if dynamics-aware encoders do not reduce out-of-distribution failure rates beyond what coarse encoders achieve with domain randomisation, the co-design thesis collapses to a restatement of the obvious. We close by identifying the structural conditions under which co-design is tractable and where it currently is not. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27284, 2605.28726, 2605.29677, 2605.30326, 2605.30350, 2606.01478, 2606.01597, 2606.01970, 2606.02027, 2606.02562</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519747"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260602_cyborg_vla-architecture-matched-monitoring-representation-safety-codesign_v2.pdf",
+    "size": 72754,
+    "checksum": "md5:db4d99b1c1fa72c39fde06b890c01257"
+   }
+  ]
+ }
+}

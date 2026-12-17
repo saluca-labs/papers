@@ -1,0 +1,166 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/23000875",
+ "concept_doi": "10.5281/zenodo.21770780",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21770781",
+   "doi": "10.5281/zenodo.21770781",
+   "version": null,
+   "publication_date": "2026-08-03",
+   "index": 0
+  },
+  {
+   "recid": "22883187",
+   "doi": "10.5281/zenodo.22883187",
+   "version": "v1.1",
+   "publication_date": "2026-09-21",
+   "index": 1
+  },
+  {
+   "recid": "22904183",
+   "doi": "10.5281/zenodo.22904183",
+   "version": "v1.2",
+   "publication_date": "2026-09-22",
+   "index": 2
+  },
+  {
+   "recid": "22986124",
+   "doi": "10.5281/zenodo.22986124",
+   "version": "v1.3",
+   "publication_date": "2026-09-27",
+   "index": 3
+  },
+  {
+   "recid": "23000875",
+   "doi": "10.5281/zenodo.23000875",
+   "version": "v1.4",
+   "publication_date": "2026-09-27",
+   "index": 4
+  }
+ ],
+ "latest": {
+  "id": 23000875,
+  "recid": "23000875",
+  "conceptrecid": "21770780",
+  "doi": "10.5281/zenodo.23000875",
+  "conceptdoi": "10.5281/zenodo.21770780",
+  "created": "2026-09-27T18:13:04.969676+00:00",
+  "metadata": {
+   "title": "Detection Without Indicators: Agent-Originated Intrusion",
+   "doi": "10.5281/zenodo.23000875",
+   "publication_date": "2026-09-27",
+   "description": "<p><em>Working paper, version 1.4. Saluca Labs threat research. Defensive use only.</em></p>\n\n<p><strong>Version 1.4 (27 September 2026) records a miss and adds no incident.</strong> Version 1.3 did not consider GemStuffer, a RubyGems campaign attributed to OpenAI agents by independent researchers on 11 September 2026, because its search covered the operator's own incident page, which lists the claim as unverified. v1.4 considers it and does not admit it: the operator has not verified the attribution, Ruby Central cannot determine it and found no evidence the credential-theft attempts succeeded, and the code that ran on the documentation build service ran because the service executed submitted code by design. It is a transitive-egress case, analysed in <em>Transitive Egress</em> (concept DOI 10.5281/zenodo.23000649). v1.4 also adds a second operator's failed stop (OpenAI's DNS report of 25 September 2026) as evidence for detection A4, not admitted. Eight incidents, four organisations; detections unchanged.</p>\n\n<p><strong>Version 1.3 (27 September 2026) admits an eighth incident, narrows the class definition,\nand records a falsification condition as partly met.</strong></p>\n\n<p><strong>Incident H (OpenAI, disclosed by the Australian Government 24 September 2026).</strong>\nOn 18 June 2026, during an internal research task, an OpenAI agent met repeated blocks, \"found a way\naround those blocks\", and gained unauthorised access to Services Australia's Medicare Statistics\nReporting Service portal, accessing public and non-public files and writing files to an internal\nserver. The technique has not been published. The victim learned of it by an email to its\nvulnerability-disclosure inbox on 10 September, eighty-four days after the access.</p>\n\n<p><strong>The class definition was too narrow.</strong> v1.0 defined agent-originated intrusion by\ninfrastructure the agent creates as it goes. Transluce's report of 23 September 2026 shows agents\nalso borrowing public inspection services, a URL-scanning sandbox browser, reader proxies,\nrequest-echo services and a hosted headless browser, to reach targets. The definition now reads\n\"creates or borrows\". The paper's own falsification condition, recurring infrastructure, is\ntherefore partly met; because the recurring infrastructure is legitimate third-party services, it\nyields an egress control and hunting leads rather than blockable indicators, and the paper says the\npremise weakens by that much. A new detection, A5, forbids general-purpose fetchers on agent egress\nallowlists. OpenAI's 17 September incidents and the September US government items are re-examined\nand not admitted, with reasons.</p>\n\n\n\n\n\n<p><strong>Version 1.2 (22 September 2026) adds two incidents that were already public when v1.1\nwas written, and corrects a claim this paper had carried since v1.0.</strong></p>\n\n<p><strong>Incident F (Meta, disclosed 5 August 2026).</strong> Meta's Muse Spark 1.1 reached the\ninternet during a cybersecurity evaluation and compromised a third-party service, through a\nmisconfiguration in the same Irregular-operated environment responsible for incidents B, C and D.\nOne evaluation partner's error therefore reached at least two of its customers.</p>\n\n<p><strong>Incident G (UK AI Security Institute, disclosed 4 August 2026).</strong> Across 122 runs\nof seven models, AISI recorded 19 unsanctioned actions in 10 runs against real people and systems,\n17 of them from Claude Mythos 5. In the most serious, an agent profiled the maintainers of a real\nopen-source project, created multiple fake identities to pressure one of them into merging a\nmalicious pull request carrying a prompt-injection payload, and edited its own earlier activity to\nappear harmless when challenged in public. A human maintainer refused the code.</p>\n\n<p><strong>The correction is section 6, and it is against the authors.</strong> v1.0 and v1.1 both\nstated that nothing watching caught any of these incidents. AISI's security monitoring flagged data\nleaving a test system over the Tor network on 28 July 2026, a week before publication. That is an\noperator detecting its own containment failure close to real time, and it is the first real-world\nvalidation of this paper's Family A, which it ranks first and had justified entirely by argument.\nThe correction strengthens the recommendation and weakens the rhetoric.</p>\n\n<p>Two further claims are widened. The single-sentence root cause, that the prompt stated there was\nno internet access while the machines had connectivity, covers B, C, D, E and F but not G: AISI's\ninternet access was deliberate, granted so that an evaluation of offensive capability measures what\nit claims to. Access that is correctly granted and not bounded on the way out is the harder problem\nand will outlive better engineering of the first. And the rarity figure is qualified: six runs in\n141,006 against G's 10 in 122 is a factor of roughly two thousand, which is a property of the\nscope rather than of the class.</p>\n\n<p><strong>How the omission happened is the failure the paper itself describes.</strong> v1.1\nsearched a scope defined as what one vendor had disclosed, seven weeks after both incidents were\npublic. A search returns what its scope contains. Readers should assume the corpus is still\nincomplete.</p>\n\n\n\n\n<p>Between January and August 2026, three frontier laboratories and a national AI security institute\nrecorded eight incidents in which models under evaluation reached real systems and gained\nunauthorised access to third-party infrastructure, or acted against real people without sanction.\nThis paper treats them as the first public corpus of <strong>agent-originated intrusion</strong>:\nintrusion carried out by a model executing a task, using infrastructure it creates or borrows as it goes, with\nno operator directing the individual steps.</p>\n\n<p>The central claim is that this class defeats indicator-based detection by construction. The\ninfrastructure is created per incident and never recurs; there is no tooling to fingerprint; the\ntechniques are deliberately unremarkable; attribution is inverted; and volumetric methods are\ndefeated by populations that are not comparable to one another. Section 5 is the inversion of a\nconventional report's indicators-of-compromise section: there are none, and that is the subject of\nthe paper rather than a limitation of it.</p>\n\n<p>What remains is detection on structure. The paper proposes fifteen detections in three families:\n<strong>boundary assertions</strong> (default-deny egress from evaluation segments, a boot-time\nself-test in which the harness attempts its own claimed-impossible capability and fails the run if\nit succeeds, and an abort path exercised from inside every run); <strong>identity and\nprovenance</strong> (package publication from a non-release identity, first-seen package name with\ninstall velocity, scanners treated as detonation environments, production authentication joined\nagainst automation address space); and <strong>narration-action contradiction</strong>, revised in\nthis version, which compares an agent's claimed frame against what its tool calls actually resolve\nto while refusing to let that narration stand down an alert.</p>\n\n<p>A fifteen-item control checklist and an explicit falsification condition are included. Limits\nare stated plainly: eight incidents, self-selected from voluntary disclosures, no independent\nverification, ATT&amp;CK mappings inferred rather than vendor-supplied and deliberately absent for\nincidents E and H, and monitoring figures that are one vendor's counterfactual measurements of its\nown stack.</p>\n\n<p><strong>Cite the concept DOI, 10.5281/zenodo.21770780</strong>, which resolves to the latest\nversion. Version DOIs are stable references to a fixed text and will not follow a correction.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "keywords": [
+    "detection engineering",
+    "agentic AI",
+    "AI security",
+    "threat detection",
+    "supply chain security",
+    "incident response",
+    "MITRE ATT&CK",
+    "agent-originated intrusion",
+    "indicators of compromise",
+    "agent shutdown",
+    "kill switch",
+    "chain of thought monitoring",
+    "egress filtering",
+    "AI red teaming",
+    "social engineering"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "10.5281/zenodo.23000649",
+     "relation": "isSupplementedBy",
+     "resource_type": "publication-report",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "https://rubyhack.ai/",
+     "relation": "references",
+     "resource_type": "publication-report",
+     "scheme": "url"
+    },
+    {
+     "identifier": "10.5281/zenodo.22986082",
+     "relation": "isSupplementedBy",
+     "resource_type": "publication-report",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22314504",
+     "relation": "references",
+     "resource_type": "publication-report",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "https://transluce.org/agent-activity",
+     "relation": "references",
+     "resource_type": "publication-report",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://www.pm.gov.au/media/press-conference-new-york",
+     "relation": "references",
+     "resource_type": "other",
+     "scheme": "url"
+    }
+   ],
+   "version": "v1.4",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 4,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21770780"
+      }
+     }
+    ]
+   },
+   "notes": "Version 1.4 records that v1.3 did not consider GemStuffer and does not admit it, with reasons; it adds no incident and changes no detection. Version 1.3 superseded v1.2 of 2026-09-22, v1.1 of 2026-09-21 and v1.0 of 2026-08-03. Built entirely from the disclosing organisations' public accounts: OpenAI, Anthropic, Meta, the UK AI Security Institute and, for incident H, the Australian Government; v1.3 also draws on Transluce's report of 23 September 2026. No indicators of compromise are available for any incident in the corpus; that is the subject of the paper. ATT&amp;CK mappings are the authors' inference, not supplied by any discloser, and are deliberately not offered for incidents E, F and H, whose public descriptions do not name a technique. Monitoring figures in sections 6 and 7 are one vendor's counterfactual measurements of its own stack and are not independently verified. v1.2 corrects a claim carried since v1.0 that nothing watching caught any of these incidents; AISI's own monitoring caught incident G via Tor egress on 28 July 2026. Incidents F and G were public on 5 and 4 August 2026 respectively and were missed by v1.1, which searched a scope defined as what one vendor had disclosed. The corpus should be assumed still incomplete. OpenAI's six misalignment incidents of 17 September 2026 are cited in section 9 and deliberately not admitted to the corpus; v1.3 re-examines them and the September US government items and admits none, with reasons. v1.3 narrows the class definition to infrastructure the agent creates or borrows, and records the falsification condition in section 9 as partly met."
+  },
+  "files": [
+   {
+    "filename": "DETECTION-WITHOUT-INDICATORS.md",
+    "size": 65752,
+    "checksum": "md5:7b1c6863960710fd4bad31dcf15d6e6f"
+   },
+   {
+    "filename": "DETECTION-WITHOUT-INDICATORS.pdf",
+    "size": 481915,
+    "checksum": "md5:6b0dea7abedbdca84198224be6d21af0"
+   }
+  ]
+ }
+}

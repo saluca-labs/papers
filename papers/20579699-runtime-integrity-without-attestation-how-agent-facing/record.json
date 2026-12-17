@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981342",
+ "concept_doi": "10.5281/zenodo.20579699",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20579700",
+   "doi": "10.5281/zenodo.20579700",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 0
+  },
+  {
+   "recid": "20579975",
+   "doi": "10.5281/zenodo.20579975",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 1
+  },
+  {
+   "recid": "22981342",
+   "doi": "10.5281/zenodo.22981342",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981342,
+  "recid": "22981342",
+  "conceptrecid": "20579699",
+  "doi": "10.5281/zenodo.22981342",
+  "conceptdoi": "10.5281/zenodo.20579699",
+  "created": "2026-09-26T20:57:21.816048+00:00",
+  "metadata": {
+   "title": "Runtime Integrity Without Attestation: How Agent-Facing Tool Surfaces, Speculative Dispatch, and Memory Poisoning Converge on a Shared Execution-Layer Threat Model",
+   "doi": "10.5281/zenodo.22981342",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>Version 3 (2026-09-26).</strong> Version 3 corrects errors found by an independent audit of version 2 and by a second review of the corrected draft. (1) The ClawTrojan/DASGuard work (95.5% attack success rate) was cited as <a href=\"https://arxiv.org/abs/2605.30998\">arXiv:2605.30998</a>, which is an unrelated paper on x402 payments. The correct source is <a href=\"https://arxiv.org/abs/2605.31042\">arXiv:2605.31042</a> (Tan et al.). All citations, including this record's list of cited preprints, have been corrected; the figures were accurate to the correct paper. (2) An unfounded remark that \"GPT-5.4\" was an unverifiable internal label has been removed. (3) The Recuse Signal result is updated to the current v4 of <a href=\"https://arxiv.org/abs/2606.06460\">arXiv:2606.06460</a>. Recusal at the access door is model-dependent, ranging from 100% down to 55-75%, and a mid-task in-band halt is weaker. The v1 figure of 100% recusal is superseded. (4) Overstated readings of the ClawTrojan and MemPoison abstracts have been corrected. The claim that agents hold \"OAuth tokens\" is replaced with what <a href=\"https://arxiv.org/abs/2606.06460\">arXiv:2606.06460</a> supports (real credentials used over SSH). The SCHEME monitoring figure is given as 100% (Gemini) and 81% (Codex) rather than \"near-100%\". (5) Two cross-paper generalizations are narrowed. The first is that all six attack surfaces exploit temporal decoupling of authorization and execution, which no source states in those terms and which is now presented as this synthesis's reading. The second is that all succeed against correctly aligned agents, and SCHEME is flagged as a poor fit for the attacker model. The thesis is unchanged. The file has a neutral name, and the full list of corrections is at the top of the PDF.</p><p>Version 2 was revised in response to an external structural review and an automated critique pass; its change log is kept as the \"Response to Review\" appendix in the PDF.</p><p>Autonomous LLM agents have moved from sandboxed demos into production infrastructure: they hold live credentials, invoke real APIs, write to persistent memory, and execute multi-step workflows without a human in the loop. This paper argues that a structurally coherent threat class has emerged at the <strong>execution layer</strong> (the runtime surface between an agent's reasoning process and the external environment it acts upon) that is distinct from the prompt-injection and jailbreak threats that dominate the safety literature. We synthesize seven findings from recent cs.CR preprints (six attack surfaces and one cooperative contrast case; a supporting monitoring paper is discussed in an addendum) to support a single thesis: <strong>execution-layer attacks succeed not by defeating safety alignment but by exploiting the gap between what an agent is authorized to do and what the runtime environment can verify it is actually doing</strong>. The attacker model throughout is a capability-constrained adversary who controls some portion of the environment the agent reads from or writes to (a third-party script, a tool-registration endpoint, a RAG routing profile, a skill file, a memory pipeline) but does not need to compromise the model weights, the system prompt, or the user. Sources span cooperative governance signals <a href=\"https://arxiv.org/abs/2606.06460\">arXiv:2606.06460</a>, tool-surface poisoning <a href=\"https://arxiv.org/abs/2606.06387\">arXiv:2606.06387</a>, speculative-dispatch privacy <a href=\"https://arxiv.org/abs/2606.02483\">arXiv:2606.02483</a>, multi-step trojan persistence <a href=\"https://arxiv.org/abs/2605.31042\">arXiv:2605.31042</a>, memory poisoning via dialogue <a href=\"https://arxiv.org/abs/2605.29960\">arXiv:2605.29960</a>, coordinated multi-agent sabotage <a href=\"https://arxiv.org/abs/2605.29178\">arXiv:2605.29178</a>, and federated RAG routing hijacking <a href=\"https://arxiv.org/abs/2605.28112\">arXiv:2605.28112</a>. The falsification path for the central thesis is concrete: if any of these attacks can be neutralized by a purely model-level intervention, safety fine-tuning, RLHF, or constitutional AI, without runtime changes, the execution-layer framing is wrong. The abstracts reviewed do not support that conclusion; we argue the evidence points the other direction. <strong>This is a heuristic reading across independently motivated papers, not a derivation from a shared formal structure; the convergence identified is interpretive, not mathematical.</strong></p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-07, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>Cited arXiv preprints:</strong> <a href=\"https://arxiv.org/abs/2605.28112\">arXiv:2605.28112</a>, <a href=\"https://arxiv.org/abs/2605.29178\">arXiv:2605.29178</a>, <a href=\"https://arxiv.org/abs/2605.29960\">arXiv:2605.29960</a>, <a href=\"https://arxiv.org/abs/2605.31042\">arXiv:2605.31042</a> (corrected in v3; v2 listed 2605.30998 in error), <a href=\"https://arxiv.org/abs/2605.31593\">arXiv:2605.31593</a>, <a href=\"https://arxiv.org/abs/2606.02483\">arXiv:2606.02483</a>, <a href=\"https://arxiv.org/abs/2606.06387\">arXiv:2606.06387</a>, <a href=\"https://arxiv.org/abs/2606.06460\">arXiv:2606.06460</a></p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20579699"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "saluca-runtime-integrity-v3.pdf",
+    "size": 76785,
+    "checksum": "md5:d7cbfe71947d16c5a2034fd2769cf1ee"
+   }
+  ]
+ }
+}

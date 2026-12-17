@@ -1,0 +1,16 @@
+# papers
+
+> A verified mirror of the papers, preprints and reports Saluca Labs has published on Zenodo (community "saluca"): one folder per work under papers/, each with a README (abstract, version history, corrections, related code), CITATION.cff citing the concept DOI, record.json (Zenodo's metadata, verbatim) and, where the licence allows, the files exactly as published. Tooling Apache-2.0; each work's files keep its Zenodo licence, declared by path in REUSE.toml.
+
+Cite a work by its concept DOI, never a version DOI. Withdrawn, corrected and revised works are marked in the index and at the top of their README. The mirror is rebuilt from Zenodo's public API by tools/sync_zenodo.py, which only reads (anonymous GET) and verifies every file against Zenodo's md5. Commands: `python tools/sync_zenodo.py plan` (dry run) and `python tools/sync_zenodo.py apply` (download, verify, rewrite), each with `--repo` and `--receipt`. Exit codes: 0 done, 1 error, 2 refused (nothing written).
+
+## Start here
+
+- [README](https://github.com/saluca-labs/papers/blob/main/README.md): status, how to cite, usage, the index of every work
+- [AGENTS.md](https://github.com/saluca-labs/papers/blob/main/AGENTS.md): orientation for agents
+- [index.json](https://raw.githubusercontent.com/saluca-labs/papers/main/index.json): every work, machine-readable: concept DOI, status, versions, licence, files and md5
+
+## Code
+
+- [tools/sync_zenodo.py](https://raw.githubusercontent.com/saluca-labs/papers/main/tools/sync_zenodo.py): the sync, stdlib only
+- [tests/test_sync_zenodo.py](https://raw.githubusercontent.com/saluca-labs/papers/main/tests/test_sync_zenodo.py): offline tests

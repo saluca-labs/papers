@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745849",
+ "concept_doi": "10.5281/zenodo.20745544",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745545",
+   "doi": "10.5281/zenodo.20745545",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745849",
+   "doi": "10.5281/zenodo.20745849",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745849,
+  "recid": "20745849",
+  "conceptrecid": "20745544",
+  "doi": "10.5281/zenodo.20745849",
+  "conceptdoi": "10.5281/zenodo.20745544",
+  "created": "2026-06-18T11:02:42.986931+00:00",
+  "metadata": {
+   "title": "Verification Without Ground Truth: How Oracle Weakness, Post-Hoc Selection Failure, Behavioral Fingerprinting, and Structural Monitoring Jointly Expose a Candidate Framework for Agent Output Trustworthiness",
+   "doi": "10.5281/zenodo.20745849",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring pattern across recent software engineering and programming-language research is that verification signals for AI-generated code and agent behavior are systematically weaker than they appear. This paper synthesizes six findings from the cs.SE and cs.PL corpus to argue — as a heuristic reading, not a derivation — that agent output trustworthiness faces a structural measurement problem: the instruments used to assess correctness (test oracle presence, post-hoc selection operators, benchmark pass rates, merge-rate proxies, and structural monitors) each suffer from a distinct failure mode that, taken together, constitute a layered gap between observed signal and actual verification strength. The specific findings are: (1) 80.2% of agent-authored test patches contain weak or no explicit oracle signals, so test-file presence substantially overestimates verification [corpus:arxiv:2606.18168]; (2) under a leakage-free, matched-compute protocol, 26 post-hoc selection and repair operators fail to improve over Best-of-N on held-out accuracy, due to a coverage wall, a capability scissors, and a near-empty consensus trap [corpus:arxiv:2606.16999]; (3) coding agents are identifiable by behavioral fingerprints at 85.7% accuracy, and distilled model pairs show Jensen-Shannon divergence of ~0.25 — half the distance between unrelated pairs — suggesting (as an inference from the JSD finding, not a directly reported result) that benchmark scores may conflate procedural diversity with capability [corpus:arxiv:2606.16988]; (4) structural defects in agentic systems mask task-level error signals, making task-level monitoring unreliable until integration defects are resolved, based on Stage 1 synthetic-testbed evidence [corpus:arxiv:2606.02494]; (5) a self-evolving agent framework (Socratic-SWE) reaches 50.40% on SWE-bench Verified by reusing failure traces, demonstrating that the failure signal itself is a tractable training substrate [corpus:arxiv:2606.07412]; and (6) agent harness flaws — not model capability — are often the proximate cause of trajectory failures, and trace-guided repair of harness layers yields benchmark gains over initial harnesses on multiple held-out benchmarks [corpus:arxiv:2606.06324]. The falsification path for the central thesis is concrete: construct a benchmark where oracle strength, post-hoc operator type, agent behavioral fingerprint, and structural monitor scope are all independently varied and crossed; if agent accuracy is orthogonal to oracle strength and operator type after controlling for fingerprint, the layered-gap thesis is wrong. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29490, 2606.01490, 2606.02442, 2606.02494, 2606.06324, 2606.07314, 2606.07412, 2606.09686, 2606.16988, 2606.16999, 2606.18168</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745544"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_speedy_verification-signal-weakness-agent-code-trustworthiness_v2.pdf",
+    "size": 70032,
+    "checksum": "md5:799ee5d114fde3b9a0ed1c8299db13ff"
+   }
+  ]
+ }
+}

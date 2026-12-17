@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20609605",
+ "concept_doi": "10.5281/zenodo.20608595",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20608596",
+   "doi": "10.5281/zenodo.20608596",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 0
+  },
+  {
+   "recid": "20609605",
+   "doi": "10.5281/zenodo.20609605",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20609605,
+  "recid": "20609605",
+  "conceptrecid": "20608595",
+  "doi": "10.5281/zenodo.20609605",
+  "conceptdoi": "10.5281/zenodo.20608595",
+  "created": "2026-06-09T11:09:46.866420+00:00",
+  "metadata": {
+   "title": "When Information Structures Fail Collective Judgment: Correlated Noise, Strategic Opacity, Monoculture Lock-In, and Identity Dissolution as a Candidate Framework for Systemic Epistemic Risk",
+   "doi": "10.5281/zenodo.20609605",
+   "publication_date": "2026-06-09",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Across market design, social epistemology, algorithmic governance, and agent-based trust systems, a structural pattern recurs: the mechanisms societies build to aggregate and share information can, under specific conditions, systematically corrupt the epistemic quality of collective decisions rather than improve it. This paper synthesises five recent arXiv preprints spanning physics.soc-ph, econ.TH, and cs.CY to articulate a candidate framework we call **systemic epistemic risk** — the hypothesis that correlated error, strategic information withholding, monoculture lock-in, and identity dissolution are not independent pathologies but share a common generative structure: *the aggregation channel itself introduces or amplifies correlation in the signals that agents ultimately act on, while the governance mechanisms designed to correct errors presuppose properties (independence, persistent identity, incentive-sensitivity) that the channel violates.* This is a **heuristic reading, not a derivation**. The corpus sources do not share a formal structure; we argue the analogy by naming specific mechanisms in each domain and showing how they map onto the shared structure. The cross-domain bridges are argued by mechanism, not by vocabulary alone, and each remains defeasible. Primary categories covered: econ.TH (market mechanism efficiency, privacy-preserving information sharing, calibration under proper scoring rules), physics.soc-ph (collective noise experiments, online hate propagation, political polarisation), and cs.CY (algorithmic monoculture in hiring, AI agent identity and reputation). The falsification path is concrete: if empirical work showed that de-correlating the aggregation channel — either by randomising vendor assignment in hiring, by switching from production-noise to comprehension-noise architectures in social platforms, or by enforcing modular identity partitioning in agentic systems — does *not* reduce systematic error rates, the shared-structure claim would be substantially weakened. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.09784, 2605.21129, 2605.25192, 2605.27371, 2605.29621, 2605.29749, 2605.30169, 2605.30522, 2605.31072, 2606.02348</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20608595"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260609_question_channel-correlation-systemic-epistemic-risk-aggregation-failures_v2.pdf",
+    "size": 75069,
+    "checksum": "md5:c017f7c1a3d245736bd8f54e248dd5e2"
+   }
+  ]
+ }
+}

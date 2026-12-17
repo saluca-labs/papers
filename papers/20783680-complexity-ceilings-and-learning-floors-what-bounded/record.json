@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783681",
+ "concept_doi": "10.5281/zenodo.20783680",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20783681",
+   "doi": "10.5281/zenodo.20783681",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20783681,
+  "recid": "20783681",
+  "conceptrecid": "20783680",
+  "doi": "10.5281/zenodo.20783681",
+  "conceptdoi": "10.5281/zenodo.20783680",
+  "created": "2026-06-21T11:02:06.257930+00:00",
+  "metadata": {
+   "title": "Complexity Ceilings and Learning Floors: What Bounded Arithmetic, Metaheuristic Convergence, and Distributed SGD Actually Share—and What They Do Not",
+   "doi": "10.5281/zenodo.20783681",
+   "publication_date": "2026-06-21",
+   "description": "<p>Recent work across computational complexity theory, metaheuristic optimization, and distributed machine learning has independently encountered a recurring structural tension: the limits of what can be formally proved, efficiently searched, or reliably communicated constrain what can be learned or optimized. This paper attempts a cautious cross-domain synthesis, asking whether these limits share a common logical or architectural structure. The connections identified below are **heuristic readings** of structural resemblance across formalisms, not derivations from a shared formal framework; they are offered as disciplined conjectures, not theorems. Drawing on four preprint sources selected by the explicit process described in §1.1, we identify three defensible, hedged connections. First, the unprovability of strong complexity lower bounds within bounded arithmetic theories such as APC1 [corpus:arxiv:2305.15235v1#chunk10] implies that formal verification of certain algorithmic guarantees faces foundational proof-theoretic limits within those same frameworks—a constraint that is logically independent of, but conceptually parallel to, the practical convergence limits facing distributed SGD [corpus:arxiv:2005.07866v1#chunk1]. Second, the Student-Teacher game proof technique in bounded arithmetic [corpus:arxiv:2305.15235v1#chunk25] bears a surface resemblance to supervised learning paradigms, but the available sources do not establish structural isomorphism. Third, PSO's intensification/diversification tradeoff [corpus:arxiv:1003.1599v2#chunk17] and distributed SGD's master-worker broadcast architecture [corpus:arxiv:2005.07866v1#chunk1] share a functional topology—global-best propagation versus gradient aggregation—but the cited sources do not establish communication-complexity bounds for either, and the analogy is not formally quantified. We are explicit about what the sources support, what they do not, and where genuine cross-domain synthesis ends and speculation begins. All sources are preprints and are treated accordingly throughout. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 0911.3482v5, 1003.1599v2, 1308.5369v2, 2005.07866v1, 2305.15235v1, 2407.02419v4, 2503.12687v1, 2504.04416v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20783680"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260621_complexity-ceilings-and-learning-floors-what-bounded-arithme_v2.pdf",
+    "size": 77690,
+    "checksum": "md5:d2d1c060205857677bcb94a4aa207751"
+   }
+  ]
+ }
+}

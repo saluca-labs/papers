@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20526009",
+ "concept_doi": "10.5281/zenodo.20525514",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525515",
+   "doi": "10.5281/zenodo.20525515",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20526009",
+   "doi": "10.5281/zenodo.20526009",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20526009,
+  "recid": "20526009",
+  "conceptrecid": "20525514",
+  "doi": "10.5281/zenodo.20526009",
+  "conceptdoi": "10.5281/zenodo.20525514",
+  "created": "2026-06-03T11:09:37.082851+00:00",
+  "metadata": {
+   "title": "Maturity Gaps and Structural Blind Spots: How Incomplete Abstractions Undermine Reliability Across Agentic, Supply-Chain, and Language-Theoretic Systems",
+   "doi": "10.5281/zenodo.20526009",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern appears across five recent cs.SE and cs.PL preprints: systems fail not because individual components malfunction at the task level, but because the *abstractions used to describe, compose, and monitor those components are underspecified or mismatched to the actual operational substrate*. This paper synthesises findings from monitoring agentic systems [corpus:arxiv:2606.02494], SBOM component inclusion gaps [corpus:arxiv:2606.02442], multi-agent LLM collaboration topology experiments [corpus:arxiv:2606.01490], binary decompilation evaluation [corpus:arxiv:2605.29490], and categorical semantics for untyped effectful computation [corpus:arxiv:2605.31389] and [corpus:arxiv:2605.21337] into a single **candidate reading** — explicitly a heuristic reading rather than a derivation: **abstraction boundary failures—not runtime errors—are the dominant reliability bottleneck in contemporary software-intensive systems**. Each corpus finding is read as instantiating a common structural pattern: a layer of tooling or formalism assumes a shared, stable definition of \"component,\" \"task,\" \"behaviour,\" or \"type\" that the underlying system does not actually provide. The falsification path is concrete: if abstraction-boundary-aware instrumentation does not reduce undetected failure rates more than task-level instrumentation in controlled experiments, the thesis collapses. One weakly-connected source is flagged explicitly, and the selection process is disclosed. Sources span cs.SE and cs.PL from May–June 2026; all are preprints without peer review, and no finding should be treated as established beyond its specific experimental scope. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.21337, 2605.27328, 2605.27332, 2605.29490, 2605.31004, 2605.31389, 2605.31520, 2606.01490, 2606.02442, 2606.02494</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525514"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260603_speedy_abstraction-boundary-failures-reliability-agentic-supply-chain_v2.pdf",
+    "size": 67403,
+    "checksum": "md5:106eef06e7569148329b80688e125b95"
+   }
+  ]
+ }
+}

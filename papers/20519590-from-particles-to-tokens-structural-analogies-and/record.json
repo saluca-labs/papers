@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520080",
+ "concept_doi": "10.5281/zenodo.20519590",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519591",
+   "doi": "10.5281/zenodo.20519591",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520080",
+   "doi": "10.5281/zenodo.20520080",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520080,
+  "recid": "20520080",
+  "conceptrecid": "20519590",
+  "doi": "10.5281/zenodo.20520080",
+  "conceptdoi": "10.5281/zenodo.20519590",
+  "created": "2026-06-03T04:06:47.876723+00:00",
+  "metadata": {
+   "title": "From Particles to Tokens: Structural Analogies and Open Gaps Between Sequential Monte Carlo and Sampling-Based Reasoning in Language Models",
+   "doi": "10.5281/zenodo.20520080",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Recent work on test-time compute for large language models (LLMs) has converged on methods that generate, score, and aggregate multiple reasoning trajectories. Independently, the Sequential Monte Carlo (SMC) literature has developed rigorous theory for traversing populations of weighted particles through sequences of distributions, with proven guarantees on normalizing-constant estimation and handling of multimodal targets. This paper offers a **heuristic reading**—not a formal derivation—of structural analogies between these two bodies of work, and documents, equally importantly, where the analogy breaks down or remains unestablished. We show that autoregressive chain-of-thought generation admits a product-of-conditionals factorization (established in the DiffCoT preprint) that is superficially similar to sequential importance sampling recursions, but that no cited source formally establishes isomorphism between the two. We document that power-distribution sampling (proposed in the 'Reasoning with Sampling' preprint) shares motivational language with temperature-annealed SMC (analyzed in Salomone et al.), yet no formal derivation of one from the other exists in the available literature. We further note that DiffCoT's sliding diffusion window addresses error-accumulation in multi-step reasoning in ways that are evocative of SMC mutation kernels, but this interpretation is not advanced by the primary source and remains a conjecture. By mapping both the candidate analogies and the open theoretical gaps, we aim to provide a precise agenda for future work that could rigorously import SMC guarantees into LLM reasoning. All cited sources are preprints and have not undergone formal peer review.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30321v1, 2605.30327v1, 2605.30343v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519590"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260601_from-particles-to-tokens-structural-analogies-and-open-gaps-_v2.pdf",
+    "size": 81926,
+    "checksum": "md5:a8fbca3ba101f86f45df3e9e64a54765"
+   }
+  ]
+ }
+}

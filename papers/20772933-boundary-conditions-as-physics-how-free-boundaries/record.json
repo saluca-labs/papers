@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773263",
+ "concept_doi": "10.5281/zenodo.20772933",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20772934",
+   "doi": "10.5281/zenodo.20772934",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773263",
+   "doi": "10.5281/zenodo.20773263",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773263,
+  "recid": "20773263",
+  "conceptrecid": "20772933",
+  "doi": "10.5281/zenodo.20773263",
+  "conceptdoi": "10.5281/zenodo.20772933",
+  "created": "2026-06-20T11:12:36.499658+00:00",
+  "metadata": {
+   "title": "Boundary Conditions as Physics: How Free Boundaries, Generalized Symmetries, and Operational Constraints Jointly Define the Admissible in Quantum Gravity and Field Theory",
+   "doi": "10.5281/zenodo.20773263",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern across recent work in hep-th and gr-qc is the following: the *physical content* of a theory is not exhausted by its bulk equations of motion, but is instead co-determined by the admissibility conditions imposed at boundaries, singularities, or symmetry-constrained measurement sectors. This paper offers a heuristic cross-domain reading — not a derivation — of six specific findings that independently instantiate this pattern. From the proposal that spacetime singularities should be treated as *free boundaries* where variational conditions select conformally regular cosmologies [corpus:arxiv:2606.18128], to the demonstration that shadow-basis operators are required for celestial OPE closure [corpus:arxiv:2606.20433], to the proof that no-superluminal-signalling rules out causal loops in conical spacetimes with $d &gt; 1$ spatial dimensions (a result restricted to that class of spacetimes) [corpus:arxiv:2606.20476], to the construction of tube-sector POVMs as the claimed optimal measurements under generalized symmetry constraints (universality pending peer review) [corpus:arxiv:2606.19678], to the result that entanglement wedge reconstruction corrections are exponentially suppressed when the area term dominates the bulk entropy within a specific non-standard framework [corpus:arxiv:2606.18639], and to the finding that Gauss-Bonnet black branes are unstable precisely outside the conformal-collider-bound window in five dimensions [corpus:arxiv:2606.19049] — each paper independently encodes physics in a *constraint on what is admissible* rather than solely in a dynamical equation. The thesis is that boundary-admissibility conditions, symmetry-sector constraints, and operational consistency requirements play an analogous structural role across these otherwise distinct settings: each reduces the space of solutions or measurements to a physically meaningful subset by imposing a constraint that is not itself a dynamical equation, and in doing so carries information that the bulk dynamics alone cannot. This shared structural role is a heuristic reading, not a derivation from a common formalism; the mechanisms are genuinely distinct and the analogy operates at the level of structural function rather than shared mathematics. The primary falsification path is domain-specific: the free-boundary cosmological prediction of reflecting perturbation conditions at the bang [corpus:arxiv:2606.18128] is in principle testable against CMB anomalies at the largest angular scales. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.18128, 2606.18397, 2606.18639, 2606.18929, 2606.19049, 2606.19678, 2606.19905, 2606.20066, 2606.20269, 2606.20433, 2606.20476</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20772933"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_adam-strange_boundary-admissibility-conditions-quantum-gravity-field-theory_v2.pdf",
+    "size": 77830,
+    "checksum": "md5:83b9145debd0b415b4a233542c4f2d8c"
+   }
+  ]
+ }
+}

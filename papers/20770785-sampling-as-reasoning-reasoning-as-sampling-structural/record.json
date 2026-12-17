@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773287",
+ "concept_doi": "10.5281/zenodo.20770785",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20770786",
+   "doi": "10.5281/zenodo.20770786",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773287",
+   "doi": "10.5281/zenodo.20773287",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773287,
+  "recid": "20773287",
+  "conceptrecid": "20770785",
+  "doi": "10.5281/zenodo.20773287",
+  "conceptdoi": "10.5281/zenodo.20770785",
+  "created": "2026-06-20T11:13:40.385956+00:00",
+  "metadata": {
+   "title": "Sampling as Reasoning, Reasoning as Sampling: Structural Bridges and Their Limits Across Generative Inference",
+   "doi": "10.5281/zenodo.20773287",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Several recent preprints, spanning diffusion models, large language model (LLM) reasoning, continual learning, and formal verification, independently invoke concepts from classical Monte Carlo and sequential inference theory. This paper asks: do these invocations constitute genuine structural bridges, or merely surface-level analogies? We consolidate four defensible, hedged connections identified through a heuristic reading of shared conceptual vocabulary across the corpus—not through derivation from a single shared formal structure. First, antithetic noise in diffusion models—pairing each initial Gaussian noise vector z with its negation −z—empirically produces strongly negatively correlated outputs across architectures and conditions, constituting an application of classical antithetic sampling; however, full variance-reduction guarantees remain conjectural pending proof of the symmetry conjecture about score networks. Second, Paige and Wood (2016) demonstrate that autoregressive networks can amortize SMC proposal design in directed graphical models, a methodological precursor to learned sequential inference; the connection to LLM chain-of-thought training is structurally suggestive but unsupported by primary sources. Third, power-distribution sampling for LLM reasoning elicitation sharpens the base model's distribution analogously to tempering, though formal mixing-time equivalences are not established. Fourth, in LLM-based formal reasoning, valid proofs do not guarantee faithful formalization of the original natural-language problem—a gap documented empirically but not formally connected to proposal degeneracy in SMC. We identify which analogies are grounded, which remain conjectural, and what experiments would sharpen or falsify each. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20770785"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_sampling-as-reasoning-reasoning-as-sampling-structural-bridg_v2.pdf",
+    "size": 78183,
+    "checksum": "md5:05e70d72673e9bf37e098004c0f2766c"
+   }
+  ]
+ }
+}

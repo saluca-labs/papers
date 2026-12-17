@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745852",
+ "concept_doi": "10.5281/zenodo.20745553",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745554",
+   "doi": "10.5281/zenodo.20745554",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745852",
+   "doi": "10.5281/zenodo.20745852",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745852,
+  "recid": "20745852",
+  "conceptrecid": "20745553",
+  "doi": "10.5281/zenodo.20745852",
+  "conceptdoi": "10.5281/zenodo.20745553",
+  "created": "2026-06-18T11:02:56.092702+00:00",
+  "metadata": {
+   "title": "Adaptive Coupling as Bifurcation Control: How Explosive Transitions, Hysteresis Multiplicity, Spectral Dimension Criticality, Higher-Order Symmetry Selection, and Basin Reorganization Jointly Constrain a Candidate Framework for Collective Oscillator Phase Transitions",
+   "doi": "10.5281/zenodo.20745852",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Coupled oscillator networks exhibit a rich menagerie of collective transitions—synchronization, oscillation death, clustering, and chaos—whose onset and character depend not only on coupling strength but on the *structure* of that coupling: its sign, adaptivity, higher-order topology, and the spectral geometry of the underlying network. This synthesis proposes a candidate reading, grounded in a heuristic rather than a unified derivation, that adaptive and structurally heterogeneous coupling mechanisms act as *bifurcation-control levers* that relocate, sharpen, or multiply the phase boundaries of collective oscillator systems. We draw on six specific findings from recent nlin.AO and math.DS preprints: (1) adaptive attractive-repulsive coupling converts continuous synchronization transitions into explosive ones while suppressing oscillation death [corpus:arxiv:2606.17944]; (2) phase lag combined with inertia and triadic interactions produces multiple distinct hysteresis widths traceable to saddle-node bifurcations at different coupling strengths [corpus:arxiv:2606.14452]; (3) spectral dimension of the network graph sets a critical threshold below which nonreciprocal phase-lag coupling cannot spontaneously synchronize [corpus:arxiv:2606.16427]; (4) symmetry-based selection rules constrain which higher-order phase couplings are physically admissible, with direct consequences for which dynamical states can appear [corpus:arxiv:2606.04904]; (5) second-order phase reduction reveals bistability and three-cluster states invisible to first-order Kuramoto theory [corpus:arxiv:2606.04668]; and (6) self-propulsion in swarmalator models generates states consistent with chaos through basin reorganization rather than local branch destabilization, though this remains numerical evidence only [corpus:arxiv:2606.10282]. Together these findings suggest that the *type* of bifurcation (continuous vs. explosive, single vs. multiple hysteresis, synchrony vs. death) is controlled by coupling architecture at least as much as by coupling magnitude. A concrete falsification path is stated for each claim: the primary test is whether removing adaptivity from the Stuart-Landau network of [corpus:arxiv:2606.17944] while preserving the same mean coupling strength recovers a continuous transition, as predicted. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29529, 2606.04668, 2606.04904, 2606.05921, 2606.10282, 2606.14452, 2606.16427, 2606.17944</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745553"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_vibe_adaptive-coupling-explosive-transitions-oscillator-bifurcation_v2.pdf",
+    "size": 72800,
+    "checksum": "md5:8af3c8d55078373ddfecf1e5bb5fe1e9"
+   }
+  ]
+ }
+}

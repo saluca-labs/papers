@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20592872",
+ "concept_doi": "10.5281/zenodo.20592373",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20592374",
+   "doi": "10.5281/zenodo.20592374",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 0
+  },
+  {
+   "recid": "20592872",
+   "doi": "10.5281/zenodo.20592872",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20592872,
+  "recid": "20592872",
+  "conceptrecid": "20592373",
+  "doi": "10.5281/zenodo.20592872",
+  "conceptdoi": "10.5281/zenodo.20592373",
+  "created": "2026-06-08T11:09:25.894780+00:00",
+  "metadata": {
+   "title": "Fault-Tolerance as Resource Allocation: How Spacetime Lifting, qLDPC Breakeven, Clifford+T Angle-Dependence, and Logical Dissipation Engineering Reveal a Unified Overhead Geometry",
+   "doi": "10.5281/zenodo.20592872",
+   "publication_date": "2026-06-08",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Fault-tolerant quantum computation is conventionally framed as a suppression problem: drive logical error rates below a threshold at whatever physical cost is necessary. A quieter but structurally coherent pattern is emerging across several recent preprints that reframes fault tolerance as a *resource allocation* problem — one in which overhead (qubit count, gate depth, T-gate budget, runtime) is not a fixed tax on correctness but a quantity with genuine geometry that can be shaped, traded, and even purposefully spent. This paper synthesizes five specific findings from the recent arXiv corpus spanning quant-ph and math-ph categories: (1) spacetime lifting as a method for constructing fault complexes with almost-linear fault distance in total spacetime cost [corpus:arxiv:2606.06365]; (2) the first breakeven demonstration of qLDPC codes on a trapped-ion device, achieving logical lifetimes comparable to physical qubit lifetimes [corpus:arxiv:2606.06455]; (3) angle-dependent Clifford+T synthesis reducing T-gate cost to Õ(θ²/δ) for small rotations, with implications for Trotterization [corpus:arxiv:2605.31544]; (4) programmable dissipation via partial quantum error correction, repurposing the error-correction cycle as a calibrated logical noise source [corpus:arxiv:2605.30217]; and (5) improved sample-complexity bounds for Lindbladian simulation that reveal a sharp typical-versus-adversarial dichotomy [corpus:arxiv:2605.30301]. The unifying thesis — offered as a heuristic reading, not a derivation — is that overhead in fault-tolerant systems has a *directional* structure: the same resources that suppress errors in one direction (spacetime, angle, operator type) can be redirected to enable functionality in another. The falsification path is concrete: if overhead geometry is real, then joint optimization across spacetime code structure, rotation angle, and dissipation target should yield resource estimates at least 2× below those obtained by optimizing each axis independently. The abstracts report the existence of such reductions in each individual paper; whether they compose is open. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30217, 2605.30301, 2605.31544, 2606.06318, 2606.06365, 2606.06392, 2606.06442, 2606.06455, 2606.06456</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20592373"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260608_doctor-manhattan_fault-tolerance-overhead-geometry-spacetime-angle-dissipation_v2.pdf",
+    "size": 63811,
+    "checksum": "md5:0554f9862266ec95ce52cb80b67bee7c"
+   }
+  ]
+ }
+}

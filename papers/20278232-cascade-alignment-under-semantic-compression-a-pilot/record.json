@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21891083",
+ "concept_doi": "10.5281/zenodo.20278232",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20278233",
+   "doi": "10.5281/zenodo.20278233",
+   "version": null,
+   "publication_date": "2026-05-19",
+   "index": 0
+  },
+  {
+   "recid": "21891083",
+   "doi": "10.5281/zenodo.21891083",
+   "version": "v2",
+   "publication_date": "2026-08-11",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 21891083,
+  "recid": "21891083",
+  "conceptrecid": "20278232",
+  "doi": "10.5281/zenodo.21891083",
+  "conceptdoi": "10.5281/zenodo.20278232",
+  "created": "2026-08-11T15:31:51.425048+00:00",
+  "metadata": {
+   "title": "Cascade Alignment Under Semantic Compression: A Pilot Study of System-Prompt Identity Layers in Agent Architectures",
+   "doi": "10.5281/zenodo.21891083",
+   "publication_date": "2026-08-11",
+   "description": "<p>We examine how compressing the layered system-prompt cascade of an LLM-backed agent affects identity-level alignment, measured by keyword recurrence in the agent&rsquo;s responses to identity-probing prompts. Using a 15-call pilot (3 conditions &times; 5 prompts &times; 1 sample) against <code>claude-haiku-4-5</code>, we replaced the cascade&rsquo;s vision and department layers with content-hash + 120-character semantic summaries. Aggressive compression (5.71&times;, 337 &rarr; 59 tokens) cut absolute alignment by 54% (24/75 &rarr; 11/75 keyword hits), but per-token information density rose 2.62&times;. A hybrid condition preserving the vision layer while compressing the department layer (1.55&times; compression) preserved 87.5% of alignment, suggesting an asymmetry: the cross-domain bridging layer resists compression while the role-specific layer absorbs it. We further observe that compression failures concentrate on cross-domain prompts (where the cascade must bridge two of its layers) rather than on-axis prompts. The findings are limited by small sample, single agent, single model, and a blunt keyword-counting alignment proxy. We position this study as a pilot within a broader evaluation framework (SHI Eval Framework) and outline the larger study (5 agents &times; 25 prompts &times; 5 samples with an LLM-based personality evaluator) that this work is a precursor to.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs",
+     "orcid": "0009-0008-3891-8120"
+    }
+   ],
+   "version": "v2",
+   "resource_type": {
+    "title": "Journal article",
+    "type": "publication",
+    "subtype": "article"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20278232"
+      }
+     }
+    ]
+   },
+   "notes": "Version 2. Corrections to the version deposited 19 May 2026. The concept DOI is unchanged; this version supersedes the previous one. No result, figure, or conclusion is corrected. Full erratum below and appended to the deposited file.\n\n# Erratum - *Cascade Alignment Under Semantic Compression: A Pilot Study of System-Prompt Identity Layers in Agent Architectures*\n\n**Concept DOI:** 10.5281/zenodo.20278233\n**Applies to:** version deposited 19 May 2026\n**Issued by:** Cristian Xavier Ruvalcaba, Saluca LLC\n\n---\n\nNo result, figure, or conclusion in this paper is corrected. The measurements, their internal consistency, and the paper's statements about its own limitations (including that a 54% drop cannot be distinguished from sample noise at n=5 per condition) stand as published. The following are corrections to the paper's statements about its own artifacts.\n\n**1. Unresolved DOI placeholder (§Reproducibility).** The deposited text reads: \"This paper itself is archived at Zenodo with DOI: 10.5281/zenodo.XXXXXXX (to be filled in upon deposit).\" The placeholder was not resolved before deposit. The DOI is **10.5281/zenodo.20278233**.\n\n**2. Reproduction kit location (§Reproducibility).** The paper gives the reproduction kit's location as\n`https://github.com/saluca-labs/pantheon/tree/main/experiments/saluca-013cascade-compression`\nand enumerates seven contents, including the paper's own markdown source. That path does not exist in the repository, and the kit is not currently published at any location. Readers wanting to reproduce the study should contact the author; the kit's location will be recorded here once it is released. This correction matters more than its length suggests: the paper's principal answer to its own small sample size is that the experiment can be rerun for approximately $0.025, and that answer depends on the kit being reachable.\n\n**3. Unsupported agent count (§1).** The introduction described the SHI research programme as \"grounded in operational deployment across 345 production agents on a distributed mesh.\" That figure is not established by this study and is not load-bearing for its argument. The sentence is corrected to refer to a distributed agent mesh without a count.\n\n**4. Citation form (References).** The entry for *Alfred: The Architecture of a Trusted AI Partner* (10.5281/zenodo.20219298) described it as a thesis. It is a white paper.\n\n**5. House style.** These erratum pages are set in the author's house style, which does not use em-dashes; hyphens or recast sentences are used instead. The paper's own twelve pages are reproduced from the deposited file and are unchanged, so nothing in the study's text, figures, or numbers is affected.\n\n---\n\nThe pilot's design, its 15-call protocol against `claude-haiku-4-5`, the reported alignment and density figures, the hybrid-condition asymmetry between the bridging and role layers, and the stated limitations are unchanged."
+  },
+  "files": [
+   {
+    "filename": "zen3.pdf",
+    "size": 456732,
+    "checksum": "md5:9de4b1d558a0bcea6b91adcf5ffc736d"
+   }
+  ]
+ }
+}

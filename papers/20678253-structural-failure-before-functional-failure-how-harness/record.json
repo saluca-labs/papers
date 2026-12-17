@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20678595",
+ "concept_doi": "10.5281/zenodo.20678253",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20678254",
+   "doi": "10.5281/zenodo.20678254",
+   "version": null,
+   "publication_date": "2026-06-13",
+   "index": 0
+  },
+  {
+   "recid": "20678595",
+   "doi": "10.5281/zenodo.20678595",
+   "version": null,
+   "publication_date": "2026-06-13",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20678595,
+  "recid": "20678595",
+  "conceptrecid": "20678253",
+  "doi": "10.5281/zenodo.20678595",
+  "conceptdoi": "10.5281/zenodo.20678253",
+  "created": "2026-06-13T11:09:50.529339+00:00",
+  "metadata": {
+   "title": "Structural Failure Before Functional Failure: How Harness Governance, Type-Enforced Invariants, Uncertainty Quantification, Monitoring Scope, and SBOM Ambiguity Jointly Define a Pre-Reliability Infrastructure Gap for Agentic Software Systems",
+   "doi": "10.5281/zenodo.20678595",
+   "publication_date": "2026-06-13",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Agentic software systems—autonomous AI agents orchestrating tools, executing code, and resolving incidents—are entering production before the infrastructure required to make them reliably observable, governable, and correctable is mature. This paper synthesizes five specific findings from recent cs.SE and cs.PL preprints to argue a single structural thesis: **the dominant failure mode in deployed agentic systems is not task-level error but infrastructure-level deficiency**, and the field currently lacks the measurement primitives, type-level guarantees, and component-identity agreements needed to close this gap systematically. The argument draws on five primary sources spanning cs.SE and cs.PL. First, monitoring research demonstrates that structural defects mask task-level signal entirely, making task-level monitors misleading rather than merely incomplete [corpus:arxiv:2606.02494]. Second, a catalog of 63 production budget-overrun incidents shows that financial integrity properties are enforced ad hoc rather than by the type system, and that affine-typed ownership can make certain delegation races compile-time errors [corpus:arxiv:2606.04056]. Third, a trace-guided harness repair framework shows that failure attribution requires intermediate representations that capture step-level provenance, not just final outcomes [corpus:arxiv:2606.06324]. Fourth, self-evolving agent research demonstrates that closed-loop trace reuse can drive measurable capability gains, but only when task generation is aligned to the agent's own failure modes [corpus:arxiv:2606.07412]. Fifth, SBOM tooling analysis reveals that component identity—the prerequisite for any supply-chain or dependency audit—is ambiguous across all evaluated generators, meaning the \"shared understanding\" that security-grade SBOMs require does not yet exist [corpus:arxiv:2606.02442]. **This is a heuristic reading, not a derivation:** the five findings share a structural pattern (infrastructure precedes function) but do not share a common formalism, and the pattern is a candidate reading of the corpus rather than a theorem derived from it. The falsification path is concrete: deploy a system with affine-typed budget tokens, HTIR-attributed failure logs, structural monitors, and a security-grade SBOM, then measure whether the rate of undetected structural failures drops to zero before any task-level metric improves. If task-level metrics improve first, the ordering thesis is wrong. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.21337, 2605.27328, 2605.27332, 2605.29490, 2605.31004, 2606.01490, 2606.02442, 2606.02494, 2606.02854, 2606.04056, 2606.06324, 2606.06492, 2606.07314, 2606.07412, 2606.09686, 2606.09800, 2606.11076, 2606.11117, 2606.12064</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20678253"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260613_speedy_structural-failure-before-functional-failure-agentic-infrastructure-gap_v2.pdf",
+    "size": 69407,
+    "checksum": "md5:5f827f11f91924668f0cc3ebe054469d"
+   }
+  ]
+ }
+}

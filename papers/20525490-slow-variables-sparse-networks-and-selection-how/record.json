@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20525992",
+ "concept_doi": "10.5281/zenodo.20525490",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525491",
+   "doi": "10.5281/zenodo.20525491",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20525992",
+   "doi": "10.5281/zenodo.20525992",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20525992,
+  "recid": "20525992",
+  "conceptrecid": "20525490",
+  "doi": "10.5281/zenodo.20525992",
+  "conceptdoi": "10.5281/zenodo.20525490",
+  "created": "2026-06-03T11:08:57.525685+00:00",
+  "metadata": {
+   "title": "Slow Variables, Sparse Networks, and Selection: How Epigenetic Dynamics, Network Topology, and Ecological Interaction Structure Share a Common Organizational Logic",
+   "doi": "10.5281/zenodo.20525992",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Biological organization operates across radically different scales — from promoter methylation dynamics within a single cell to interaction strengths spanning entire ecological communities — yet a candidate structural pattern recurs across these scales: systems under energetic, informational, or demographic constraints preferentially organize around a small number of slow, high-leverage variables while distributing the remaining degrees of freedom into sparse, modular, or skewed background structure. This paper synthesizes five to seven recent preprints spanning q-bio.MN, q-bio.PE, q-bio.GN, and q-bio.BM to argue, as a heuristic reading rather than a formal derivation, that three organizational primitives — slow-variable separation, modularity excess over null expectations, and heavy-tailed interaction distributions — appear together in systems that maintain functional stability under constraint. Concretely, we draw on findings that DNA methylation acts as a slow dynamical coordinate reshaping expression landscapes [corpus:arxiv:2605.14562], that modularity excess (not absolute modularity) is the biologically meaningful signal in marine metabolic networks [corpus:arxiv:2605.05254], that ecological interaction strengths distribute as skewed-weak/Pareto-strong (SWAPS) and that this structure accompanies community diversity [corpus:arxiv:2605.17220], that information blueprints identify condition-dependent regulatory architectures through collective coarse-grained variables [corpus:arxiv:2605.19071], and that autocatalytic formalisms converge on shared stoichiometric structure [corpus:arxiv:2605.25523]. Supporting evidence comes from topological persistence methods applied to cancer networks [corpus:arxiv:2605.11450] and from cooperative-reproduction population dynamics exhibiting collapse/spreading bifurcations [corpus:arxiv:2605.29958]. The thesis is falsifiable: if slow methylation dynamics fail to produce measurable modularity excess in regulatory networks, or if SWAPS distributions arise equally often in randomly assembled null communities, the proposed organizational logic dissolves. We name specific computational and experimental tests for each claim. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.05254, 2605.07433, 2605.11450, 2605.14562, 2605.16781, 2605.17220, 2605.19071, 2605.19252, 2605.21502, 2605.21945, 2605.25523, 2605.29958</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525490"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260603_beast-boy_slow-variables-modularity-excess-swaps-biological-organization_v2.pdf",
+    "size": 75124,
+    "checksum": "md5:6ea085abf5c37dcc06f0ef18dfbca2a4"
+   }
+  ]
+ }
+}

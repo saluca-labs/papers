@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20609606",
+ "concept_doi": "10.5281/zenodo.20608597",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20608598",
+   "doi": "10.5281/zenodo.20608598",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 0
+  },
+  {
+   "recid": "20609606",
+   "doi": "10.5281/zenodo.20609606",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20609606,
+  "recid": "20609606",
+  "conceptrecid": "20608597",
+  "doi": "10.5281/zenodo.20609606",
+  "conceptdoi": "10.5281/zenodo.20608597",
+  "created": "2026-06-09T11:09:52.483110+00:00",
+  "metadata": {
+   "title": "Feedback Loops as First-Class Infrastructure: How Trace-Guided Repair, Adapter Evolution, Harness Governance, and Multi-Agent Topology Jointly Expose the Limits of Stateless Software Engineering Agents",
+   "doi": "10.5281/zenodo.20609606",
+   "publication_date": "2026-06-09",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern across recent software engineering (cs.SE) and programming language (cs.PL) research is that **stateless, single-pass agent pipelines are systematically fragile**, and that the papers which report measurable improvements share a common mechanism: they introduce *persistent, typed, feedback-structured state* into what had previously been a memoryless process. This paper synthesises six findings from the corpus to argue—as a heuristic reading, not a derivation—that feedback loops, when they are (a) grounded in execution traces, (b) typed or formally constrained, and (c) scoped to the layer where failure actually originates, tend to produce better outcomes than architectures that treat each agent invocation as independent. The corpus sources span cs.SE (Socratic-SWE, HarnessFix, Code2LoRA, multi-agent topology experiments, SBOM component analysis, and agentic monitoring methodology) and cs.PL (fixed-point scaffolding in the Clef compiler, treated as a weakly-connected formal analogue). Primary categories are cs.SE and cs.PL. The falsification path for the central claim is concrete: run Socratic-SWE's trace-distillation loop with trace storage disabled (i.e., reduce it to a stateless retry), run Code2LoRA-Evo with the GRU state reset at each commit, and run HarnessFix with random rather than provenance-attributed repair operators; if per-benchmark scores do not degrade relative to the full systems, the feedback-persistence hypothesis is falsified. A secondary claim—that layer-misattribution of failure is a dominant cost in current agentic pipelines—is falsifiable by showing that HarnessFix's scoped HTIR attribution produces no better regression profile than broad prompt-level changes. **Word count target:** ~4,700 words. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27328, 2605.29490, 2606.01490, 2606.02442, 2606.02494, 2606.02854, 2606.04056, 2606.06324, 2606.06492, 2606.07314, 2606.07412</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20608597"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260609_speedy_feedback-loops-first-class-agentic-software-infrastructure_v2.pdf",
+    "size": 77599,
+    "checksum": "md5:54e91c7102bd93ad6abceb52de728847"
+   }
+  ]
+ }
+}

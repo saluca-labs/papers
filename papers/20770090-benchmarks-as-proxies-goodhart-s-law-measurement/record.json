@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773138",
+ "concept_doi": "10.5281/zenodo.20770090",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20770091",
+   "doi": "10.5281/zenodo.20770091",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773138",
+   "doi": "10.5281/zenodo.20773138",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773138,
+  "recid": "20773138",
+  "conceptrecid": "20770090",
+  "doi": "10.5281/zenodo.20773138",
+  "conceptdoi": "10.5281/zenodo.20770090",
+  "created": "2026-06-20T11:02:19.449149+00:00",
+  "metadata": {
+   "title": "Benchmarks as Proxies: Goodhart's Law, Measurement Rigor, and Proxy Reliability Across Computing Systems and Statistical Evaluation",
+   "doi": "10.5281/zenodo.20773138",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Benchmarks function as proxy measures for underlying goals—hardware throughput, reasoning capability, specification correctness—yet the conditions under which optimizing a proxy undermines the goal it represents remain undertheorized across computing domains. This paper synthesizes findings from three distinct bodies of preprint literature: a formal mathematical analysis of Goodhart's Law (El-Mhamdi and Hoang, 2024), microbenchmarking methodology for the Cache-Aware Roofline Model (CARM), and LLM judge evaluation via the C2-Faith benchmark. We identify what we read as a shared structural pattern—each domain independently develops practices to defend proxy validity, whether through tail-distribution analysis, compiler-agnostic runtime assembly generation, iteration standardization under instrumentation, or controlled-injection perturbation design. This parallel is a heuristic reading imposed by the synthesizer, not a result derived from a shared formal structure; readers should treat it accordingly. The cross-domain observation is that the severity of proxy failure appears condition-dependent, and that each domain implicitly operationalizes this insight through domain-specific controls. We further note that formal verification benchmarks and LLM judge benchmarks share a specification-incompleteness failure mode, though the connection between these literatures is the loosest in the corpus and is treated separately. All primary sources are preprints; claims are hedged accordingly, and extensions beyond what the excerpts establish are explicitly flagged as conjecture.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2009.11224v1, 2406.09757v2, 2603.05167v2, 2605.29740v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20770090"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_benchmarks-as-proxies-goodhart-s-law-measurement-rigor-and-p_v2.pdf",
+    "size": 71611,
+    "checksum": "md5:0904edb3bca14654af3ac36003a0e2b3"
+   }
+  ]
+ }
+}

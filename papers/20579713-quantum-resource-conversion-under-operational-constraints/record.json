@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20579992",
+ "concept_doi": "10.5281/zenodo.20579713",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20579714",
+   "doi": "10.5281/zenodo.20579714",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 0
+  },
+  {
+   "recid": "20579992",
+   "doi": "10.5281/zenodo.20579992",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20579992,
+  "recid": "20579992",
+  "conceptrecid": "20579713",
+  "doi": "10.5281/zenodo.20579992",
+  "conceptdoi": "10.5281/zenodo.20579713",
+  "created": "2026-06-07T11:14:23.935543+00:00",
+  "metadata": {
+   "title": "Quantum Resource Conversion Under Operational Constraints: How Thermodynamic Precision, Magic State Distillation, and Entanglement Manipulation Suggest a Shared Geometry of Asymptotic Rates",
+   "doi": "10.5281/zenodo.20579992",
+   "publication_date": "2026-06-07",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern appears across three apparently distinct areas of quantum information theory: the asymptotic rates at which quantum resources can be converted, concentrated, or distilled depend sensitively on the *operational class* of allowed processes — and this sensitivity is not captured by the leading-order rate alone. This paper synthesises findings from quant-ph and cond-mat.stat-mech preprints to argue, as a heuristic reading rather than a derivation from a shared formalism, that a candidate geometry underlies asymptotic resource conversion: the relevant figure of merit is not the optimal rate but the *reliability* or *precision* of that rate, and different operational classes produce characteristically different reliability profiles even when their leading rates coincide. Specifically, we draw on five corpus findings: (1) the demonstration that Gibbs-preserving and thermal operations achieve identical leading-order work-extraction rates but are distinguished by Petz versus sandwiched Rényi divergences at the level of error-suppression speed [corpus:arxiv:2606.06318]; (2) the proof that almost-i.i.d. entanglement manipulation is robust at the rate level but may require source-dependent protocols at the distillation level [corpus:arxiv:2606.06392]; (3) the discovery that magic state distillation protocols can achieve near-linear asymptotic rates while carrying overhead exponents larger than one, decoupling rate from overhead in a previously underappreciated way [corpus:arxiv:2605.30108]; (4) the universal thermokinetic decomposition showing that energy dissipation suppresses *fluctuations* in information predictability rather than raising its mean [corpus:arxiv:2605.29957] — a classical result included as a heuristic motivator only; and (5) the finding that excessive entanglement can *reduce* channel discriminability, establishing that resource abundance does not monotonically improve task performance [corpus:arxiv:2605.31519]. The falsification path is concrete: if the heuristic is correct, then for any resource theory admitting two operational classes with equal leading-order rates, the error-exponent functions must be distinguishable by a divergence-class argument analogous to Petz vs. sandwiched. A computation showing that two such classes share both their leading rate *and* their full error-exponent function would falsify the central claim. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29957, 2605.30108, 2605.30199, 2605.30558, 2605.30806, 2605.31379, 2605.31519, 2606.06107, 2606.06318, 2606.06392, 2606.06455, 2606.06456</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20579713"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260607_doctor-manhattan_quantum-resource-conversion-operational-constraints-reliability_v2.pdf",
+    "size": 73119,
+    "checksum": "md5:5eb362e3d9e15e990652c5a49c08c690"
+   }
+  ]
+ }
+}

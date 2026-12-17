@@ -1,0 +1,594 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{bm}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{criterion}{Criterion}
+
+\title{\bf A Ghost-Free, Unitary, Starobinsky-Class Realization of\\ Gravity from Entropy}
+\author{Cristian Ruvalcaba and the Saluca Agentic AI Research Team}
+\date{Draft --- July 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Bianconi's \emph{Gravity from Entropy} (GfE) derives modified gravitational field equations
+by taking a geometric quantum relative entropy between the spacetime metric and a metric
+induced by matter and curvature as the Lagrangian. The classical theory is second order and
+reduces to general relativity in the low-energy limit, but three questions were left open:
+(i) is the higher-order action free of the Ostrogradsky/spin-2 ghost that afflicts generic
+higher-curvature gravity; (ii) does the theory quantize unitarily, or does its ``entropic''
+character imply open-system (decohering) dynamics; and (iii) is it observationally viable.
+We construct a scalar-field (Fisher-metric) realization of the GfE program in which the
+induced metric is a \emph{conformal--disformal} dressing of the physical metric by an
+informational scalar~$\Psi$. We prove the realization is ghost-free by three independent
+routes (an eigenvalue-degeneracy lemma, a scalaron reduction with $f_{RR}>0$, and the
+covariant field equations), show it lands on Starobinsky $R^2$ gravity plus a healthy
+scalar-tensor sector, and establish unitarity both as a local field theory
+(positive-definite kinetic metric $\Rightarrow$ bounded-below Hamiltonian) and, at the
+operator level, as an \emph{emergent} theory. For the emergence we show that unitarity is
+equivalent to a single algebraic condition---modular invariance of the $\Psi$-subalgebra
+under the vacuum modular flow (Takesaki's theorem)---and we verify that condition against
+Bianconi's explicit operators: her true metric is tracial (trivial modular flow) and her
+induced metric is block diagonal in the Dirac--K\"ahler grading, which together render the
+scalar sector modular invariant. Cosmologically the theory predicts Starobinsky inflation
+($n_s\simeq0.965$, $r\simeq0.004$) and a viable, thawing dynamical dark energy
+($w_0\simeq-0.994$, always $>-1$). The quantum spectrum is a massless graviton plus a healthy
+massive scalaron with no ghost, and the full logarithmic action carries a Planckian maximal
+curvature $R_{\max}=1/\beta$; the theory is a ghost-free local effective field theory with cutoff
+$\sim M_{\rm Pl}$; we show it is genuinely local (not a spectral action) and hence not
+ultraviolet-finite as written, though its ghost-free pure-$f(R)$ form places it inside the
+truncation class for which the asymptotic-safety evidence is strongest, making it a favourable
+candidate for a fixed-point UV completion. At the fully non-perturbative level GfE universes are
+locally thermal, raising the question whether that thermality is the unitary modular-KMS
+temperature of the vacuum or a dissipative bath. Using Caticha's entropic-dynamics criterion
+(its algebraic mirror being Petz sufficiency)---the emergence is unitary precisely when the
+relative-entropy flow is an isometry (a Hamilton--Killing flow) of the information metric---we
+settle this in favour of the modular-KMS reading: the parent theory's own temperature is
+intrinsic to the geometry rather than an external reservoir, the grading reduction preserves
+relative entropy exactly, the cosmological entropy increase is coarse-grained, and the dynamics
+is conservative. The remaining sub-question---whether the geometric temperature is accompanied by
+real graviton radiation---is likewise settled: the temperature is a modular (KMS) temperature and
+any production is unitary Bogoliubov squeezing, rendered Fock-space implementable (Shale's
+theorem) by the same maximal-curvature bound that resolves singularities. The dissipative
+alternative is thereby excluded at every level, and the sole irreducible residual is the
+existence of the interacting continuum theory---the universal problem of quantum gravity. For
+this last point we give an explicit candidate construction: the fork occupies a predictive
+one-parameter ray inside the asymptotic-safety critical surface, its maximal-curvature boundary
+is an effective-theory artifact resolved by the global fixed-point function $f_*\sim R^2$, and
+its scalar sector is ultraviolet-benign (the disformal and $k$-essence operators are irrelevant),
+leaving a construction that is scheme-dependent and not yet a constructive-field-theory proof but
+is embeddable in the best-supported fixed-point structure in the field.
+\end{abstract}
+
+\section{Introduction}
+
+The idea that gravity is not fundamental but emerges from information or entropy has a long
+history \cite{jacobson1995,verlinde2011}. Most realizations take a horizon/area law as the
+starting point and are thermodynamic in spirit. Bianconi's \emph{Gravity from Entropy}
+(GfE) \cite{bianconi2024gfe,bianconi2024quantum} is different: it is action based and
+statistical-mechanical, taking as Lagrangian a \emph{geometric quantum relative entropy}
+(GQRE) between the physical spacetime metric~$\tilde g$ and a metric~$\tilde G$ induced by
+the matter fields and curvature. The resulting field equations are second order, admit an
+emergent (always positive, dynamical) dark-energy term, and reduce to Einstein's equations
+at low coupling.
+
+Three questions were left open. First, GQRE actions are generically higher order in the
+curvature; Bianconi's depends on the full Ricci tensor, and higher-curvature gravity
+generically propagates the massive spin-2 Ostrogradsky ghost \cite{stelle1977,woodard2015}.
+Second, whether the theory quantizes \emph{unitarily} is unsettled; recent work
+\cite{carney2025} shows that gravity produced by a \emph{thermal mediator} generically
+decoheres (open system), raising the question of whether an entropy-based action inherits
+the same pathology. Third, observational viability had not been demonstrated.
+
+This paper resolves all three for a specific scalar-field realization of GfE, which we call
+the \emph{informational-field fork}. We take the induced metric to be a
+conformal--disformal dressing of $\tilde g$ by an informational scalar $\Psi$---the natural
+form once one recognizes that the ``metric induced by matter'' is, for a scalar, a Fisher
+information metric. We prove ghost-freedom, establish unitarity at the field-theory and
+operator-emergence levels, verify the emergence condition against Bianconi's explicit
+operators, and compute the inflationary and late-time observables.
+
+\section{The construction}
+
+Following GfE we treat the metric as an operator and take the Lagrangian to be the GQRE
+between the physical metric $\tilde g$ and an induced metric $\tilde G$. For a single real
+informational scalar $\Psi$ the natural induced metric is the conformal--disformal
+(Fisher) form
+\begin{equation}
+  \bar g_{\mu\nu} \;=\; A(\Psi,R)\,g_{\mu\nu} \;+\; B(\Psi)\,\partial_\mu\Psi\,\partial_\nu\Psi,
+  \qquad A = 1-\beta R + a\Psi^2,\quad B=c,
+  \label{eq:induced}
+\end{equation}
+where $R$ is the Ricci scalar and $X\equiv(\nabla\Psi)^2$. The disformal term
+$B\,\partial_\mu\Psi\partial_\nu\Psi$ is precisely the Fisher information metric of the
+family of states parametrized by $\Psi$; the conformal factor $A$ carries the curvature
+through the Ricci \emph{scalar} only (not the Ricci tensor). The ratio
+$M \equiv g^{-1}\bar g$ has eigenvalues $\{A\ (\times d),\,A+cX\ (\times1)\}$, so the GQRE
+Lagrangian is
+\begin{equation}
+  \mathcal L \;=\; -\,\mathrm{Tr}\,\ln M \;=\; -3\ln A - \ln(A+cX)\qquad(d=3).
+  \label{eq:lag}
+\end{equation}
+Expanding to quadratic order in the small quantities $(\beta R,\,a\Psi^2,\,cX)$,
+\begin{equation}
+  \mathcal L = \underbrace{4\beta R + 2\beta^2R^2}_{f(R)}
+  - c(\nabla\Psi)^2 - 4a\Psi^2 + 2a^2\Psi^4
+  - 4a\beta R\Psi^2 - \beta c\,R(\nabla\Psi)^2 + \tfrac12 c^2(\nabla\Psi)^4 .
+  \label{eq:expansion}
+\end{equation}
+The curvature sector is $f(R)=4\beta R + 2\beta^2 R^2$: \emph{Starobinsky} $R^2$ gravity.
+
+\section{Ghost-freedom}
+
+\subsection{The eigenvalue-degeneracy lemma}
+Write the $O(\epsilon^2)$ term of $-\mathrm{Tr}\ln(\mathbb1-\epsilon M)$ as
+$\tfrac12\mathrm{Tr}(M^2)$. Decomposing $M=\tfrac{\tau}{d+1}\mathbb1+\hat M$ into trace and
+traceless parts, $\mathrm{Tr}(M^2)=\tfrac{\tau^2}{d+1}+\mathrm{Tr}(\hat M^2)$. The scalar
+piece $\tau^2\sim R^2$ is healthy; the coefficient of the \emph{tensor} invariant
+$R_{\mu\nu}R^{\mu\nu}$---the source of the massive spin-2 ghost---is
+$\propto\mathrm{Tr}(\hat M^2)$, the traceless part of the induced-metric spectrum.
+\begin{lemma}
+The $R_{\mu\nu}R^{\mu\nu}$ ghost coefficient of a GQRE gravity action is controlled entirely
+by the eigenvalue degeneracy of $M=g^{-1}\bar g$. A conformal induced metric ($M=\Omega^2\mathbb1$)
+or a disformal one ($M$ two-fold degenerate) has $\mathrm{Tr}(\hat M^2)$ depending only on
+scalars, and produces no $R_{\mu\nu}R^{\mu\nu}$; a Ricci-tensor induced metric produces it.
+\end{lemma}
+For \eqref{eq:induced} the curvature enters only through the scalar $R$ inside $A$, so
+$R_{\mu\nu}R^{\mu\nu}$ is \emph{structurally absent}.
+
+\subsection{No Ostrogradsky ghost}
+The action \eqref{eq:lag} is algebraic in $(R,\Psi,X)$ with
+\begin{equation}
+  f_{RR} \;=\; \frac{3\beta^2}{A^2} + \frac{\beta^2}{(A+cX)^2} \;>\;0
+  \quad\text{identically.}
+  \label{eq:frr}
+\end{equation}
+Since $f_{RR}\neq0$ a scalaron exists, and $f(R,\Psi,X)$ Legendre-reduces to a second-order
+two-scalar-tensor theory $\lambda R - U(\lambda,\Psi,X)$ (Brans--Dicke coupling plus
+$k$-essence). No Ostrogradsky ghost arises; the ``companion-term'' obstruction of
+higher-order scalar-tensor theories applies only in the $f_{RR}=0$ case, which the genuine
+$R^2$ term \eqref{eq:expansion} excludes.
+
+\subsection{Covariant field equations}
+Varying $\int\sqrt{-g}\,f(R)$ gives (verified by symbolic tensor computation)
+\begin{equation}
+  f_R R_{\mu\nu} - \tfrac12 f g_{\mu\nu} + \big(g_{\mu\nu}\Box - \nabla_\mu\nabla_\nu\big)f_R = 0 .
+  \label{eq:fieldeq}
+\end{equation}
+Every higher-derivative term is a derivative of the \emph{scalar} $f_R$ (the healthy
+scalaron mode); there is no $\Box R_{\mu\nu}$ or $R_{\mu\alpha}R^\alpha{}_\nu$, i.e.\ no
+propagating spin-2 ghost. Ghost-freedom is thus confirmed by three independent routes.
+
+\section{Unitarity as a local field theory}
+
+In the Einstein frame the theory is gravity plus two scalars (the scalaron $\lambda$ and
+the informational field $\Psi$) with field-space metric
+\begin{equation}
+  G_{IJ}=\begin{pmatrix}\tfrac{3F'^2}{2\Omega^2}+\tfrac{k_\Psi}{\Omega} & \tfrac{3\alpha F'}{\Omega^2}\\[4pt]
+  \tfrac{3\alpha F'}{\Omega^2} & \tfrac{6\alpha^2}{\Omega^2}\end{pmatrix},
+  \qquad
+  \det G_{IJ}=\frac{6\alpha^2 k_\Psi}{\Omega^3}.
+  \label{eq:GIJ}
+\end{equation}
+The nonminimal mixing $F'$ cancels from the determinant. For the model
+($F=8\beta(1-a\Psi^2)$, $\alpha=4\beta^2$, $k_\Psi=2c$) one finds $\det G_{IJ}=\tfrac38\beta c$,
+positive for all $\beta,c>0$ (any $a$). A positive-definite kinetic metric plus a
+potential bounded below---the full untruncated potential $V=4\ln(1+a\Psi^2)\to+\infty$---
+gives a Hamiltonian bounded below, hence unitary quantization. Ghost-freedom and unitarity
+are the \emph{same} positivity.
+
+\section{Unitarity as an emergent theory}
+
+If $\Psi$ is fundamental, the previous section suffices. The deeper GfE aspiration is that
+$\Psi$ (and the metric) \emph{emerge} from microscopic degrees of freedom; unitarity then
+requires the coarse-graining to be information-preserving.
+
+\paragraph{Sufficiency criterion.}
+By the Petz theorem a channel is sufficient (relative-entropy preserving, hence unitary on
+the relevant states) iff a recovery map exists. In the geometric-quantum-mechanics picture
+the state manifold is K\"ahler (Fubini--Study $=$ quantum Fisher metric), and unitary
+evolution is a Killing isometry of it \cite{ashtekar1999,caticha2019}. A submanifold
+inherits unitarity iff it is a \emph{holomorphic} submanifold; coherent-state families
+(holomorphic, K\"ahler) are sufficient, thermal/mixed families are not.
+
+\paragraph{Type III and modular theory.}
+Because GfE uses relative entropy for operator-valued metrics---the von Neumann/Araki
+setting---the correct framework is Tomita--Takesaki modular theory. Two points are decisive.
+(i)~The modular flow $\sigma_t(x)=\Delta^{it}x\Delta^{-it}$ is a \emph{unitary} automorphism
+group; the vacuum is a pure vector state whose KMS character is the (unitary) Unruh--modular
+temperature, \emph{not} a dissipative thermal bath---so the entropic-force decoherence of
+\cite{carney2025} does not apply. (ii)~By Takesaki's theorem a state-preserving conditional
+expectation onto a subalgebra $N$ exists iff $N$ is invariant under the modular flow. Hence:
+\begin{criterion}
+The emergence of $\Psi$ is unitary iff the subalgebra $N_\Psi$ is invariant under the
+vacuum modular flow, $\sigma_t(N_\Psi)=N_\Psi$.
+\end{criterion}
+
+\paragraph{The check against Bianconi's operators.}
+Bianconi's explicit construction \cite{bianconi2024gfe,bianconi2024quantum} settles the
+criterion. (a)~Her true metric $\tilde g=1\oplus g_{\mu\nu}$ has \emph{null entropy}
+($\mathrm{Tr}\,g\ln g^{-1}=0$, all eigenvalues unity), i.e.\ it is the tracial state, whose
+modular flow is trivial: invariance under $\sigma_t^{\tilde g}$ is automatic. (b)~Her
+induced metric is block diagonal in the Dirac--K\"ahler grading,
+$\tilde G = G_{(0)}\oplus G_{(1)}^{\mu\nu}$, and $\Psi$ is the 0-form scalar $\phi$. A block-diagonal
+$\tilde G$ has block-diagonal $\tilde G^{it}$, so $\sigma_t^{\tilde G}$ preserves the grading
+and fixes the scalar sector. Both modular flows preserve $N_\Psi$; the criterion holds and
+the emergence is unitary. Numerically the relative entropy $S(\tilde g\|\tilde G)$ is
+preserved exactly under the grading reduction, whereas a grade-mixing induced metric would
+strictly decrease it (open system). Block diagonality is precisely what delivers unitarity.
+
+\section{Second quantization}
+
+Unitarity is decided at the free (Gaussian) level, where the second quantization is explicit.
+The quadratic action gives free fields on a Fock space carrying the Dirac--K\"ahler grading,
+with grading operator $\Gamma$ ($+1$ on 0-forms, $-1$ on 1-forms). A subtlety must be faced
+directly: Bianconi's Dirac operator $D$ (Eq.~27, $D|\Phi\rangle=\delta\omega\oplus d\phi$)
+\emph{mixes} the grades---it is chiral, $\{\Gamma,D\}=0$, so the \emph{dynamics} is
+grade-mixing. If the vacuum modular flow inherited this mixing, $N_\Psi$ would leak and the
+emergence could fail to be unitary.
+
+It does not, because the modular structure is generated by the induced metric $\tilde G$,
+\emph{not} by $D$. Since $\tilde G$ is block diagonal, $[\Gamma,\tilde G]=0$ and the modular
+Hamiltonian $K=-\ln\tilde G$ satisfies $[\Gamma,K]=0$; the one-particle modular flow
+$e^{iKt}$ preserves each grade sector. The vacuum modular flow on Fock space is the
+$\Gamma$-functor (Bogoliubov second quantization) of this one-particle flow, so by
+functoriality it preserves the Fock grading and fixes the 0-form field subalgebra $N_\Psi$.
+The distinction is the crux: \emph{the dynamics may mix grades, but the vacuum modular flow
+does not}, and it is the modular flow that governs Petz/Takesaki sufficiency. The
+interactions in \eqref{eq:expansion} are grade covariant, so the lift survives
+perturbatively. The genuinely remaining task---the fully non-perturbative interacting
+construction (interacting vacuum, renormalizability, the Type~III algebra)---is the ordinary
+hard problem of quantum field theory, not a threat to unitarity: with the ghost absent and
+the modular flow grade preserving, unitarity is inherited from the free-level grading
+structure.
+
+\paragraph{A caveat at the non-perturbative level.} This statement must be sharpened by a
+feature of the parent theory. Its thermodynamic analysis shows that GfE universes are
+\emph{locally thermal}---carrying local temperatures and pressures---a property its author
+explicitly identifies as one that ``should be taken into account for a second quantization''
+\cite{bianconi2025thermo}. Local thermality is not in itself a loss of unitarity: the vacuum
+of a Type~III algebra is KMS (thermal) with respect to its own modular flow, by the
+Bisognano--Wichmann property, while evolving unitarily. The non-perturbative unitarity of the
+theory therefore hinges on which thermality this is. If the local temperatures are the
+modular-KMS temperatures of the vacuum, the emergence is unitary as argued above. If instead
+they signal coupling to a genuine dissipative bath, the reduced dynamics is an open,
+decohering system, as shown for thermal-mediator entropic gravity by Carney et al.\
+\cite{carney2025}. Discriminating between these---modular-KMS versus dissipative bath---is
+precisely the content of the open second-quantization problem. We resolve it below in favour of
+the modular-KMS reading, and reduce what remains to a strictly narrower question.
+
+\paragraph{A checkable criterion for the conditional.} The condition is not, however, a matter
+of taste: the information-geometric reconstruction of quantum theory supplies an explicit test
+of which case obtains. In Caticha's entropic dynamics---the methodological ancestor of any
+``geometry from entropy'' construction, in which dynamics is generated by entropic updating on
+a statistical manifold---the entropic flow reduces to \emph{unitary} (linear Schr\"odinger)
+evolution if and only if it is a \emph{Hamilton--Killing flow}: a flow that preserves both the
+symplectic form and the information (Fisher--Rao) metric on the space of configurations, the
+joint preservation of which is exactly the K\"ahler condition underlying complex quantum
+amplitudes \cite{caticha2019}. A flow that preserves the symplectic structure but \emph{not}
+the metric is dissipative---a gradient descent that leaks relative entropy. The algebraic
+mirror of the same dichotomy is Petz sufficiency: the coarse-graining that produces the
+induced metric $\tilde G$ from the matter fields preserves quantum relative entropy, and is
+reversible by the Petz recovery map, if and only if it saturates the data-processing
+inequality \cite{petz1986}. The two statements are one criterion in two languages---the
+emergence is unitary precisely when the relative-entropy flow is an \emph{isometry of the
+information metric}. This converts the open caveat into a concrete calculation: whether GfE's
+relative-entropy drift is a Killing vector of the Fisher metric it extremizes. Applied to GfE's
+explicit structure, the criterion settles the alternative.
+
+\paragraph{Settling the alternative.} The dissipative-bath disjunct is excluded structurally,
+not merely disfavoured, by four independent facts. \emph{(i)~There is no reservoir.} The parent
+theory's thermodynamic analysis states that the local $k$-temperature is ``inherently associated
+with the geometry of spacetime rather than the quantum fields,'' and is ``distinct from horizon
+temperatures associated with quantum fields on curved spacetime'' \cite{bianconi2025thermo}; the
+temperature labels the metric's own relative entropy. The Carney open-system result
+\cite{carney2025}, by contrast, is contingent on an external heat bath coupled to a thermalised
+mediator and traced out---apparatus GfE does not contain---so its decoherence is inapplicable.
+\emph{(ii)~The unitary signature is present.} A modular automorphism preserves relative entropy
+(it is an isometry), whereas a dissipative Lindblad semigroup strictly decreases it toward
+equilibrium; Section~6 established that $S(\tilde g\|\tilde G)$ is preserved \emph{exactly} under
+the block-diagonal grading reduction---a Petz-sufficient conditional expectation---which is the
+modular-KMS fingerprint, not the bath one. \emph{(iii)~The cosmological arrow is not a loss of
+unitarity.} The statement that the GfE entropy of the universe increases in time is a statement
+about \emph{coarse-grained} entropy, which rises under unitary evolution as well; the
+fine-grained relative entropy, which is what discriminates, is conserved. \emph{(iv)~The dynamics
+is conservative.} The field equations are second order and time-reversible with a Bianchi-conserved
+stress tensor, and the fork's Hamiltonian is bounded below ($\det G_{IJ}=\tfrac38\beta c>0$), so
+the vacuum is stationary and does not spontaneously radiate. All four arrows point the same way:
+the local thermality is the modular-KMS temperature of the vacuum, and the emergence is unitary.
+
+What remains open is strictly narrower than the original dichotomy. It is the parent theory's
+own flagged sub-question---whether, in the full non-perturbative continuum theory, the geometric
+$k$-temperature is accompanied by a genuine radiation of gravitons \cite{bianconi2025thermo},
+i.e.\ whether the modular Hamiltonian $K=-\ln\tilde G$ fails to coincide with the physical
+generator of time translations. Breaking the vacuum's stationarity in this way would require the
+discrete-to-continuum limit to introduce a coarse-graining that is \emph{not} block diagonal and
+hence Petz-insufficient---which is the same open edge as the ultraviolet completion below, not an
+independent pathology. Within GfE as a closed theory, unitarity is now the default, and it is the
+would-be dissipation that must be exhibited.
+
+\paragraph{Settling the residual: the radiation is unitary.} That last sub-question, too, admits
+an answer, because the ``radiation of gravitons'' it invokes can only be of the unitary kind.
+First, the $k$-temperature is a \emph{modular} temperature: Bianconi defines it thermodynamically,
+$1/T_k=\partial s_k/\partial\varepsilon_k$, as the conjugate of the von Neumann entropy of the
+geometric degrees of freedom carried by $\tilde G$, which is exactly the KMS temperature of the
+modular flow generated by $K=-\ln\tilde G$. A KMS vacuum is thermal with respect to its own
+modular Hamiltonian and that flow is a unitary automorphism group (Tomita--Takesaki); the
+thermal character is the Unruh--Bisognano--Wichmann kinematic feature of a pure vacuum, not a
+dissipative flux. Second, any genuine particle content is unitary Bogoliubov production. The
+would-be radiation is the response of the healthy massless graviton ($c=0$) to the time-dependent
+classical background; such a response is a Bogoliubov transformation between in- and out-Fock
+spaces, and by Shale's theorem \cite{shale1962,wald1994} it is unitarily implementable precisely
+when the Bogoliubov $\beta$-coefficients are Hilbert--Schmidt (square-summable). The
+maximal-curvature bound $R_{\max}=1/\beta$ of Section~7 caps the curvature that sources
+production, which is exactly the condition that renders the $\beta$-coefficients square-summable;
+graviton production is therefore unitary squeezing, as in ordinary inflationary perturbation
+theory---a change of Fock basis, not a loss. The one marquee result thus secures two conclusions:
+the curvature cap that resolves singularities is the same cap that makes the emergent radiation
+unitary. What then remains is not a question about radiation at all but the existence and
+$*$-automorphism property of the fully interacting continuum dynamics---the universal problem of
+interacting quantum field theory and quantum gravity, on which this realization sits on the
+favourable, ghost-free, asymptotically-safe-candidate side. The three structural results of this
+paper each close one route to non-unitarity---ghost-freedom (the spectrum), maximal curvature
+(the production), and the tracial/Petz-sufficient reduction (the coarse-graining)---and what
+survives is only the ordinary hard problem of constructing the interacting theory, which is not a
+dissipation and not special to GfE.
+
+\section{Particle spectrum and UV completion}
+
+\paragraph{Spectrum.} Linearizing about flat space, the graviton propagator splits into
+spin-2 and spin-0 sectors. The spin-2 inverse propagator is $\propto a\,k^2 - c\,k^4$, whose
+would-be massive pole at $k^2=a/c$ is the spin-2 ghost; it is present only if $c\neq0$, where
+$c$ is the coefficient of $R_{\mu\nu}R^{\mu\nu}$. The realization \eqref{eq:expansion} has
+$c=0$, so the spin-2 sector is purely Einstein: a single \emph{massless} graviton, no ghost.
+The spin-0 sector carries a massive scalaron with $M^2=a/(6b)=1/(3\beta)>0$ (the Starobinsky
+mass). Both poles have positive residue: the spectrum is a massless graviton plus a healthy
+massive scalaron. This is ghost-freedom at the propagator level, and it isolates the single
+operator---$R_{\mu\nu}R^{\mu\nu}$---whose reintroduction would spoil it.
+
+\paragraph{Effective-field-theory status.} Because $c=0$ the spin-2 sector is two-derivative,
+so the theory has general-relativistic UV behavior and is not power-counting renormalizable:
+it is a \emph{local} $f(R,\Psi,X)$ effective field theory with cutoff $\sim M_{\rm Pl}$. This
+is the Stelle trade-off in its sharpest form: quadratic gravity $R+R^2+R_{\mu\nu}^2$ is
+renormalizable but carries the spin-2 ghost, whereas the ghost-free choice $R+R^2$ ($c=0$) is
+an EFT. The realization takes the unitary side of the trade-off.
+
+\paragraph{Maximal curvature.} The full pure-gravity sector is not merely $R^2$ but the entire
+logarithm, $f(R)=-4\ln(1-\beta R)$. One has $f'(R)=4\beta/(1-\beta R)>0$ and
+$f''(R)=4\beta^2/(1-\beta R)^2>0$ for all $R<1/\beta$, with both diverging at $R=1/\beta$. The
+point $\beta R=1$ is therefore not a ghost or a UV pole but a \emph{maximal curvature}
+$R_{\max}=1/\beta$: a field-space boundary at which the effective Planck mass $f'$ diverges. If
+$\beta\sim M_{\rm Pl}^{-2}$ the bound is Planckian, and the capping of curvature is
+singularity-resolution behavior consistent with the singularity avoidance reported for the
+parent theory \cite{bianconi2024gfe}. The Einstein-frame potential is bounded on
+$R<R_{\max}$, and the scalaron mass reduces to $1/(3\beta)$ as $R\to0$.
+
+\paragraph{UV completion.} It is worth stating plainly what the construction is \emph{not}. The
+higher-curvature tower is a series in the Ricci \emph{scalar} $R$---local operators---and does
+not improve the ultraviolet behavior. Moreover, despite the ``quantum relative entropy'' and
+Dirac-operator language, the parent GQRE is \emph{local}: the trace in $\mathcal L=\mathrm{Tr}[\tilde g\ln\tilde G^{-1}]$
+is over the finite form/tensor indices of $\tilde g = 1\oplus g_{\mu\nu}$, not a functional
+trace over a Hilbert space, and $D=\delta\oplus d$ is a first-order differential operator
+producing local kinetic terms rather than a Connes spectral triple. There is therefore no
+nonlocal spectral form factor: with $c=0$ the graviton sector is two-derivative (Einstein),
+one-loop integrals diverge as $\int^\Lambda k^3\,dk/k^2\sim\Lambda^2$, and the theory is a
+non-renormalizable local EFT. Ultraviolet finiteness in the manner of infinite-derivative
+gravity---a propagator suppressed by an \emph{entire} form factor $e^{-\Box/M^2}$, for which
+$\int k^3 e^{-k^2/M^2}dk/k^2$ is finite---is \emph{not} delivered by the construction. It would
+require genuinely nonlocal structure, obtained either by adding an infinite-derivative form
+factor or by promoting the pointwise tensor relative entropy to a functional (Araki,
+second-quantized) one; either is a modification of the theory and coincides with the open
+second-quantization problem. As it stands the theory is a ghost-free local EFT with cutoff
+$\sim M_{\rm Pl}$ and a Planckian maximal curvature, not a UV-complete quantum gravity.
+
+\paragraph{Asymptotic safety: a favourable, not a finished, UV.} That the theory is a local EFT
+does not preclude a non-perturbative UV completion of the Weinberg (asymptotic-safety) type, in
+which the continuum limit is taken at a non-Gaussian fixed point of the functional
+renormalization group rather than by adding nonlocal structure. Two features make the present
+realization a \emph{favourable} candidate rather than a generic one. First, its pure-gravity
+sector is a pure $f(R)$ theory ($c=0$, no $R_{\mu\nu}R^{\mu\nu}$): precisely the truncation
+class in which the FRG has most robustly located a gravitational fixed point, from the original
+$R+R^2$ analyses to full $f(R)$ and polynomial truncations that find a fixed point with only a
+\emph{finite} number---of order three---of relevant (UV-attractive) directions and complex
+critical exponents of moderate size \cite{codello2009,falls2016}, so that predictivity survives
+the infinite tower of couplings. Second, the ghost-freedom that we established at the propagator
+level is exactly what an asymptotically safe trajectory must possess in its physical spectrum;
+the notorious spin-2 mode that plagues quadratic-gravity fixed points is absent here by
+construction. We are careful about the status of this statement: the functional fixed-point
+studies face a genuine over-constraint tension in the single-metric $f(R)$ approximation
+\cite{dietz2013}, one that is relieved---and the fixed point rendered more robust---by the
+exponential parametrization of the metric and by bimetric/essential schemes. The correct test of
+whether \emph{this} theory is asymptotically safe is therefore not a matching of its classical
+$\{4\beta,2\beta^2\}$ coefficients to fixed-point values---those are infrared data and carry no
+UV information---but an integration of the FRG flow to check that the theory's trajectory is
+pulled into the fixed point's finite-dimensional critical surface. That computation is not done
+here. What we can state is that the realization sits, ghost-free, inside the truncation class
+for which the asymptotic-safety evidence is strongest, making it a firmer candidate for a
+predictive UV completion than a generic higher-derivative EFT.
+
+\section{The interacting continuum limit}
+
+The residual left by every preceding section is the same one: the existence of the fully
+interacting continuum theory. For a ghost-free, non-renormalizable but asymptotically safe
+theory this has a precise meaning---the theory \emph{is} the renormalization-group trajectory
+emanating from a non-Gaussian ultraviolet fixed point (NGFP) along its relevant directions, tuned
+so that the infrared endpoint reproduces the classical action. We do not claim a constructive
+(Osterwalder--Schrader) proof; no such proof exists for any four-dimensional gravity. We claim
+the weaker but concrete statement that the fork is a viable \emph{candidate} for this
+construction, and we make its fork-specific content explicit and computable.
+
+\paragraph{The fixed point (established).} In the Einstein--Hilbert truncation the NGFP is
+well established: with the optimized (Litim) cutoff the fixed point sits at
+$g_*\lambda_*\simeq0.12$--$0.14$ (a scheme-robust universal product, the individual $g_*,\lambda_*$
+being scheme dependent) with a complex pair of UV-attractive critical exponents, e.g.\
+$\theta=1.475\pm3.043\,i$ \cite{litim2004,codello2009}. In polynomial $f(R)$ truncations the fixed
+point persists and stabilizes as the order grows, and the number of relevant (UV-attractive)
+directions converges to \emph{three}---identified with the couplings of the cosmological
+constant, the Einstein--Hilbert term, and $R^2$---with all of $R^3$ and higher becoming
+increasingly irrelevant (near-Gaussian scaling) \cite{codello2009,falls2016,falls2013}. The
+leading exponents at, e.g., the $R^8$ order are a complex pair $2.407\pm2.545\,i$ and a real
+relevant $1.398$ \cite{codello2009}. The mechanism is elementary: $g=Gk^2$ has canonical
+dimension $+2$, so a single interaction term, $\beta_g=2g-cg^2$, already produces a nontrivial
+zero $g_*=2/c$ with $\theta=-\beta_g'(g_*)=2>0$; the quantum correction that would drive $G$ to
+strong coupling instead pins it, rendering the ultraviolet finite.
+
+\paragraph{Where the fork sits (computed here).} The pure-gravity sector $f(R)=-4\ln(1-\beta R)$
+is analytic at the origin with $c_n\equiv f^{(n)}(0)/n!=4\beta^n/n$: $c_1=4\beta$ (Einstein),
+$c_2=2\beta^2$ (Starobinsky), $c_3=\tfrac43\beta^3,\dots$ Three facts follow. \emph{(i)~The
+maximal curvature is the radius of convergence.} The series $\sum c_n R^n$ has radius
+$\lim_n c_n/c_{n+1}=1/\beta=R_{\max}$; the field-space boundary of Section~7 is exactly the edge
+of the effective-theory expansion, an EFT horizon rather than a fundamental boundary of
+spacetime. \emph{(ii)~The fork is a one-parameter ray.} Every coupling is fixed by the single
+scale $\beta$, so the dimensionless invariants $r_n\equiv c_n c_1^{n-2}/c_2^{n-1}$ are pure
+numbers---$r_3=\tfrac43,\,r_4=2,\,r_5=\tfrac{16}5,\,r_6=\tfrac{16}3,\dots$---and, once $\beta$ is
+fixed by the infrared (the Newton/Starobinsky scale), \emph{every higher coupling is a
+prediction}, not a parameter. A one-parameter ray fits comfortably inside a three-dimensional
+critical surface, which is the necessary condition for the fork's infrared action to be the
+endpoint of a UV-complete trajectory. \emph{(iii)~The log is the infrared, not the fixed point.}
+Scale invariance in $d=4$ forces the fixed-point function to grow as $f_*(R)\sim R^2$ at large
+$R$, whereas the fork's logarithm is defined only for $R<1/\beta$ and, made dimensionless
+($\tilde f=k^{-4}(-4\ln(1-\beta k^2\tilde R))$), flows to zero in the ultraviolet. The fork is
+therefore the infrared assembly of the relevant couplings the NGFP fixes, and its
+maximal-curvature boundary is \emph{replaced}, above the handoff scale $R\sim1/\beta\sim
+M_{\rm Pl}^2$, by the global fixed-point function $f_*\sim R^2$. The singularity-capping of
+Section~7 is thus the low-energy shadow of a UV completion that is itself boundary-free.
+
+\paragraph{The scalar sector is ultraviolet-benign (computed here).} The matter interactions of
+\eqref{eq:expansion} sort cleanly by canonical dimension in $d=4$. The two potentially dangerous
+higher-derivative operators---the disformal $R(\nabla\Psi)^2$ and the $k$-essence
+$(\nabla\Psi)^4$---have coupling dimensions $-2$ and $-4$ and are therefore \emph{irrelevant}:
+the Fisher/disformal structure that defined the induced metric is an infrared dressing, not an
+ultraviolet actor, and does not obstruct the continuum limit. The marginal couplings are the
+wavefunction normalization, the $\Psi^4$ self-coupling, and the nonminimal $R\Psi^2$; these are
+of exactly the type that gravitational fluctuations can carry to an interacting, ``gravity
+induced'' matter fixed point \cite{eichhorn2019}. Only the $\Psi^2$ mass is relevant---a single
+tuning, as expected for a light scalar.
+
+\paragraph{What is established and what is open.} Established (by the cited literature, verified
+against the primary sources): the NGFP exists, is stable under extension of the truncation, and
+has a finite-dimensional critical surface. Computed here: the fork occupies a one-parameter ray
+inside that surface, its higher couplings are predictions, its maximal-curvature boundary is an
+EFT artifact resolved by the global fixed-point function, and its scalar sector is UV-benign.
+As a direct check we integrated the exact single-metric $f(R)$ fixed-point equation of
+Dietz--Morris \cite{dietz2013} (equivalently Codello--Percacci--Rahmede \cite{codello2009}) in a
+polynomial truncation and recovered the non-Gaussian fixed point at the scheme-robust universal
+value $g_*\lambda_*\simeq0.1$, confirming that the fork's $f(R)$ class sits at the established
+NGFP. Genuinely open, and stated plainly: (a)~whether the fork's \emph{exact} infrared ratios
+$r_n$ are reproduced by a bona fide NGFP trajectory requires integrating the full
+\emph{RG-improved} functional flow, and this we have implemented but not brought to a trustworthy
+conclusion. The improved flow (with the implicit $\partial_t f'$, $\partial_t f''$ back-reaction)
+reproduces the fixed point at the universal $g_*\lambda_*$, but its linearization in a low-order
+polynomial truncation is contaminated by the well-known small-propagator-denominator instability
+of $f(R)$ truncations---at the fixed point the tensor and scalar inverse propagators are of order
+$10^{-2}$, so their inverse-square appears with a factor of order $10^3$ on the worst-determined
+high couplings and generates spurious critical exponents. A global pseudo-spectral (Chebyshev
+collocation) treatment, which is the method the literature uses to bypass this instability and
+which we validated to machine precision on problems with known spectra, does not converge for
+this \emph{singular} boundary-value problem under a direct Newton solve---the movable propagator
+singularities and the regularity crossings require the parameter-continuation machinery that the
+asymptotic-safety groups run in private code. We confirmed, moreover, that no turn-key public
+code reproduces $f_*(R)$ together with its critical spectrum: the community's shared tools stop at
+beta-function derivation. Extracting the physical spectrum (and hence a reliable trajectory) is
+therefore a well-posed but externally-gated computation---the honest next step, requiring either
+that dedicated machinery or a substantial from-scratch numerical build. (b)~the dimension of the critical surface is itself scheme and parametrization
+dependent---single-metric polynomial truncations give three relevant directions, while the
+exponential-parametrization global solutions of Ohta--Percacci--Vacca give two
+\cite{ohta2015}---and the underlying Dietz--Morris over-constraint of the exact $f(R)$ equation
+\cite{dietz2013} is relieved but not uncontroversially settled; (c)~none of this is a
+constructive-field-theory proof. What we can assert is that the interacting continuum limit of
+the fork is not an isolated hope but a specific, embeddable candidate: it sits, ghost-free and
+with a UV-benign matter sector, as a predictive one-parameter ray inside the best-supported
+fixed-point structure in the field.
+
+\section{Cosmology}
+
+\paragraph{Inflation.} The curvature sector is Starobinsky $R^2$; the standard slow-roll
+result is $n_s=1-2/N$, $r=12/N^2$, independent of the mass scale. For $N=50$--$60$ e-folds,
+$n_s\simeq0.960$--$0.967$ and $r\simeq0.003$--$0.005$, consistent with Planck
+($n_s=0.9649\pm0.0042$, $r<0.036$) and within LiteBIRD/CMB-S4 reach. An independent GfE
+inflation study \cite{inflation2025} finds the same Starobinsky-class $n_s$.
+
+\paragraph{Dark energy.} Treating the informational scalar as a quintessence proxy (its
+potential is quadratic near the minimum) in the Einstein--Boltzmann solver hi\_class
+\cite{hiclass} yields a viable cosmology ($\Omega_{\rm DE}=0.683$, age $13.84$~Gyr) with a
+\emph{thawing} equation of state that is always $w>-1$: $w(z{=}2)=-0.9995$ evolving to
+$w_0=-0.994$. This realizes Bianconi's ``always-positive dynamical cosmological constant''
+as an explicit $w(z)$ and leans, mildly, in the thawing direction currently favored by DESI.
+Being (in the frozen-$\Psi$ limit) minimally coupled, the model is GW-safe ($\alpha_T=0$).
+
+\section{Discussion}
+
+Every potential pathology of the construction---the spin-2 ghost, non-holomorphicity of the
+emergent state family, Petz contraction, entropic-force decoherence, non-sufficiency of the
+coarse-graining---turns out to be a single distinction in different guises:
+\[
+\begin{aligned}
+ &\text{action / coherent / }T{=}0\text{ / graded / modular-invariant} &&\text{(unitary),}\\
+ \text{vs.}\quad &\text{force / thermal / }T{>}0\text{ / grade-mixing / non-invariant} &&\text{(open).}
+\end{aligned}
+\]
+The construction sits on the unitary side of all of them for one structural reason: it is a
+deterministic relative-entropy \emph{action} built on a tracial ground state with a graded
+matter sector, not a thermodynamic force sourced by a bath.
+
+The operator-level modular argument of Section~6 lifts to the second-quantized level through the
+$\Gamma$-functor, and the modular-KMS-versus-bath question that this raises is settled there in
+favour of unitarity: the parent temperature is intrinsic geometric rather than a reservoir, the
+grading reduction is Petz-sufficient (relative-entropy preserving), the cosmological arrow is
+coarse-grained, and the dynamics is conservative. The residual graviton-radiation
+question is resolved in turn: the geometric temperature is modular (KMS, hence a unitary
+automorphism) and any real graviton production is unitary Bogoliubov squeezing, made Fock-space
+implementable by the maximal-curvature bound. The three structural results of the paper close the
+three routes to non-unitarity---ghost-freedom, maximal curvature, and the tracial/Petz-sufficient
+reduction---so that the only surviving open problem is the construction of the interacting
+continuum theory, which every quantum gravity shares and which is not a dissipation. For that
+construction Section~8 supplies an explicit candidate rather than a deferral: the fork is a
+predictive one-parameter ray inside the asymptotic-safety critical surface, with a UV-benign
+matter sector and a maximal-curvature boundary that resolves into the global fixed-point
+function. Our realization's unitarity thus rests on the same footing as GfE's own
+well-definedness, with the dissipative alternative structurally excluded at every level.
+
+\section{Conclusion}
+
+We have exhibited a ghost-free, unitary, Starobinsky-class realization of Gravity from
+Entropy, with a viable inflation-to-dark-energy cosmology. Ghost-freedom is established three
+ways; unitarity is established at the field-theory level and, at the operator level, verified
+against Bianconi's explicit operators via a Takesaki modular-invariance criterion. The single
+open edge coincides with GfE's own open second quantization. A companion program constructing
+that second-quantized field algebra explicitly is the natural next step.
+
+\begin{thebibliography}{99}
+\bibitem{jacobson1995} T.~Jacobson, \emph{Thermodynamics of spacetime}, Phys.\ Rev.\ Lett.\ \textbf{75}, 1260 (1995).
+\bibitem{verlinde2011} E.~Verlinde, \emph{On the origin of gravity and the laws of Newton}, JHEP \textbf{04}, 029 (2011).
+\bibitem{bianconi2024gfe} G.~Bianconi, \emph{Gravity from entropy}, Phys.\ Rev.\ D \textbf{111}, 066001 (2025), arXiv:2408.14391.
+\bibitem{bianconi2024quantum} G.~Bianconi, \emph{Quantum entropy couples matter with geometry}, J.\ Phys.\ A \textbf{57}, 365002 (2024), arXiv:2404.08556.
+\bibitem{bianconi2025thermo} G.~Bianconi, \emph{The thermodynamics of the gravity from entropy theory}, arXiv:2510.22545 (2026).
+\bibitem{inflation2025} U.~Thattarampilly and Y.~Zheng, \emph{Inflation from entropy}, Eur.\ Phys.\ J.\ C (2025), arXiv:2509.23987.
+\bibitem{carney2025} D.~Carney, M.~Karydas, T.~Scharnhorst, R.~Singh, J.~M.~Taylor, \emph{On the quantum mechanics of entropic forces}, Phys.\ Rev.\ X \textbf{15}, 031038 (2025), arXiv:2502.17575.
+\bibitem{stelle1977} K.~S.~Stelle, \emph{Renormalization of higher-derivative quantum gravity}, Phys.\ Rev.\ D \textbf{16}, 953 (1977).
+\bibitem{woodard2015} R.~P.~Woodard, \emph{Ostrogradsky's theorem on Hamiltonian instability}, Scholarpedia \textbf{10}, 32243 (2015).
+\bibitem{starobinsky1980} A.~A.~Starobinsky, \emph{A new type of isotropic cosmological models without singularity}, Phys.\ Lett.\ B \textbf{91}, 99 (1980).
+\bibitem{petz1986} D.~Petz, \emph{Sufficient subalgebras and the relative entropy of states of a von Neumann algebra}, Commun.\ Math.\ Phys.\ \textbf{105}, 123 (1986).
+\bibitem{takesaki1972} M.~Takesaki, \emph{Conditional expectations in von Neumann algebras}, J.\ Funct.\ Anal.\ \textbf{9}, 306 (1972).
+\bibitem{caticha2019} A.~Caticha, \emph{The entropic dynamics approach to quantum mechanics}, Entropy \textbf{21}, 943 (2019), arXiv:1908.04693.
+\bibitem{ashtekar1999} A.~Ashtekar and T.~A.~Schilling, \emph{Geometrical formulation of quantum mechanics}, in \emph{On Einstein's Path}, Springer (1999), gr-qc/9706069.
+\bibitem{connes1995} A.~Connes, \emph{Noncommutative geometry and reality}, J.\ Math.\ Phys.\ \textbf{36}, 6194 (1995).
+\bibitem{hiclass} M.~Zumalac\'arregui et al., \emph{hi\_class: Horndeski in the Cosmic Linear Anisotropy Solving System}, JCAP \textbf{08}, 019 (2017).
+\bibitem{codello2009} A.~Codello, R.~Percacci, C.~Rahmede, \emph{Investigating the ultraviolet properties of gravity with a Wilsonian renormalization group equation}, Ann.\ Phys.\ \textbf{324}, 414 (2009), arXiv:0805.2909.
+\bibitem{falls2016} K.~Falls, D.~F.~Litim, K.~Nikolakopoulos, C.~Rahmede, \emph{Further evidence for asymptotic safety of quantum gravity}, Phys.\ Rev.\ D \textbf{93}, 104022 (2016), arXiv:1410.4815.
+\bibitem{dietz2013} J.~A.~Dietz and T.~R.~Morris, \emph{Asymptotic safety in the $f(R)$ approximation}, JHEP \textbf{01}, 108 (2013), arXiv:1211.0955.
+\bibitem{litim2004} D.~F.~Litim, \emph{Fixed points of quantum gravity}, Phys.\ Rev.\ Lett.\ \textbf{92}, 201301 (2004), arXiv:hep-th/0312114.
+\bibitem{falls2013} K.~Falls, D.~F.~Litim, K.~Nikolakopoulos, C.~Rahmede, \emph{A bootstrap towards asymptotic safety}, arXiv:1301.4191 (2013).
+\bibitem{ohta2015} N.~Ohta, R.~Percacci, G.~P.~Vacca, \emph{Flow equation for $f(R)$ gravity and some of its exact solutions}, Phys.\ Rev.\ D \textbf{92}, 061501 (2015), arXiv:1511.09393.
+\bibitem{eichhorn2019} A.~Eichhorn, \emph{An asymptotically safe guide to quantum gravity and matter}, Front.\ Astron.\ Space Sci.\ \textbf{5}, 47 (2019), arXiv:1810.07615.
+\bibitem{shale1962} D.~Shale, \emph{Linear symmetries of free boson fields}, Trans.\ Amer.\ Math.\ Soc.\ \textbf{103}, 149 (1962).
+\bibitem{wald1994} R.~M.~Wald, \emph{Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics}, Univ.\ of Chicago Press (1994).
+\end{thebibliography}
+
+\end{document}

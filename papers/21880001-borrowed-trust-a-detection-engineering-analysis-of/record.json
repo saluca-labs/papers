@@ -1,0 +1,137 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21880002",
+ "concept_doi": "10.5281/zenodo.21880001",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21880002",
+   "doi": "10.5281/zenodo.21880002",
+   "version": null,
+   "publication_date": "2026-08-11",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 21880002,
+  "recid": "21880002",
+  "conceptrecid": "21880001",
+  "doi": "10.5281/zenodo.21880002",
+  "conceptdoi": "10.5281/zenodo.21880001",
+  "created": "2026-08-11T00:07:36.740447+00:00",
+  "metadata": {
+   "title": "Borrowed Trust: A Detection Engineering Analysis of Three Concurrent Signed-Binary Sideload Campaigns, August 2026",
+   "doi": "10.5281/zenodo.21880002",
+   "publication_date": "2026-08-11",
+   "description": "<p><em>Report. Saluca Labs threat research. Defensive use only.</em></p>\n\n<p>In the first ten days of August 2026, three separate campaigns distributing malicious VPN\nsoftware were in public circulation simultaneously, each reported by a different vendor about a\ndifferent investigation. This paper answers the question none of the individual reports set out to\nanswer: <strong>is this three detection problems or one?</strong></p>\n\n<p>The campaigns are the BoryptGrab-lineage infostealer distributed through approximately 292\nbrand-impersonation GitHub repositories (Arctic Wolf); the QuickFox VPN supply chain compromise\ndelivering the FDMTP implant, which persisted inside a signed vendor installer for roughly a year\n(Fortinet FortiGuard Labs); and the \"Free VPN for PC\" GitHub repository delivering Lumma Stealer\n(CYFIRMA).</p>\n\n<p>Two of the three share a single execution primitive, which the paper names <strong>borrowed\ntrust</strong>: the process that executes is legitimate, correctly signed, and behaving exactly as\ndesigned, while the malicious code is something that process resolves at runtime. A signature\nauthenticates the container; it asserts nothing about what the container loads after it starts.\nThe same inversion appears in the delivery chain, where a github.io redirect is consumed as though\nit certified a destination GitHub never inspected. Crucially, none of the trusted parties did\nanything wrong, so <strong>there is no defect to patch</strong> and the pattern will outlive these\nthree campaigns. The paper states explicitly where the synthesis is weaker: the third campaign is\na partial case whose first stage borrows nothing.</p>\n\n<p>Detections are ranked on survival under infrastructure rotation, because the largest campaign\nregenerates its payload roughly every sixty seconds and is designed to defeat conventional\nindicator sharing. Four detections survive rotation entirely and are argued as the tier-one set.</p>\n\n<p>Section 5 is the ledger of what this class makes undetectable, and it is the section the\nindividual vendor reports could not contain. Hash-based coverage is close to meaningless when the\narchive is rebuilt per request. Signature-based allowlisting fails by construction, in both\ndirections, because the signatures are not lying. A clean endpoint sweep is weak evidence for two\nopposite reasons: one campaign installs no persistence at all and leaves nothing behind, while the\nother only implants hosts running one of 26 named applications, so a quiet host may be untouched\nand fully exposed at the same time. For that campaign the correct control is a software inventory\ncheck against the affected version range, not a hunt for implant artifacts.</p>\n\n<p>None of the three campaigns was surfaced by a victim's own detection stack. All three were\nfound by threat researchers. That observation recurs across this series and has not yet failed to\nhold.</p>\n\n<p>The companion package at\n<a href=\"https://github.com/saluca-labs/borrowed-trust-detections\">saluca-labs/borrowed-trust-detections</a>\n(Apache-2.0) ships 22 Sigma rules, 12 YARA rules, 15 Defender XDR / Sentinel KQL queries, 16\nSplunk SPL searches, 24 Suricata rules, two read-only PowerShell hunt scripts, and a consolidated\nindicator set. Validation status is published alongside the content: the YARA and Sigma packs were\ncompiled and parsed with reproduction scripts included, the PowerShell executes, and the KQL, SPL\nand Suricata content was authored against published schemas but not executed. Limits are stated\nplainly: no victim forensic artifacts, no independent verification, no samples analysed by the\nauthors, all ATT&amp;CK mappings inferred rather than vendor-supplied, and attribution repeated as\nother researchers' assessment rather than asserted as fact.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "keywords": [
+    "detection engineering",
+    "threat detection",
+    "DLL side-loading",
+    "supply chain security",
+    "infostealer",
+    "code signing",
+    "MITRE ATT&CK",
+    "Sigma",
+    "YARA",
+    "Suricata",
+    "indicators of compromise",
+    "borrowed trust"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "10.5281/zenodo.21686547",
+     "relation": "isSupplementTo",
+     "resource_type": "publication-report",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.21752846",
+     "relation": "isSupplementTo",
+     "resource_type": "publication-report",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.21770781",
+     "relation": "isSupplementTo",
+     "resource_type": "publication-workingpaper",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "https://github.com/saluca-labs/borrowed-trust-detections",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://arcticwolf.com/resources/blog/fake-github-repositories-deliver-boryptgrab-lineage-infostealer/",
+     "relation": "references",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://www.fortinet.com/blog/threat-research/quickfox-supply-chain-attack-used-to-deploy-fdmtp-implant",
+     "relation": "references",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://www.cyfirma.com/research/github-abused-to-spread-malware-disguised-as-free-vpn/",
+     "relation": "references",
+     "scheme": "url"
+    }
+   ],
+   "resource_type": {
+    "title": "Report",
+    "type": "publication",
+    "subtype": "report"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21880001"
+      }
+     }
+    ]
+   },
+   "notes": "Built entirely from three published vendor research writeups (Arctic Wolf, Fortinet FortiGuard Labs, CYFIRMA). No victim forensic artifacts, no independent verification, no samples analysed by the authors. All MITRE ATT&amp;CK mappings are the authors' inference, not vendor-supplied. Attribution statements repeat the source vendors' assessments and are not adjudicated fact. Defensive material only: no exploitation guidance, offensive code, or targeting data. Current to 2026-08-10; the QuickFox campaign was the freshest of the three and is the most likely to have moved."
+  },
+  "files": [
+   {
+    "filename": "borrowed-trust-v1.0.md",
+    "size": 21369,
+    "checksum": "md5:5d30ed6b46180592de366651065e9fc3"
+   },
+   {
+    "filename": "borrowed-trust-v1.0.pdf",
+    "size": 274915,
+    "checksum": "md5:b184a5e7cdd8ed556e760cf7661c6932"
+   }
+  ]
+ }
+}

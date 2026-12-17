@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773140",
+ "concept_doi": "10.5281/zenodo.20773139",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20773140",
+   "doi": "10.5281/zenodo.20773140",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20773140,
+  "recid": "20773140",
+  "conceptrecid": "20773139",
+  "doi": "10.5281/zenodo.20773140",
+  "conceptdoi": "10.5281/zenodo.20773139",
+  "created": "2026-06-20T11:02:22.524183+00:00",
+  "metadata": {
+   "title": "Complexity as Curriculum: Structural Analogies Between Metaheuristic Search, Information-Theoretic Network Complexity, and Structured Learning in AI Systems",
+   "doi": "10.5281/zenodo.20773140",
+   "publication_date": "2026-06-20",
+   "description": "<p>Modern AI research increasingly draws on ideas from optimization, information theory, and machine learning, yet the structural analogies across these domains remain underexplored and often informal. This paper identifies and defends three cross-domain analogies supported by existing preprint literature, treating each as a *heuristic reading* of structural parallels rather than a formally derived result. First, the intensification/diversification duality in population-based metaheuristics such as PSO and harmony search—where solutions begin with broad exploration and progressively narrow toward exploitation—shares a structural analogy with curriculum learning's progression from simpler to harder training conditions, in that both regulate the balance between exploration of new configurations and exploitation of accumulated knowledge over time. Second, the 'medium articulation' (MA) complexity measure for weighted directed graphs, which peaks at intermediate connectivity, is structurally analogous to empirical observations about neural network loss landscape geometry, where neither maximally chaotic nor maximally flat surfaces support efficient optimization—though this parallel is suggestive rather than formally unified, and the two formalisms operate over distinct parameter spaces. Third, centralized information broadcast in PSO (via global best g*) and in master-worker distributed SGD (via aggregated gradient redistribution) share an architectural pattern whose partial structural resemblance motivates the conjecture that both systems may be susceptible to corrupted global-signal injection, though the mechanisms differ and this vulnerability must be argued independently for each system. All three analogies are hedged appropriately: the sources are preprints and have not undergone peer review, and the connections are synthetic rather than empirically demonstrated. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2407.02419v4</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20773139"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_complexity-as-curriculum-structural-analogies-between-metahe_v2.pdf",
+    "size": 76494,
+    "checksum": "md5:5ab77ec11d257086318e3fb5536e0d43"
+   }
+  ]
+ }
+}

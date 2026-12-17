@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22980347",
+ "concept_doi": "10.5281/zenodo.20608573",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20608574",
+   "doi": "10.5281/zenodo.20608574",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 0
+  },
+  {
+   "recid": "20609591",
+   "doi": "10.5281/zenodo.20609591",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 1
+  },
+  {
+   "recid": "22980347",
+   "doi": "10.5281/zenodo.22980347",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22980347,
+  "recid": "22980347",
+  "conceptrecid": "20608573",
+  "doi": "10.5281/zenodo.22980347",
+  "conceptdoi": "10.5281/zenodo.20608573",
+  "created": "2026-09-26T20:56:20.320023+00:00",
+  "metadata": {
+   "title": "Supply-Chain Trust at Runtime: How Agent Skill Injection, Inference-System Fingerprinting, Distributed Attack Evasion, and Speculative Disclosure Define a New Execution-Time Threat Topology",
+   "doi": "10.5281/zenodo.22980347",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>Version 3 (2026-09-26) corrects a citation error in versions 1 and 2 and a false correction added in version 2, found by an independent audit and confirmed by re-checking every cited arXiv abstract. The inference-system fingerprinting findings, one of the four topics named in the title, were cited to arXiv:2605.29960; they come from arXiv:2605.29979 (Wimbauer et al., \"Fingerprinting Inference Systems of Large Language Models\"), which is now cited. arXiv:2605.29960 is the MemPoison memory-poisoning paper (Wang et al.); version 2 wrongly withdrew that correct attribution and published an editorial note and a citation integrity note saying it could not be verified. Both notes are deleted and the MemPoison attribution is restored. Version 3 also corrects the description of SkillSpector (a registry-side semantic scanner, not a runtime signal) and withdraws the argument that the ClawHub data show build-time and runtime signals to be orthogonal; describes the 75.8% MalSkillBench figure as a benchmark verification yield rather than an attack statistic; withdraws the unsupported claims that runtime integrity is the dominant unresolved problem and that the attacks have high success rates; corrects overstated wording about WebMCP and A2A; repairs three malformed citations of arXiv:2605.31593; and corrects the source count. The full list of corrections is at the top of the PDF, and the version 2 change log remains as an appendix with its erroneous citation paragraph marked as withdrawn. A follow-up review on the same day led to further fixes: distributed attacks are described as largely evading per-transcript monitors rather than being invisible to them, the shared structure is renamed observation before commitment (the source's term), the claim that post-hoc filtering is insufficient is limited to the speculative tool-call paper, an unsupported remark about well-aligned models is removed, and the Section 3.4 falsification test now uses a no-speculation baseline.</strong></p><p>Conventional software supply-chain security focuses on build-time artifacts: package hashes, signed binaries, dependency manifests. The emergence of LLM-based agentic systems introduces a parallel but distinct threat surface that operates at <em>runtime</em>, after the artifact has been delivered and before the user sees an output. This paper synthesizes five specific findings from recent cs.CR preprints to argue that runtime execution integrity is a distinct problem that build-time provenance controls do not address, and that it deserves to be treated as its own layer of agentic AI security.</p><p>The thesis, stated plainly: an attacker who cannot compromise a model's weights or a package's source code can still target the <em>execution context</em> (the inference system, the tool registry, the memory pipeline, the communication graph, and the speculative dispatch channel), and several recent preprints document such attacks evading the monitors, filters or detectors they were tested against. This is a heuristic reading that unifies mechanistically distinct attacks under a shared structural property (execution-context manipulation), not a derivation from a single formal model, and it does not claim that these attacks are uniformly successful or that this is the most important problem in agentic AI security.</p><p>The corpus sources span agent security (cs.CR), with findings drawn from: a runtime-verified benchmark of malicious agent skills in which the strongest skill-specific detector reaches 98.4% recall on code injection but collapses on prompt-injection and agent-control attacks [arXiv:2606.07131]; an inference-system fingerprinting study showing that hardware and software stack identity leaks through prompt-response deviations [arXiv:2605.29979]; a stateful monitoring study demonstrating that distributed agent attacks evade per-transcript monitors while completing hard cybersecurity tasks [arXiv:2605.31593]; a speculative tool-call privacy study showing that ghost tool calls irreversibly disclose user intent before commit [arXiv:2606.02483]; and a mid-session tool injection study identifying race-condition and lifecycle attacks in the WebMCP protocol [arXiv:2606.06387].</p><p>The primary falsification path: if a single-layer execution monitor that combines inference-deviation signatures, tool-registration provenance, and cross-account clustering achieves &lt;1% false positive rate at &gt;90% attack detection across all five attack classes simultaneously, the claim that these threats require <em>separate</em> runtime controls is falsified.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus; version 1 drafted 2026-06-09, version 3 revised 2026-09-26.</p><p><strong>Cited arXiv preprints:</strong> 2605.29960, 2605.29979, 2605.31593, 2606.01494, 2606.01508, 2606.02240, 2606.02483, 2606.06387, 2606.07131, 2606.07150</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20608573"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "saluca-runtime-execution-context-attacks-v3.pdf",
+    "size": 79147,
+    "checksum": "md5:c985a3e0c37818792670baa7e748d4ee"
+   }
+  ]
+ }
+}

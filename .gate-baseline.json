@@ -1,0 +1,7 @@
+{
+ "version": 2,
+ "written": "2026-12-16",
+ "rule": "debt may only shrink; see repo-merge-gate.md GATE-3",
+ "note": "ids are hashes of each finding; run `python -m gate run` to see them",
+ "entries": []
+}

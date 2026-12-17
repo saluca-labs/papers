@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520101",
+ "concept_doi": "10.5281/zenodo.20519755",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519756",
+   "doi": "10.5281/zenodo.20519756",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520101",
+   "doi": "10.5281/zenodo.20520101",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520101,
+  "recid": "20520101",
+  "conceptrecid": "20519755",
+  "doi": "10.5281/zenodo.20520101",
+  "conceptdoi": "10.5281/zenodo.20519755",
+  "created": "2026-06-03T04:07:40.477592+00:00",
+  "metadata": {
+   "title": "Self-Internalization, Categorical Provability, and the Geometry of Logical Structure: A Synthesis of Recent Advances in Categorical Logic, Modal Type Theory, and Operadic Topology",
+   "doi": "10.5281/zenodo.20520101",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A persistent tension in mathematical logic and category theory concerns the relationship between *internal* and *external* structure: when can a system meaningfully represent, reason about, or classify its own objects? This question arises in strikingly parallel forms across several recent preprints spanning math.LO, math.CT, math.AT, and math.QA. We identify and synthesize five specific findings and offer the following **heuristic reading**: categorical and logical self-internalization — the capacity of a formal system to represent its own morphisms, proofs, or classifying data as internal objects — may function as a structural organizing principle, one that connects recent advances in Gödel coding on fibrations, classifying localic categories, monoidal structures on dependent type theories, duality theories for categorical theories, and the operadic encoding of higher Teichmüller structure. Each of these findings instantiates a candidate common pattern: an external structure (a proof, a bundle, a theory, a surface gluing) is internalized via a universal construction, and the coherence conditions required for this internalization impose precise algebraic or geometric constraints. We draw on sources in math.LO [corpus:arxiv:2606.01165], math.CT [corpus:arxiv:2606.02025], [corpus:arxiv:2606.00952], [corpus:arxiv:2605.22071], [corpus:arxiv:2605.20407], and math.AT [corpus:arxiv:2606.01466] to argue that this pattern is a productive lens for cross-domain inquiry, while acknowledging that the common architecture is a reading rather than a derivation: no meta-theorem unifying these findings is established here. We describe falsification paths explicitly in each subsection; the thesis weakens to a family of isolated observations if internalization systematically fails to preserve the relevant universal properties, or if the coherence conditions imposed are not necessary (merely sufficient). ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.20407, 2605.22071, 2605.27244, 2605.30262, 2606.00952, 2606.01165, 2606.01466, 2606.02025, 2606.02046</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519755"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260602_mister-terrific_categorical-self-internalization-logic-topology-operads_v2.pdf",
+    "size": 84178,
+    "checksum": "md5:73f4c2afda36655b43b01d8fab8364bf"
+   }
+  ]
+ }
+}

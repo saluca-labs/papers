@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783675",
+ "concept_doi": "10.5281/zenodo.20781260",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20781261",
+   "doi": "10.5281/zenodo.20781261",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  },
+  {
+   "recid": "20783675",
+   "doi": "10.5281/zenodo.20783675",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20783675,
+  "recid": "20783675",
+  "conceptrecid": "20781260",
+  "doi": "10.5281/zenodo.20783675",
+  "conceptdoi": "10.5281/zenodo.20781260",
+  "created": "2026-06-21T11:01:56.113039+00:00",
+  "metadata": {
+   "title": "Proposal Distribution Design as a Unifying Statistical Lens: Variance Reduction in Diffusion Models, Structured Latent Priors, and Sampling-Based Reasoning",
+   "doi": "10.5281/zenodo.20783675",
+   "publication_date": "2026-06-21",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Several recent preprints in machine learning address, from distinct starting points, a common statistical challenge: how to design or exploit structured sampling distributions to improve the quality or efficiency of inference and generation. This paper draws a cross-domain synthesis across four lines of work—antithetic noise in diffusion models, learned inference networks for sequential Monte Carlo (SMC), GP-VAE language models with correlated latent priors, and power-distribution sampling for reasoning—arguing, as a **heuristic reading** rather than a formal derivation, that each can be understood as a response to a shared proposal-design problem, albeit with different statistical goals and mechanisms. We make three defensible, grounded claims. First, the approximate affine antisymmetry of diffusion score functions identified in recent preprint work provides a structural analogue to the negative-correlation conditions exploited in classical antithetic variate theory, grounding the variance-reduction interpretation of antithetic noise; this antisymmetry is itself labeled a conjecture in the source and should be read accordingly. Second, learned SMC inference networks automate proposal construction to reduce variance in posterior approximation, and the proposal-design challenge they address shares surface-level structural features with—though is not formally identical to—the challenge of efficiently sampling from power distributions over language model outputs; the mechanistic basis for this analogy is argued explicitly in the body. Third, the GP-VAE's correlated latent prior structures the variational approximation but is not itself a variance-reduction device in the SMC sense; conflating these mechanisms would be an overreach unsupported by the primary sources. We are careful throughout to distinguish structural analogies from formal equivalences, and to flag claims that remain speculative.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 1602.06701v2, 2103.07492v4, 2506.06185v2, 2512.09535v2, 2512.24102v1, 2601.03559v2, 2602.07833v1, 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20781260"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_proposal-distribution-design-as-a-unifying-statistical-lens-_v2.pdf",
+    "size": 75495,
+    "checksum": "md5:4a8169b262740b33a87e83efa90c942d"
+   }
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981436",
+ "concept_doi": "10.5281/zenodo.20525492",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525493",
+   "doi": "10.5281/zenodo.20525493",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20525993",
+   "doi": "10.5281/zenodo.20525993",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  },
+  {
+   "recid": "22981436",
+   "doi": "10.5281/zenodo.22981436",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981436,
+  "recid": "22981436",
+  "conceptrecid": "20525492",
+  "doi": "10.5281/zenodo.22981436",
+  "conceptdoi": "10.5281/zenodo.20525492",
+  "created": "2026-09-26T20:57:34.495195+00:00",
+  "metadata": {
+   "title": "Attack Surface Proliferation in Agentic AI: How Tool Calls, Memory Persistence, Skill Ecosystems, and Payment Rails Compose Into a Systemic Threat",
+   "doi": "10.5281/zenodo.22981436",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>This version (2026-09-26) corrects a citation error found by an automated check and confirmed by hand against the arXiv abstracts. Version 2 cited the identifier 2605.30998 for the ClawTrojan multi-step trojan benchmark and its DASGuard defense; that identifier is a security analysis of x402 payments, and ClawTrojan is <a href=\"https://arxiv.org/abs/2605.31042\">arXiv:2605.31042</a>. All six trojan citations are corrected. The x402 payment-layer claims keep <a href=\"https://arxiv.org/abs/2605.30998\">arXiv:2605.30998</a>, which is right for them, and the version 2 caveats warning that the two topics shared one identifier are replaced with what that paper's abstract reports. An unsupported phrase (\"or redirect funds\") and a pointer to internal drafting instructions are removed. The thesis is unchanged. This version has not had a full claim-by-claim audit. The full list of corrections is at the top of the PDF.</strong></p><p>The deployment of large language model (LLM) agents into production environments has outpaced the security frameworks designed to contain them. This paper argues a candidate structural pattern worth investigating: <strong>the attack surface of agentic AI systems is not additive across components but compositional</strong>, meaning that tool invocation, persistent memory, third-party skill ecosystems, and machine-to-machine payment rails each introduce independent vulnerabilities that compound when combined in a single agent harness. This is a heuristic reading, not a formal derivation; the mechanism we identify is the chaining of trust assumptions across subsystems that were designed and evaluated independently.</p><p>We synthesize findings from seven recent preprints spanning cs.CR, covering: speculative tool-call privacy leakage before commitment <a href=\"https://arxiv.org/abs/2606.02483\">arXiv:2606.02483</a>, indirect prompt injection through enterprise SaaS integrations <a href=\"https://arxiv.org/abs/2606.02240\">arXiv:2606.02240</a>, multi-step trojan persistence in local agentic workspaces <a href=\"https://arxiv.org/abs/2605.31042\">arXiv:2605.31042</a>, memory poisoning via dialogue interaction <a href=\"https://arxiv.org/abs/2605.29960\">arXiv:2605.29960</a>, skill marketplace malware distribution <a href=\"https://arxiv.org/abs/2605.28588\">arXiv:2605.28588</a>, machine-to-machine payment protocol vulnerabilities in x402 <a href=\"https://arxiv.org/abs/2605.30998\">arXiv:2605.30998</a>, and coordinated multi-agent sabotage <a href=\"https://arxiv.org/abs/2605.29178\">arXiv:2605.29178</a>. A supplementary source on attribute-based access control for tool-use agents <a href=\"https://arxiv.org/abs/2605.28071\">arXiv:2605.28071</a> provides a candidate defense framing.</p><p>The attacker model throughout is a <strong>motivated external adversary with read access to at least one integration endpoint or skill marketplace listing</strong>, who exploits the trust transitivity inherent in composed agentic pipelines. The primary falsification path: if deploying layered, cross-subsystem monitoring (covering speculative calls, skill ingestion, memory writes, and payment state) reduces the compound attack success rate to that of the weakest single-subsystem baseline, the compositionality claim fails and the threat is merely additive.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-03, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525492"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_attack-surface-proliferation-in-agentic-ai-how-tool-calls-memory_v3.pdf",
+    "size": 73094,
+    "checksum": "md5:73f12ed82a4cf9e4b4b02452ead61fa7"
+   }
+  ]
+ }
+}

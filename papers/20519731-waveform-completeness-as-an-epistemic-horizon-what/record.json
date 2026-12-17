@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520114",
+ "concept_doi": "10.5281/zenodo.20519731",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519732",
+   "doi": "10.5281/zenodo.20519732",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520114",
+   "doi": "10.5281/zenodo.20520114",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520114,
+  "recid": "20520114",
+  "conceptrecid": "20519731",
+  "doi": "10.5281/zenodo.20520114",
+  "conceptdoi": "10.5281/zenodo.20519731",
+  "created": "2026-06-03T04:09:05.124621+00:00",
+  "metadata": {
+   "title": "Waveform Completeness as an Epistemic Horizon: What the GWTC-5.0 Catalog Reveals About the Limits of Gravitational-Wave Inference",
+   "doi": "10.5281/zenodo.20520114",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>The release of GWTC-5.0 — extending the gravitational-wave transient catalog to over 390 candidates including 150 new events from O4b — marks what the collaboration itself describes as a transition toward precision-inference mode in gravitational-wave astronomy. Yet this transition simultaneously exposes a structural tension that the catalog itself cannot resolve: the reliability of astrophysical inference depends critically on the accuracy of waveform models, and those models carry systematic biases that grow precisely in the regimes — high eccentricity, near-extremal charge, higher-derivative corrections, Lorentz-violating backgrounds — where new physics is most likely to hide. This paper offers a heuristic synthesis of findings from gr-qc and hep-th preprints, arguing that waveform systematics, black hole microphysics corrections, and modified-gravity signatures form a coupled epistemic system: errors in any one layer may propagate into the others in ways that standard Bayesian parameter estimation cannot easily disentangle. Specifically, we draw on (1) the GWTC-5.0 catalog and its companion methods papers, (2) the SEOBNRv6EHM eccentric waveform model, (3) higher-derivative RF² corrections to Reissner-Nordström black holes, (4) EFT-corrected strong gravitational lensing, (5) logarithmic entropy corrections in BPS black holes (discussed in a weakly-connected addendum), (6) axion-induced singularities on extremal horizons, and (7) bifurcation theory applied to marginally outer trapped surfaces. The thesis is that the catalog's growing statistical power is outpacing the theoretical control over the waveform models that mediate between data and physics. This thesis is a heuristic reading of the assembled corpus, not a derivation from a shared formal structure. The falsification path is direct: if next-generation detectors (Einstein Telescope, LISA) find systematic residuals correlated with mass ratio and eccentricity after applying current waveform families, the inference pipeline is a candidate source of the problem, not the source populations. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27223, 2605.27224, 2605.27225, 2605.27500, 2605.27953, 2605.28715, 2605.28716, 2605.30411, 2605.30417, 2605.30458, 2605.31211, 2605.31331</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519731"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260602_adam-strange_gwtc-waveform-systematics-eft-epistemic-horizon_v2.pdf",
+    "size": 69827,
+    "checksum": "md5:865bfcc3a0c4ac20dec5000daf530f38"
+   }
+  ]
+ }
+}

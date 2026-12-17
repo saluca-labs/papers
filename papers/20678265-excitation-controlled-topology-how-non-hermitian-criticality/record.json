@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20678599",
+ "concept_doi": "10.5281/zenodo.20678265",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20678266",
+   "doi": "10.5281/zenodo.20678266",
+   "version": null,
+   "publication_date": "2026-06-13",
+   "index": 0
+  },
+  {
+   "recid": "20678599",
+   "doi": "10.5281/zenodo.20678599",
+   "version": null,
+   "publication_date": "2026-06-13",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20678599,
+  "recid": "20678599",
+  "conceptrecid": "20678265",
+  "doi": "10.5281/zenodo.20678599",
+  "conceptdoi": "10.5281/zenodo.20678265",
+  "created": "2026-06-13T11:10:00.227577+00:00",
+  "metadata": {
+   "title": "Excitation-Controlled Topology: How Non-Hermitian Criticality, Defect Statistics, Dynamical Quenches, Exceptional-Point Enhancement, and Categorical Symmetry Structure Jointly Constrain the Emergence of Topological Order",
+   "doi": "10.5281/zenodo.20678599",
+   "publication_date": "2026-06-13",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A central question in modern quantum matter is not merely *which* topological phases exist, but *how* and *when* they become accessible — the dynamical, microscopic, and symmetry-theoretic conditions under which topological order can actually emerge, be diagnosed, or be destroyed. This synthesis identifies a structural pattern across five specific findings from recent cond-mat.str-el, cond-mat.dis-nn, and cond-mat.mes-hall preprints: (1) non-Hermitian delocalization generically realizes random Dirac criticality in 1D under periodic boundary conditions, providing a topological mechanism for criticality without fine-tuning — a result the abstract of [corpus:arxiv:2606.12089] describes as a \"universal mechanism\" within the 1D non-Hermitian delocalized phase, not for non-Hermitian systems in general; (2) the fate of symmetry-protected topological order under nonequilibrium drives is governed by excitation density rather than by which phase regime is entered, with Kibble-Zurek defect production as the decisive control parameter, in a solvable free-fermion model [corpus:arxiv:2606.11303]; (3) exceptional points in an interacting non-Hermitian SSH model amplify charge-density-wave instabilities under open boundary conditions, demonstrating that non-Hermitian boundary topology can reshape interaction-driven phase competition in at least this specific geometry [corpus:arxiv:2606.06466]; (4) sequential-circuit invariants of non-invertible symmetry defects provide a purely operator-theoretic diagnostic of 't Hooft anomalies and identify genuinely new loop excitations with non-Abelian fermionic statistics in (3+1)D [corpus:arxiv:2606.11527]; and (5) deconfined quantum critical points in spin chains with Lieb-Schultz-Mattis anomalies are dual, via gauging, to spontaneous breaking of non-invertible symmetries, with the full fusion category — not merely the fusion ring — encoding inequivalent universality classes [corpus:arxiv:2606.05856, corpus:arxiv:2606.06343]. The synthesis argues, as a heuristic reading rather than a derivation, that excitation production, boundary-condition sensitivity, and categorical symmetry structure constitute three candidate control axes for topological order accessibility. A concrete falsification path is proposed for each claim. The abstract-only reading methodology is acknowledged as a structural limitation throughout. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27166, 2605.29745, 2605.29875, 2606.04651, 2606.04748, 2606.04958, 2606.05856, 2606.06343, 2606.06412, 2606.06432, 2606.06466, 2606.07041, 2606.07241, 2606.07247, 2606.08558, 2606.08805, 2606.09759, 2606.11048, 2606.11303, 2606.11527, 2606.12089, 2606.12353</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20678265"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260613_the-atom_excitation-controlled-topology-non-hermitian-categorical-symmetry_v2.pdf",
+    "size": 72522,
+    "checksum": "md5:2442e473e79dca263d06727e1da61289"
+   }
+  ]
+ }
+}

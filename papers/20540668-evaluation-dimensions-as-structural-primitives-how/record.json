@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20541102",
+ "concept_doi": "10.5281/zenodo.20540668",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20540669",
+   "doi": "10.5281/zenodo.20540669",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 0
+  },
+  {
+   "recid": "20541102",
+   "doi": "10.5281/zenodo.20541102",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20541102,
+  "recid": "20541102",
+  "conceptrecid": "20540668",
+  "doi": "10.5281/zenodo.20541102",
+  "conceptdoi": "10.5281/zenodo.20540668",
+  "created": "2026-06-04T11:10:31.415516+00:00",
+  "metadata": {
+   "title": "Evaluation Dimensions as Structural Primitives: How Decompilation, Agentic Monitoring, and Smart-Contract Verification Independently Converge on Multi-Axis Quality Decomposition",
+   "doi": "10.5281/zenodo.20541102",
+   "publication_date": "2026-06-04",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern appears independently across three distinct software-engineering subdomains in the recent arXiv corpus: when a system's output is evaluated along only a single axis, that axis systematically misreports quality in ways that are empirically measurable and practically consequential. Binary decompilation research demonstrates that readability, recompilability, and functionality are orthogonal—optimising for readability yields the lowest functionality, and cross-decompiler variation at the functional level is 20× larger than cross-LLM variation [corpus:arxiv:2605.29490]. Agentic-system monitoring research demonstrates that within-run, cross-run, and structural monitoring scopes surface categorically different failure types—injected task-level errors are reported as indistinguishable from clean baselines when structural defects are present [corpus:arxiv:2606.02494]. Smart-contract credential-leakage detection demonstrates that binary classification of secrets versus non-secrets fails to distinguish genuine credentials from placeholders, and that making placeholder credentials a first-class third category improves F1 from 54% to 81% on that category [corpus:arxiv:2605.31520]. This paper argues, as a heuristic reading rather than a formal derivation, that these three findings share a common structural diagnosis: single-axis evaluation creates masking, where the dominant signal in one dimension suppresses diagnostic information in another. The falsification path is concrete: for any proposed single-axis quality metric in software engineering, a controlled experiment that holds the metric constant while varying a second axis should produce measurable divergence in downstream outcomes. We draw supporting context from multi-agent topology experiments [corpus:arxiv:2606.01490] to show that the masking problem is not isolated to evaluation methodology but also appears in tool-chain design. The SBOM tooling gap study [corpus:arxiv:2606.02442] is discussed separately as a weakly-connected analogy rather than a primary instance of the pattern. Sources are drawn from cs.SE and cs.PL preprints from May–June 2026; all are v1 preprints and have not been peer-reviewed. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27328, 2605.27332, 2605.29490, 2605.31004, 2605.31389, 2605.31520, 2606.01490, 2606.02442, 2606.02494</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20540668"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260604_speedy_evaluation-axis-masking-software-quality-decomposition_v2.pdf",
+    "size": 64417,
+    "checksum": "md5:e3411b5a0474c447866ed54fc424e15b"
+   }
+  ]
+ }
+}

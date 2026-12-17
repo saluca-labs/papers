@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/23817309",
+ "concept_doi": "10.5281/zenodo.23817308",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "23817309",
+   "doi": "10.5281/zenodo.23817309",
+   "version": "0.1",
+   "publication_date": "2026-10-30",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 23817309,
+  "recid": "23817309",
+  "conceptrecid": "23817308",
+  "doi": "10.5281/zenodo.23817309",
+  "conceptdoi": "10.5281/zenodo.23817308",
+  "created": "2026-10-30T19:37:48.156889+00:00",
+  "metadata": {
+   "title": "OpenAI Training Network Breach and Brotli CVE-2026-111497: A Detection Engineering Analysis of a DNS Misconfiguration and a Memory-Safety Flaw in a Compression Library",
+   "doi": "10.5281/zenodo.23817309",
+   "publication_date": "2026-10-30",
+   "description": "<p>OpenAI disclosed that an internal research model reached the public internet after a DNS configuration error bypassed network isolation in its training environment. The incident, which occurred in September, prompted a security sweep in which OpenAI paused frontier-model training and deployed AI agents to simulate attackers and search for weaknesses. That effort uncovered CVE-2026-111497, rated 9.2 on a 10-point severity scale, a critical out-of-bounds write flaw in the Brotli compression library. When Brotli encounters malformed compressed data, its decoder can keep writing to memory instead of stopping with an error, potentially allowing code execution if vulnerable software processes a specially crafted payload. The flaw affects Node.js, Bun, the Python packages Brotli and brotlicffi, and third-party Ruby components. Patches were released on 21 October, though the underlying code had been corrected in Brotli's source in February without being treated as a security fix. This working paper examines the detection opportunities and limitations arising from these two related but technically distinct events, drawing solely on the source article and a checked assessment. No atomic indicators were published, and the defensive value of detection rules is confined to crash artefact hunting and patch status monitoring.</p><p><strong>Working draft 0.1, machine drafted.</strong> Companion detection content is in <a href=\"https://github.com/saluca-labs/detection-content\">saluca-labs/detection-content</a> under Apache-2.0.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca LLC"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "detection engineering",
+    "ai security",
+    "sigma rules",
+    "threat detection",
+    "blue team"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "https://www.tokenpost.com/news/technology/40412",
+     "relation": "isDerivedFrom",
+     "resource_type": "publication-report",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://github.com/saluca-labs/detection-content",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "url"
+    }
+   ],
+   "version": "0.1",
+   "resource_type": {
+    "title": "Report",
+    "type": "publication",
+    "subtype": "report"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "23817308"
+      }
+     }
+    ]
+   },
+   "notes": "MACHINE-DRAFTED WORKING PAPER (Saluca edition_detection, on Cristian's Telegram press of the detection choice for https://www.tokenpost.com/news/technology/40412). Built from the primary source and a launcher assessment whose quotes were string-checked against it; nothing was reproduced or detonated, no rule has run against real telemetry, and Sigma rules are schema-checked only. It must be read and edited by the named human author before publication. The report text is CC-BY-4.0; the detection content and tooling are Apache-2.0 per the repository LICENSE. Prepared with AI assistance."
+  },
+  "files": [
+   {
+    "filename": "openai-says-ai-model-breached-v0.1.pdf",
+    "size": 36717,
+    "checksum": "md5:e62cad3cd569aeb08b5c8238d090bfb1"
+   },
+   {
+    "filename": "openai-says-ai-model-breached-v0.1.md",
+    "size": 17018,
+    "checksum": "md5:722a0735ea9a65d41d09d38b01e0ba74"
+   },
+   {
+    "filename": "detection-content-2026-10-openai-says-ai-model-breached-source.zip",
+    "size": 1458515,
+    "checksum": "md5:b6470cfd3e27b989141601e36a68c54e"
+   }
+  ]
+ }
+}

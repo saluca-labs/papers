@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20642306",
+ "concept_doi": "10.5281/zenodo.20641808",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20641809",
+   "doi": "10.5281/zenodo.20641809",
+   "version": null,
+   "publication_date": "2026-06-11",
+   "index": 0
+  },
+  {
+   "recid": "20642306",
+   "doi": "10.5281/zenodo.20642306",
+   "version": null,
+   "publication_date": "2026-06-11",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20642306,
+  "recid": "20642306",
+  "conceptrecid": "20641808",
+  "doi": "10.5281/zenodo.20642306",
+  "conceptdoi": "10.5281/zenodo.20641808",
+  "created": "2026-06-11T11:10:07.157723+00:00",
+  "metadata": {
+   "title": "Temporal Asymmetry as a Control-Loop Design Variable: How Asynchronous World-Action Modeling, Speed-Controllable Policies, Distribution-Aware Scheduling, and Architecture-Matched Monitoring Jointly Constrain Real-Time Robot Deployment",
+   "doi": "10.5281/zenodo.20642306",
+   "publication_date": "2026-06-11",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Deploying learned robot policies in closed-loop hardware requires more than accuracy at training time; it requires that every stage of the sense–plan–act cycle respect the temporal structure of the physical world. This paper argues for a candidate reading — explicitly a heuristic synthesis, not a formal derivation — that *temporal asymmetry* is an underappreciated first-class design variable in robot learning systems. We draw on five primary findings from recent cs.RO and eess.SY preprints: (1) asynchronous world-action modeling that decouples a low-frequency world planner from a high-frequency action executor [corpus:arxiv:2606.09811]; (2) speed-controllable VLA policies that dynamically modulate execution rate based on task phase [corpus:arxiv:2606.06491]; (3) the insufficiency of mean Age-of-Information as a scheduling proxy for networked LQR control, where higher-order moment distributions govern performance [corpus:arxiv:2606.04361]; (4) architecture-matched failure monitoring, in which discrete-token and continuous-diffusion VLAs produce qualitatively different temporal failure signatures [corpus:arxiv:2605.28726]; and (5) planning-conditioned memory compression that preserves temporally critical information that uniform temporal decay discards [corpus:arxiv:2606.07464]. We additionally discuss edge-optimised VLA inference [corpus:arxiv:2606.07383] as contextual support for the edge-deployment framing, and include physics-grounded tactile representation [corpus:arxiv:2605.28812] as a weakly-connected addendum illustrating a related but distinct principle of physical grounding. Together these findings suggest — as a candidate pattern, not an established result — that mismatches between the temporal granularity of perception, planning, actuation, and monitoring are a plausible source of deployment brittleness, and that explicitly engineering temporal asymmetry into each layer may reduce that brittleness. The falsification path is concrete: a system that enforces matched temporal granularity across all layers should show measurably worse closed-loop performance than one that deliberately introduces asymmetry, testable in hardware on a standard manipulation benchmark. All sources are preprints; claims are hedged accordingly. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.28726, 2605.28812, 2605.29091, 2605.29677, 2606.04361, 2606.06491, 2606.07383, 2606.07464, 2606.08102, 2606.09282, 2606.09811, 2606.11092</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20641808"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260611_cyborg_temporal-asymmetry-robot-deployment-control-loop_v2.pdf",
+    "size": 73177,
+    "checksum": "md5:e9e18b6c39c973e73e31d97eeb5f91b2"
+   }
+  ]
+ }
+}

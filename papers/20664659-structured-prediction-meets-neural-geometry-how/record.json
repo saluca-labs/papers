@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981505",
+ "concept_doi": "10.5281/zenodo.20664659",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20664660",
+   "doi": "10.5281/zenodo.20664660",
+   "version": null,
+   "publication_date": "2026-06-12",
+   "index": 0
+  },
+  {
+   "recid": "20665132",
+   "doi": "10.5281/zenodo.20665132",
+   "version": null,
+   "publication_date": "2026-06-12",
+   "index": 1
+  },
+  {
+   "recid": "22981505",
+   "doi": "10.5281/zenodo.22981505",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981505,
+  "recid": "22981505",
+  "conceptrecid": "20664659",
+  "doi": "10.5281/zenodo.22981505",
+  "conceptdoi": "10.5281/zenodo.20664659",
+  "created": "2026-09-26T21:09:51.380545+00:00",
+  "metadata": {
+   "title": "Structured Prediction Meets Neural Geometry: How Compositionality, Representational Manifolds, Criticality, and Hierarchical Coding Jointly Constrain What Neural Circuits Compute",
+   "doi": "10.5281/zenodo.22981505",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>This version (2026-09-26) corrects a citation error found by an automated check and confirmed by hand against the arXiv abstracts. Version 2 cited the identifier 2606.04428, an unrelated astrophysics paper on fast-spinning black holes, for the theoretical framework in which chaotic recurrent dynamics produce local roughness with global smoothness and act as an intrinsic regularizer of neural representations. That framework is <a href=\"https://arxiv.org/abs/2606.04426\">arXiv:2606.04426</a> (\"Discrete signaling mediates chaotic regularization in recurrent neural networks\"), and every citation to it is corrected. The thesis is unchanged. This version has not had a full claim-by-claim audit. The full list of corrections is at the top of the PDF.</strong></p><p>A candidate structural pattern emerges across several recent neuroscience preprints: neural circuits may achieve flexible, generalizable computation not through monolithic representations but through a set of interlocking geometric and dynamical properties, compositionality of fixed points, smooth representational manifolds sustained by chaos, hierarchical burst-coded goal signals, and scale-free criticality. This synthesis draws primarily from q-bio.NC sources, with selective evidence from cs.CL where brain-model alignment studies provide behavioral constraints. We argue, as a heuristic reading rather than a derivation, that four specific findings converge on a shared structural theme: (1) inhibition-dominated threshold-linear networks support compositional fixed-point arithmetic through low-rank gluing rules <a href=\"https://arxiv.org/abs/2606.07336\">arXiv:2606.07336</a>; (2) chaotic recurrent dynamics induce local roughness with global smoothness in representational manifolds, functioning as an intrinsic regularizer <a href=\"https://arxiv.org/abs/2606.04426\">arXiv:2606.04426</a>; (3) burst fraction in macaque motor cortex encodes goal information via a bilinear gate linking dendritic coincidence detection to reinforcement learning <a href=\"https://arxiv.org/abs/2606.10891\">arXiv:2606.10891</a>; and (4) early psychosis produces systematic shifts in scaling exponents within a preserved criticality regime, suggesting that pathology reorganizes rather than destroys scale-free dynamics <a href=\"https://arxiv.org/abs/2606.06290\">arXiv:2606.06290</a>. Two additional findings from brain-LLM alignment studies <a href=\"https://arxiv.org/abs/2606.11598\">arXiv:2606.11598</a> and short-term synaptic plasticity in prefrontal reservoir models <a href=\"https://arxiv.org/abs/2606.03481\">arXiv:2606.03481</a> provide boundary conditions on these claims. The falsification path for the central thesis is concrete: if compositional fixed-point structure, smooth manifold geometry, burst-coded goal signals, and criticality-regime preservation can be shown to dissociate, appearing independently in circuits that do not share functional architecture, the proposed convergence is coincidental rather than structural. The corpus sources are recent preprints, not peer-reviewed; all mechanistic claims are hypothesized, not established.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-12, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20664659"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_structured-prediction-meets-neural-geometry-how-compositionality_v3.pdf",
+    "size": 73414,
+    "checksum": "md5:59ae83684fb6bdd7c0b64c01f006697e"
+   }
+  ]
+ }
+}

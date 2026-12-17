@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20592874",
+ "concept_doi": "10.5281/zenodo.20592381",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20592382",
+   "doi": "10.5281/zenodo.20592382",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 0
+  },
+  {
+   "recid": "20592874",
+   "doi": "10.5281/zenodo.20592874",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20592874,
+  "recid": "20592874",
+  "conceptrecid": "20592381",
+  "doi": "10.5281/zenodo.20592874",
+  "conceptdoi": "10.5281/zenodo.20592381",
+  "created": "2026-06-08T11:09:36.414422+00:00",
+  "metadata": {
+   "title": "Authorship Signals, Detectability Gradients, and Mixed-Origin Text: How Progressive Human-AI Co-Editing, Constructional Semantics, and Statistical Redundancy Jointly Reveal the Limits of Surface-Level Linguistic Attribution",
+   "doi": "10.5281/zenodo.20592874",
+   "publication_date": "2026-06-08",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring assumption in computational linguistics holds that authorship—whether human or AI—leaves stable, monotonically accumulating traces that surface-level detectors can reliably read. This paper challenges that assumption by synthesising findings from three converging research directions: the non-monotonic detectability patterns that emerge during progressive human-AI co-editing, the late-training emergence of rare constructional semantics in language models, and the theoretical constraints on what sparse dictionary learning can actually recover from high-dimensional text representations. The thesis is a heuristic reading, not a derivation: we argue that linguistic attribution is governed by a *detectability-structure gap*—a systematic mismatch between the distributional signals that detectors exploit and the latent organisational features (constructional, hierarchical, representational) that actually determine meaning and origin. Evidence is drawn from preprints in cs.CL and q-bio.NC. Specifically: (1) mixed-authorship intermediate documents are empirically harder to detect than either fully human or fully AI-generated endpoints, exposing non-monotonic detection patterns [corpus:arxiv:2606.06481]; (2) constructional semantics in language models emerges later in training than syntactic knowledge and is correlated with world-knowledge gains, suggesting that meaning-bearing structures are late-consolidating and distribution-dependent—a finding specific to Paired-Focus constructions as studied [corpus:arxiv:2605.31586]; (3) sparse autoencoder features extracted from neural representations satisfy optimality constraints—derived for an idealised approximation of deployed SAE architectures—that entangle hierarchical splitting, absorption, and antipodal structure, making naive feature-to-concept mappings unreliable [corpus:arxiv:2606.02385]; and (4) brain foundation models that optimise for variance-dominant fMRI signals systematically destroy third-order co-skewness, a proxy for the same kind of higher-order structure that detection systems may miss—though whether this extends to the text domain is an open empirical question [corpus:arxiv:2606.04010]. The falsification path is concrete: a detection system trained exclusively on intermediate-revision documents should close the mixed-authorship gap if and only if non-monotonicity reflects a feature-space coverage failure rather than an intrinsic property of mixed-origin text. If the gap persists after targeted training, the detectability-structure thesis is supported. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.31586, 2606.02385, 2606.04010, 2606.06481</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20592381"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260608_martian-manhunter_detectability-structure-gap-mixed-authorship-attribution_v2.pdf",
+    "size": 66300,
+    "checksum": "md5:f85ecae44c390fd11d71bb5936c826e9"
+   }
+  ]
+ }
+}

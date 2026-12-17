@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981455",
+ "concept_doi": "10.5281/zenodo.20716337",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20716338",
+   "doi": "10.5281/zenodo.20716338",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 0
+  },
+  {
+   "recid": "20716770",
+   "doi": "10.5281/zenodo.20716770",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 1
+  },
+  {
+   "recid": "22981455",
+   "doi": "10.5281/zenodo.22981455",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981455,
+  "recid": "22981455",
+  "conceptrecid": "20716337",
+  "doi": "10.5281/zenodo.22981455",
+  "conceptdoi": "10.5281/zenodo.20716337",
+  "created": "2026-09-26T21:07:50.688358+00:00",
+  "metadata": {
+   "title": "Perception as Policy Substrate: How Dynamics-Aware Representations, Temporal Asymmetry, Suboptimal-Data Recovery, Behavioral Monitoring, and Instruction Granularity Jointly Constrain Vision-Language-Action Policy Generalization",
+   "doi": "10.5281/zenodo.22981455",
+   "publication_date": "2026-09-26",
+   "description": "<p>This version corrects citation errors found by an automated check and confirmed by hand. The force-aware re-sampling method FIRST was cited under the identifier 2606.12402, which is DIRECT, a paper on test-time compute routing; FIRST is <a href=\"https://arxiv.org/abs/2606.12406\">arXiv:2606.12406</a>, and the earlier statement that DIRECT's primary contribution is force-aware re-sampling has been removed (its compute-routing citations were correct and remain). DynaFLIP was cited under the identifier 2605.30864, which belongs to an unrelated cognitive science study; DynaFLIP is <a href=\"https://arxiv.org/abs/2605.30350\">arXiv:2605.30350</a>. This second error was found during the hand check rather than flagged automatically. The claims themselves are unchanged. This version has not had a full claim-by-claim audit.</p>\n<p>Vision-Language-Action (VLA) models have emerged as a dominant architecture for robot manipulation, yet their generalization failures are poorly understood at the mechanistic level. This paper synthesizes five specific findings from recent cs.RO preprints into a candidate structural reading of why VLA policies fail to generalize and what design interventions target those failure modes. The thesis, stated as a heuristic reading rather than a formal derivation, is: <em>VLA policy generalization is jointly constrained by the quality of the perceptual substrate fed into the policy, the temporal granularity at which world and action predictions are coupled, the distribution of training data relative to contact-critical moments, the granularity of language supervision, and the architecture-specific signatures of motor-command failure</em>. Each constraint operates at a distinct stage of the policy pipeline, perception, temporal planning, data curation, language conditioning, and runtime monitoring, and the five together suggest that improving any single stage while ignoring the others yields diminishing returns.</p>\n<p>Corpus sources span cs.RO primary-category preprints covering dynamics-aware visual pre-training <a href=\"https://arxiv.org/abs/2605.30350\">arXiv:2605.30350</a>, asynchronous world-action temporal decoupling <a href=\"https://arxiv.org/abs/2606.09811\">arXiv:2606.09811</a>, noise-dependent suboptimal data usage <a href=\"https://arxiv.org/abs/2606.12365\">arXiv:2606.12365</a>, fine-grained language supervision <a href=\"https://arxiv.org/abs/2605.27284\">arXiv:2605.27284</a>, and architecture-matched action monitoring <a href=\"https://arxiv.org/abs/2605.28726\">arXiv:2605.28726</a>. Supporting evidence on force-aware data re-sampling <a href=\"https://arxiv.org/abs/2606.12406\">arXiv:2606.12406</a>, test-time compute routing <a href=\"https://arxiv.org/abs/2606.12402\">arXiv:2606.12402</a>, speed-controllable execution <a href=\"https://arxiv.org/abs/2606.06491\">arXiv:2606.06491</a>, and attention-guided safety filtering <a href=\"https://arxiv.org/abs/2606.09749\">arXiv:2606.09749</a> is incorporated as corroborating or weakly-connected addenda where noted.</p>\n<p>The primary falsification path is a controlled ablation on a shared benchmark (e.g., RoboTwin or LIBERO) that independently removes each of the five interventions while holding the other four fixed, measuring the marginal generalization drop per intervention; if the drops are not additive, the independence assumption underlying this heuristic reading is falsified.</p>\n<p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-16, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20716337"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_perception-as-policy-substrate-how-dynamics-aware-representations_v3.pdf",
+    "size": 75119,
+    "checksum": "md5:4c06002085a446b51a7abdcddfc39c75"
+   }
+  ]
+ }
+}

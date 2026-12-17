@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20609615",
+ "concept_doi": "10.5281/zenodo.20608612",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20608613",
+   "doi": "10.5281/zenodo.20608613",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 0
+  },
+  {
+   "recid": "20609615",
+   "doi": "10.5281/zenodo.20609615",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20609615,
+  "recid": "20609615",
+  "conceptrecid": "20608612",
+  "doi": "10.5281/zenodo.20609615",
+  "conceptdoi": "10.5281/zenodo.20608612",
+  "created": "2026-06-09T11:10:08.064878+00:00",
+  "metadata": {
+   "title": "Transient Computation, Extreme Events, and Regime Shifts: How Finite-Time Lyapunov Diagnostics, Sensitivity-Balanced Projections, and Data-Driven Operator Methods Converge on a Candidate Framework for Equation-Free Instability Characterization",
+   "doi": "10.5281/zenodo.20609615",
+   "publication_date": "2026-06-09",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring challenge in nonlinear dynamics is characterising instability from observations alone — without access to governing equations, without assuming stationarity, and without requiring that the instability persist long enough to be captured by asymptotic analysis. This paper synthesises five to seven recent findings from the nlin.CD, nlin.AO, and math.DS preprint corpus to argue that a coherent, if not yet formally unified, methodological framework is emerging around three interlocking primitives: (1) finite-time divergence diagnostics that extract local instability from scalar or high-dimensional observations; (2) sensitivity-balanced projection methods that isolate the low-dimensional subspaces responsible for extreme or rare events; and (3) data-driven operator approximations — Koopman-based and transfer-operator-based — that provide a spectral language for regime shifts and almost-invariant structures. We note explicitly that this is a heuristic reading of the corpus, not a derivation: the three primitives share vocabulary and operational targets but do not yet share a common formal structure. Specific findings drawn upon include: geometry-guided ML-FTLE estimation from scalar time series [corpus:arxiv:2606.07385]; sensitivity-balanced CoBRAS projections for extreme event prediction and control [corpus:arxiv:2606.05618]; data-driven optimal linear response via kernel-smoothed transfer operators [corpus:arxiv:2606.06728]; exact analytical Lyapunov exponent expressions during computation-enabling transients [corpus:arxiv:2605.21174]; Koopman invariant subspace detection via personalized PageRank on EDMD matrices [corpus:arxiv:2605.24666]; and exact firing-rate network chaos with extensive high-dimensional properties [corpus:arxiv:2605.15872]. A weakly connected addendum discusses reservoir computing geometry and LLM collective adaptation as structural parallels [corpus:arxiv:2605.25221, corpus:arxiv:2605.17510]. The primary falsification path is: if the three primitives genuinely converge operationally, then combining ML-FTLE diagnostics with CoBRAS sensitivity directions should improve extreme-event prediction beyond either method alone on the same test system; this joint-method comparison has not, to our knowledge, been performed. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.14492, 2605.15872, 2605.17510, 2605.21174, 2605.24666, 2605.24701, 2605.25221, 2605.28417, 2605.28997, 2605.29231, 2605.29529, 2605.30309, 2606.05618, 2606.06728, 2606.06796, 2606.07385</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20608612"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260609_vibe_equation-free-instability-ftle-sensitivity-koopman-synthesis_v2.pdf",
+    "size": 71196,
+    "checksum": "md5:20e79f5ad1fccdc25527226f95ed55e0"
+   }
+  ]
+ }
+}

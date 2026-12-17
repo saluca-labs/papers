@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20533964",
+ "concept_doi": "10.5281/zenodo.20533963",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20533964",
+   "doi": "10.5281/zenodo.20533964",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20533964,
+  "recid": "20533964",
+  "conceptrecid": "20533963",
+  "doi": "10.5281/zenodo.20533964",
+  "conceptdoi": "10.5281/zenodo.20533963",
+  "created": "2026-06-03T23:06:02.444908+00:00",
+  "metadata": {
+   "title": "Synthetic Human Intellect",
+   "doi": "10.5281/zenodo.20533964",
+   "publication_date": "2026-06-04",
+   "description": "<p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "resource_type": {
+    "title": "Book",
+    "type": "publication",
+    "subtype": "book"
+   },
+   "imprint": {
+    "isbn": "978-1-972152-09-6"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20533963"
+      }
+     }
+    ]
+   }
+  },
+  "files": [
+   {
+    "filename": "Synthetic Human Intellect ( Patents V 1).pdf",
+    "size": 39451311,
+    "checksum": "md5:b64eb3da4da27b5db0a668355a29f0dc"
+   }
+  ]
+ }
+}

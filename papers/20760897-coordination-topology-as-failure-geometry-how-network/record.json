@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760899",
+ "concept_doi": "10.5281/zenodo.20760897",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20760898",
+   "doi": "10.5281/zenodo.20760898",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20760899",
+   "doi": "10.5281/zenodo.20760899",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20760899,
+  "recid": "20760899",
+  "conceptrecid": "20760897",
+  "doi": "10.5281/zenodo.20760899",
+  "conceptdoi": "10.5281/zenodo.20760897",
+  "created": "2026-06-19T11:04:02.523422+00:00",
+  "metadata": {
+   "title": "Coordination Topology as Failure Geometry: How Network Structure, Protocol Design, and Consensus Dynamics Jointly Shape Multi-Agent System Reliability",
+   "doi": "10.5281/zenodo.20760899",
+   "publication_date": "2026-06-19",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Multi-agent AI systems are increasingly deployed in production settings where reliability is assumed but rarely formally characterized. This paper advances a **candidate structural reading—explicitly a heuristic synthesis, not a derivation**—of a pattern that recurs across five to seven recent preprints from cs.MA, cs.DC, and cs.NI: **coordination topology is not a neutral implementation detail but a primary determinant of failure geometry**. The topology assumption made at design time—centralized hub, sparse factor graph, federated stack, decentralized shared-context, or social-network overlay—predicts which failure modes will dominate, how error propagates, and whether recovery is even structurally possible. Concretely, we draw on: density-evolution analysis of agent networks modeled as sparse factor graphs [corpus:arxiv:2606.18121], Byzantine-resilient CRDT reconstruction that decouples update propagation from state derivation [corpus:arxiv:2606.18966], a taxonomy of LLM agent communication protocols that reveals decentralized discovery remains rare [corpus:arxiv:2606.19135], the security-induced Braess paradox in service-function-chain orchestration [corpus:arxiv:2606.17987], the channel-fracture failure mode in hierarchical memory injection [corpus:arxiv:2606.04896v2], social learning performance gaps between decentralized and centralized inference [corpus:arxiv:2606.09176], and the deliberative-consensus degradation observed in multi-agent oracle resolution [corpus:arxiv:2605.30802]. The unifying claim is that each of these findings instantiates the same structural pattern: a topology choice creates a reachability or propagation structure that determines whether errors are absorbed, amplified, or silently suppressed. This is a heuristic reading across sources that do not share a common formalism; the shared vocabulary does not guarantee shared formal structure. The falsification path for this claim is concrete: construct a controlled multi-agent testbed in which topology is the single varied parameter across otherwise identical agent populations and measure whether failure-mode distribution shifts in the direction predicted by density-evolution thresholds. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30802, 2606.02080, 2606.04896v2, 2606.06971, 2606.07487, 2606.08457, 2606.09176, 2606.13068, 2606.15931, 2606.17987, 2606.18121, 2606.18837, 2606.18966, 2606.19135, 2606.19319</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20760897"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_captain-atom_coordination-topology-failure-geometry-multi-agent-systems_v2.pdf",
+    "size": 68592,
+    "checksum": "md5:ee8d4f02c6cde07ff7cb334133d52be4"
+   }
+  ]
+ }
+}

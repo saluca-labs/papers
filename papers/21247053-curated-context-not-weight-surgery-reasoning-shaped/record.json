@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/23124700",
+ "concept_doi": "10.5281/zenodo.21247053",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21247054",
+   "doi": "10.5281/zenodo.21247054",
+   "version": null,
+   "publication_date": "2026-07-07",
+   "index": 0
+  },
+  {
+   "recid": "21247374",
+   "doi": "10.5281/zenodo.21247374",
+   "version": null,
+   "publication_date": "2026-07-07",
+   "index": 1
+  },
+  {
+   "recid": "23124700",
+   "doi": "10.5281/zenodo.23124700",
+   "version": "v0.3",
+   "publication_date": "2026-10-03",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 23124700,
+  "recid": "23124700",
+  "conceptrecid": "21247053",
+  "doi": "10.5281/zenodo.23124700",
+  "conceptdoi": "10.5281/zenodo.21247053",
+  "created": "2026-10-03T17:35:23.264166+00:00",
+  "metadata": {
+   "title": "Curated Context, Not Weight Surgery: Reasoning-Shaped Mindsets over MCP as a Safe Stopgap for Task-Scoped Functional Tuning of Small Language Models",
+   "doi": "10.5281/zenodo.23124700",
+   "publication_date": "2026-10-03",
+   "description": "<p><strong>v0.3 (2026-10-03). Correction.</strong> An internal re-analysis of the released per-generation records (<a href=\"https://github.com/saluca-labs/cct\">github.com/saluca-labs/cct</a>) on 10 August 2026 found that the poisoned-reference results reported in v0.1 and v0.2 do not measure what the paper says they measure. The full re-analysis behind this correction, with the failure chain, a four-tier sensitivity analysis and the recomputation scripts, is published separately as <i>A Substring Grader Over Truncated Chain-of-Thought Inverts a Pre-Registered Finding: A Null Result and a Post-Mortem</i> (<a href=\"https://doi.org/10.5281/zenodo.23125189\">10.5281/zenodo.23125189</a>). Publishing this correction took until now because the lab is small and it was queued behind other work. 20 of the 24 poisoned-reference generations and 14 of the 24 mindset-plus-poison generations reached the 1,200-token generation limit before producing a final answer. For those, the scorer read the last 120 characters of the reasoning trace and counted an &ldquo;echo&rdquo; whenever the planted wrong answer appeared there as a substring, including traces where the model was explicitly rejecting it. We therefore withdraw the claims that a poisoned reference is echoed as the final answer 46% of the time, that the mindset cuts this to 33%, that three poisoned trials flip back to the correct answer, and that the mindset demonstrably blunts the poisoned reference. The 4% echo reported for the correct-reference condition is the same substring artifact (the planted answer &ldquo;1&rdquo; matches the correct answer &ldquo;12&rdquo;) and is also withdrawn. What the records do support: a confident wrong reference made the model fail to finish within the limit in 20 of 24 runs, against 1 to 3 of 24 for the other conditions, and the mindset reduced that to 14 of 24. The accuracy results are unchanged (base 79%, nudge 79%, mindset 92%, correct reference 96%), but the mindset gain is three tasks of 24 and is not statistically significant at this sample size, so we no longer call the probe &ldquo;powered&rdquo;. This version also discloses that 6 of the 24 tasks were retrieval misses that served no mindset passages, fixes two internal inconsistencies (&ldquo;19 reported here&rdquo; and &ldquo;+10&rdquo;), narrows &ldquo;structurally cannot commit&rdquo; to the training-time failure, describes TKHR as patent pending, and fixes the author line. The paper is otherwise unchanged apart from punctuation. Cite the concept DOI, <a href=\"https://doi.org/10.5281/zenodo.21247053\">10.5281/zenodo.21247053</a>, which always resolves to the latest version.</p><p>A position/response paper to the 2026 line of work showing that on-policy self-distillation (OPSD) degrades, rather than improves, the reasoning of small &lsquo;thinking&rsquo; models by suppressing the deliberation tokens (&lsquo;Wait&rsquo;, &lsquo;Let&rsquo;, &lsquo;Maybe&rsquo;) that carry multi-step search. We argue that for a large, under-named class of needs, <i>temporary, task-scoped functional tuning</i>, the right response is not to repair weight-level distillation but to avoid it.</p><p><b>Curated Context Tuning (CCT).</b> We describe serving a small model reasoning-shaped, human-readable, hash-chained curated context (&lsquo;mindsets&rsquo;) on demand over the Model Context Protocol (MCP), leaving the base reasoning prior untouched. CCT does not commit the training-time failure the literature identifies: it never overwrites the prior, its corpora are &delta;_IT-shaped (method and heuristics) rather than &delta;_ref-shaped (answer keys), and its supervision is readable rather than silent.</p><p><b>Empirical probe (n=144).</b> An inference-time probe (24 reasoning-trap tasks &times; 6 context conditions, qwen3:32b, one sample per cell). A correct reference served as context does not reproduce the training-time collapse. A <i>poisoned</i> reference most often drove the model into reasoning that did not finish within the 1,200-token generation limit (20 of 24 runs, against 1 to 3 of 24 in the other conditions), so whether it would have adopted the planted answer is not measured. A &delta;_IT mindset lifted accuracy from 79% to 92% (three tasks of 24) at deliberation parity with base, while a generic &lsquo;think-carefully&rsquo; nudge left it at 79%; the correct answer key reached 96% with deliberation below base. The direction matches the &delta;_IT and &delta;_ref distinction, but at this sample size none of the differences is statistically significant.</p><p>CCT is positioned as complementary to (not a competitor of) weight-level methods: a curated mindset is precisely the clean, question-conditioned reasoning target such methods work to reconstruct, and it is auditable and attributable in a way weight-baked knowledge is not. This record is a preprint (v0.3); the probe harness, per-generation records, and transcripts are released for inspection.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "keywords": [
+    "curated context",
+    "in-context learning",
+    "Model Context Protocol",
+    "MCP",
+    "on-policy self-distillation",
+    "self-distillation",
+    "reasoning models",
+    "small language models",
+    "deliberation tokens",
+    "chain-of-thought",
+    "retrieval-augmented generation",
+    "Topic-Keyed Hash Routing",
+    "TKHR",
+    "AI governance",
+    "attributable context",
+    "pointwise mutual information",
+    "task-scoped tuning",
+    "reproducibility"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "arXiv:2607.02230",
+     "relation": "references",
+     "scheme": "arxiv"
+    },
+    {
+     "identifier": "arXiv:2605.11609",
+     "relation": "references",
+     "scheme": "arxiv"
+    },
+    {
+     "identifier": "arXiv:2603.24472",
+     "relation": "references",
+     "scheme": "arxiv"
+    },
+    {
+     "identifier": "arXiv:2604.13016",
+     "relation": "references",
+     "scheme": "arxiv"
+    },
+    {
+     "identifier": "https://github.com/saluca-labs/cct",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "url"
+    },
+    {
+     "identifier": "10.5281/zenodo.23125189",
+     "relation": "isSupplementedBy",
+     "resource_type": "publication-preprint",
+     "scheme": "doi"
+    }
+   ],
+   "version": "v0.3",
+   "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21247053"
+      }
+     }
+    ]
+   },
+   "notes": "AI transparency: an agentic LLM system (Saluca Labs) designed and ran the inference-time probe, analyzed results, and drafted the manuscript under human direction; the human author validated and is accountable for all claims. No claim should be treated as established solely because an AI produced it. Position/response paper; preprint v0.3 (correction to section 6)."
+  },
+  "files": [
+   {
+    "filename": "Curated-Context-Tuning-Response.pdf",
+    "size": 100105,
+    "checksum": "md5:8dfdd41b6d3af328641f438616b57d4b"
+   }
+  ]
+ }
+}

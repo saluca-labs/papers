@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/23382685",
+ "concept_doi": "10.5281/zenodo.23382684",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "23382685",
+   "doi": "10.5281/zenodo.23382685",
+   "version": "0.1",
+   "publication_date": "2026-10-15",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 23382685,
+  "recid": "23382685",
+  "conceptrecid": "23382684",
+  "doi": "10.5281/zenodo.23382685",
+  "conceptdoi": "10.5281/zenodo.23382684",
+  "created": "2026-10-27T20:45:43.537578+00:00",
+  "metadata": {
+   "title": "OpenAI Conference Room Recording Device: A Detection Engineering Analysis of Insider Physical Surveillance",
+   "doi": "10.5281/zenodo.23382685",
+   "publication_date": "2026-10-15",
+   "description": "<p>In late September 2026, OpenAI discovered a concealed recording device hidden in toilet paper and plugged into the back of a television in a restricted executive conference room. The FBI alleged that Abdulrahman Alfozan, a 35-year-old OpenAI engineer from Saudi Arabia, planted the device to spy on leadership discussions covering technical progress, government engagements, and commercial partnerships. According to an affidavit by FBI Special Agent Lydia Liang, the device was a customised Seeed XIAO ESP32-S3 Sense with an encrypted filesystem, planted on or around 28 September and recovered on 30 September. The investigation also revealed that Alfozan had queried an internal productivity agent to identify sensitive meeting locations and schedules, and that a second recording device was found in an unattended bag he reported to lost and found. This working paper examines the detection opportunities suggested by the incident, maps them to four Sigma rules covering internal AI assistant queries, badge access patterns, USB device connections, and unaccounted electronic devices in lost and found. It also identifies what remains invisible to network and endpoint detection, given that the device operated as a standalone physical object with no enterprise network footprint.</p><p><strong>Working draft 0.1, machine drafted.</strong> Companion detection content is in <a href=\"https://github.com/saluca-labs/detection-content\">saluca-labs/detection-content</a> under Apache-2.0.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca LLC"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "detection engineering",
+    "ai security",
+    "sigma rules",
+    "threat detection",
+    "blue team"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "https://arstechnica.com/tech-policy/2026/10/fbi-arrests-openai-engineer-suspected-of-planting-bug-in-conference-room/",
+     "relation": "isDerivedFrom",
+     "resource_type": "publication-report",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://github.com/saluca-labs/detection-content",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "url"
+    }
+   ],
+   "version": "0.1",
+   "resource_type": {
+    "title": "Report",
+    "type": "publication",
+    "subtype": "report"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "23382684"
+      }
+     }
+    ]
+   },
+   "notes": "MACHINE-DRAFTED WORKING PAPER (Saluca edition_detection, on Cristian's Telegram press of the detection choice for https://arstechnica.com/tech-policy/2026/10/fbi-arrests-openai-engineer-suspected-of-planting-bug-in-conference-room/). Built from the primary source and a launcher assessment whose quotes were string-checked against it; nothing was reproduced or detonated, no rule has run against real telemetry, and Sigma rules are schema-checked only. It must be read and edited by the named human author before publication. The report text is CC-BY-4.0; the detection content and tooling are Apache-2.0 per the repository LICENSE. Prepared with AI assistance."
+  },
+  "files": [
+   {
+    "filename": "recording-device-hidden-in-toi-v0.1.md",
+    "size": 21433,
+    "checksum": "md5:35d91d630fc90c2b5fc72afebb278dff"
+   },
+   {
+    "filename": "recording-device-hidden-in-toi-v0.1.pdf",
+    "size": 44807,
+    "checksum": "md5:a9d2be096a4cb169c9d0d90860f07602"
+   },
+   {
+    "filename": "detection-content-2026-10-recording-device-hidden-in-toi-source.zip",
+    "size": 1471072,
+    "checksum": "md5:cc20bbf6bb0349259c707d3b8cdbf22d"
+   }
+  ]
+ }
+}

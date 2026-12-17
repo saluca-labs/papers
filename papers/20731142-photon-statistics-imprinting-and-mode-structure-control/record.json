@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20731634",
+ "concept_doi": "10.5281/zenodo.20731142",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20731143",
+   "doi": "10.5281/zenodo.20731143",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20731634",
+   "doi": "10.5281/zenodo.20731634",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20731634,
+  "recid": "20731634",
+  "conceptrecid": "20731142",
+  "doi": "10.5281/zenodo.20731634",
+  "conceptdoi": "10.5281/zenodo.20731142",
+  "created": "2026-06-17T11:10:00.660887+00:00",
+  "metadata": {
+   "title": "Photon-Statistics Imprinting and Mode-Structure Control: How Quantum-Light Photoelectron Mapping, Bosonic Mode Engineering, Coherence-to-Entanglement Transduction, Non-Hermitian Spectral Topology, and Cavity-Mediated Transport Precision Jointly Define a Candidate Framework for Optical-Mode Resource Engineering",
+   "doi": "10.5281/zenodo.20731634",
+   "publication_date": "2026-06-17",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern emerges across several recent preprints in quantum optics and quantum information: the statistical character of an optical or bosonic mode—its photon-number distribution, quadrature correlations, and coherence properties—is not merely a passive descriptor of a field state but an *active engineering variable* that can be mapped, transduced, amplified, and topologically controlled to produce measurable physical outcomes. This paper synthesizes six findings from the arXiv corpus (categories: `quant-ph`, `physics.atom-ph`, `physics.optics`) into a candidate heuristic framework we call **optical-mode resource engineering** (ORME). The framework is organized around three coupled claims: (1) photon statistics are directly imprinted onto photoelectron observables, making quantum-light signatures experimentally accessible in attosecond spectroscopy [corpus:arxiv:2606.13447]; (2) bosonic mode geometry—lattice structure, quadrature deformation, and non-Hermitian flow—determines the cost and fidelity of grid-state quantum information protocols [corpus:arxiv:2606.17036]; (3) coherence can be transduced into entanglement with quantifiable efficiency that degrades in qualitatively distinct ways under different noise channels, both in qubit [corpus:arxiv:2606.16916] and high-dimensional [corpus:arxiv:2606.16695] settings. Two additional findings extend the framework: non-Hermitian spectral topology in cavity-magnon systems provides a phase-tunable knob for linewidth engineering and sensing enhancement [corpus:arxiv:2606.16522], and structured bath memory in mesoscopic transport reshapes current fluctuations beyond Markovian limits [corpus:arxiv:2606.17026]. A weakly-connected addendum discusses heralded single-photon synchronization [corpus:arxiv:2606.16741] as a practical photon-source engineering result consistent with the framework but connected to it by analogy rather than mechanism. The falsification path for the central thesis is concrete: if squeezed-state RABBIT sideband contrast shows no dependence on the infrared squeezing parameter in a controlled experiment, the photon-statistics-imprinting claim fails. **This paper is a heuristic reading, not a derivation from a shared formalism; the five primary sources do not share a common mathematical structure, and the connections drawn here are analogical rather than derivational.** ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.13447, 2606.16522, 2606.16695, 2606.16741, 2606.16916, 2606.17026, 2606.17036</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20731142"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_dr-light_photon-statistics-bosonic-mode-resource-engineering_v2.pdf",
+    "size": 75723,
+    "checksum": "md5:b488ad05e193d1d3785e287f7bc3fd03"
+   }
+  ]
+ }
+}

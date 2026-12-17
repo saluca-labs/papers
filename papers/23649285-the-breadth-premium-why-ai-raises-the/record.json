@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/23649286",
+ "concept_doi": "10.5281/zenodo.23649285",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "23649286",
+   "doi": "10.5281/zenodo.23649286",
+   "version": "0.1",
+   "publication_date": "2026-10-25",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 23649286,
+  "recid": "23649286",
+  "conceptrecid": "23649285",
+  "doi": "10.5281/zenodo.23649286",
+  "conceptdoi": "10.5281/zenodo.23649285",
+  "created": "2026-10-27T20:43:46.968948+00:00",
+  "metadata": {
+   "title": "The Breadth Premium: Why AI Raises the Return to Integration, Not to Speed",
+   "doi": "10.5281/zenodo.23649286",
+   "publication_date": "2026-10-25",
+   "description": "<p>Specialization was rational because breadth carried three prices: acquiring a field, maintaining it, and proving competence in it. All three were high, and the third was paid in legibility to each field's own arbiters.</p><p>This paper argues that AI collapsed the first two, moved the third from being believed to having built something dated and checkable, and left one price untouched: telling a right answer from a confident wrong one. Because auditing a claim in a field you do not hold is not possible, verification rather than production becomes the binding constraint on AI-augmented work, and the returns move from the producer to the integrator. Stated as a reminder rather than a formula: <em>value ~ breadth x leverage x verification</em>.</p><p>The argument is presented so that it can fail. Five propositions carry stated failure conditions, five falsifiers are given, and four objections are answered, one of which concedes that systems architecture thinking may carry part of the effect. The paper pre-commits in writing to renaming the thesis 'the systems premium' if the decisive test shows that breadth adds nothing at fixed systems-thinking ability. It closes with a six-module curriculum in which every module ends in an output a second person can check, on the argument that the teachable half decides whether any of this helps anyone other than its author.</p><p>The single detailed case is labelled as an illustration, not as evidence: n=1, self-reported, with no counterfactual. The figures encode the shape of the argument and are labelled illustrative in the text.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian Xavier",
+     "affiliation": "Saluca LLC",
+     "orcid": "0009-0008-3891-8120"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "artificial intelligence",
+    "AI and work",
+    "specialization",
+    "generalism",
+    "polymathy",
+    "systems thinking",
+    "systems architecture",
+    "verification",
+    "expertise",
+    "division of labour",
+    "human capital",
+    "credibility",
+    "education",
+    "curriculum",
+    "career strategy"
+   ],
+   "version": "0.1",
+   "language": "eng",
+   "resource_type": {
+    "title": "Report",
+    "type": "publication",
+    "subtype": "report"
+   },
+   "license": {
+    "id": "cc-by-nc-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "23649285"
+      }
+     }
+    ]
+   },
+   "notes": "First version (v0.1), 2026-10-25. Resource type is Report: Zenodo's current resource-type vocabulary has no working-paper entry, and Preprint would assert a submission that does not exist. Standalone argument: it cites no DOI and therefore records no related identifiers, because a relation to a work the text does not reference would be a false record. The single case described in the section 'The record I have, labelled honestly' is an illustration of the mechanism, not evidence for it, and the paper says so where it appears. Figures are labelled illustrative: they encode the shape of the argument, not measurements."
+  },
+  "files": [
+   {
+    "filename": "the-breadth-premium-v0.1.epub",
+    "size": 210818,
+    "checksum": "md5:5e871c5d6de0759a08be5a0ea5a5830d"
+   },
+   {
+    "filename": "the-breadth-premium-v0.1.pdf",
+    "size": 264148,
+    "checksum": "md5:463bfff47ee4504a39453e86379d7f2a"
+   },
+   {
+    "filename": "breadth-premium.png",
+    "size": 198424,
+    "checksum": "md5:3e9edbd6d4e61310843b98eae2dd0c67"
+   },
+   {
+    "filename": "paper.md",
+    "size": 25627,
+    "checksum": "md5:5d2f8e76b7e56f0554e8bc81e6031c88"
+   }
+  ]
+ }
+}

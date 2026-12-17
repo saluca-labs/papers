@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20665120",
+ "concept_doi": "10.5281/zenodo.20664647",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20664648",
+   "doi": "10.5281/zenodo.20664648",
+   "version": null,
+   "publication_date": "2026-06-12",
+   "index": 0
+  },
+  {
+   "recid": "20665120",
+   "doi": "10.5281/zenodo.20665120",
+   "version": null,
+   "publication_date": "2026-06-12",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20665120,
+  "recid": "20665120",
+  "conceptrecid": "20664647",
+  "doi": "10.5281/zenodo.20665120",
+  "conceptdoi": "10.5281/zenodo.20664647",
+  "created": "2026-06-12T11:10:04.761362+00:00",
+  "metadata": {
+   "title": "Sensing Without Sensors, Safety Without Oracles: How Surrogate Signals, Adaptive Compute, Physics-Grounded Representations, and Architecture-Matched Monitoring Jointly Constrain Real-World Robot Deployment",
+   "doi": "10.5281/zenodo.20665120",
+   "publication_date": "2026-06-12",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A persistent tension in robot deployment is that the signals most useful for safe, capable manipulation—force feedback, rich tactile contact, reliable failure prediction, and timely inference—are precisely the signals that hardware, compute budgets, and architecture choices make hardest to obtain directly. This paper offers a **heuristic reading** of five to seven recent findings across cs.RO, cs.HC, and eess.SY, organised around a candidate structural pattern: **surrogate sensing and adaptive resource allocation can substitute for dedicated hardware and oracle information, but only when the substitution is matched to the physical and architectural regime in which the robot operates**. We state this plainly at the outset: this is a reading imposed on the corpus, not a result derived from a shared formal structure. The sources share a design philosophy rather than a unified mathematical framework, and the word \"regime\" denotes something different in each (spectral frequency, architecture family, inference reliability, scene complexity). Specifically, we draw on: (1) data-driven external torque estimation that recovers force sensitivity from free-motion data alone [corpus:arxiv:2606.12406]; (2) physics-grounded Center-of-Pressure tactile representations enabling zero-shot sim-to-real transfer for contact-rich tasks [corpus:arxiv:2605.28812]; (3) architecture-matched action monitoring that reveals qualitatively different failure signatures across VLA families [corpus:arxiv:2605.28726]; (4) compute-routing frameworks that allocate test-time inference resources per prompt rather than uniformly [corpus:arxiv:2606.12402]; (5) speed-controllable VLA policies that decouple execution tempo from model architecture [corpus:arxiv:2606.06491]; (6) noise-dependent data usage during diffusion policy training that extracts useful features from suboptimal demonstrations [corpus:arxiv:2606.12365]; and (7) belief-space safety filtering certified via conformal prediction under runtime inference uncertainty [corpus:arxiv:2606.02562]; the last of these is relocated to a weakly-connected addendum (§3.6) for reasons given there. The unifying claim is that **regime-matching**—aligning the sensing modality, compute allocation, monitoring strategy, or safety certificate to the specific physical and architectural context—appears, on this reading, to be a necessary condition for deployment robustness rather than merely a performance optimization. The primary falsification path is comparative: deploy regime-mismatched configurations (e.g., velocity-only monitors on continuous-token architectures, uniform compute allocation across all planning steps, architecture-agnostic force proxies) alongside regime-matched ones on identical hardware tasks and measure the gap in success rate, safety violation rate, and latency. If regime-mismatched configurations perform within measurement noise of matched ones across at least two task families, the thesis is falsified. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.28726, 2605.28812, 2605.29677, 2606.01970, 2606.02562, 2606.03876, 2606.06423, 2606.06491, 2606.06493, 2606.07464, 2606.08102, 2606.09282, 2606.11091, 2606.11092, 2606.11249, 2606.12352, 2606.12365, 2606.12402, 2606.12406</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20664647"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260612_cyborg_regime-matching-surrogate-sensing-adaptive-compute-robot-deployment_v2.pdf",
+    "size": 72686,
+    "checksum": "md5:49dc7e0bc8636a5f876d271bb4eaeb07"
+   }
+  ]
+ }
+}

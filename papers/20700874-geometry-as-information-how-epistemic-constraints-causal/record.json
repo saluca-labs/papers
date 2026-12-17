@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20701332",
+ "concept_doi": "10.5281/zenodo.20700874",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20700875",
+   "doi": "10.5281/zenodo.20700875",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 0
+  },
+  {
+   "recid": "20701332",
+   "doi": "10.5281/zenodo.20701332",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20701332,
+  "recid": "20701332",
+  "conceptrecid": "20700874",
+  "doi": "10.5281/zenodo.20701332",
+  "conceptdoi": "10.5281/zenodo.20700874",
+  "created": "2026-06-15T11:09:22.998138+00:00",
+  "metadata": {
+   "title": "Geometry as Information: How Epistemic Constraints, Causal Propagation, Entanglement Structure, Thermodynamic Universality, and Amplitude Analyticity Jointly Constrain a Candidate Framework for Emergent Spacetime Observables",
+   "doi": "10.5281/zenodo.20701332",
+   "publication_date": "2026-06-15",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern appears across several recent preprints in hep-th and gr-qc: the observational content of spacetime — what can in principle be measured, transmitted, or inferred — is not a passive backdrop but an active constraint on what gravitational theories are physically admissible. This paper offers a heuristic reading (not a derivation) of five specific findings as instances of a single candidate organizing principle: that **geometric observables are epistemically bounded**, meaning that physical measurability conditions, causal propagation requirements, thermodynamic universality, and amplitude analyticity each independently restrict the space of consistent gravitational descriptions. The five findings are: (1) an epistemological constraint on quantum gravity requiring that relational geometric quantities be objectively determinable [corpus:arxiv:2606.13522], a gr-qc result; (2) the demonstration that graviton-mediated entanglement propagates causally with a time delay proportional to particle separation [corpus:arxiv:2606.12901], a hep-th/gr-qc result; (3) the derivation of Hawking radiation and local detailed balance directly from on-shell spin universality and unitarity, without invoking geometry explicitly [corpus:arxiv:2606.13599], a hep-th result; (4) universal thermodynamic ratios at the Hawking–Page transition arising from a topological winding-number structure of the thermodynamic vector field [corpus:arxiv:2606.10680], a hep-th result; and (5) the emergence of linear Regge trajectories as a robust boundary feature of the tree-level quantum-gravity bootstrap in ten dimensions [corpus:arxiv:2606.09980], a hep-th result. The thesis is: these five findings are consistent with the hypothesis that the physical content of a gravitational theory is substantially encoded in its observable, causal, and analytic structure — and that geometric descriptions may, on this reading, function as secondary reconstructions of this information. This is a candidate reading, not a demonstrated result. The primary falsification path is: if any of these results can be reproduced within a framework that assigns direct ontological primacy to the metric without invoking epistemic or information-theoretic constraints, the unifying reading fails. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.09980, 2606.10647, 2606.10680, 2606.12297, 2606.12636, 2606.12901, 2606.13522, 2606.13592, 2606.13599, 2606.13635</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20700874"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260615_adam-strange_geometry-as-information-emergent-spacetime-observables_v2.pdf",
+    "size": 71188,
+    "checksum": "md5:0deabbe9a6b5503684ee99550acca064"
+   }
+  ]
+ }
+}

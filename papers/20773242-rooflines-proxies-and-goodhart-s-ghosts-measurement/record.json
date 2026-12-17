@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773243",
+ "concept_doi": "10.5281/zenodo.20773242",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20773243",
+   "doi": "10.5281/zenodo.20773243",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20773243,
+  "recid": "20773243",
+  "conceptrecid": "20773242",
+  "doi": "10.5281/zenodo.20773243",
+  "conceptdoi": "10.5281/zenodo.20773242",
+  "created": "2026-06-20T11:11:53.465790+00:00",
+  "metadata": {
+   "title": "Rooflines, Proxies, and Goodhart's Ghosts: Measurement Pathologies Across Hardware Benchmarking, LLM Evaluation, and Formal Verification",
+   "doi": "10.5281/zenodo.20773243",
+   "publication_date": "2026-06-20",
+   "description": "<p>Measurement instruments do not passively record capability—they actively constrain and potentially distort what can be observed. This paper draws a hedged, cross-domain synthesis across three bodies of work: hardware performance profiling via the Roofline model, LLM-judge benchmarking via the C2-Faith framework, and Goodhart's Law formalized in a proxy-optimization setting. We identify a structural family of measurement pathologies shared across these domains: (1) instrument design choices impose ceilings or floors on measurable performance that are distinct from the system's true capability; (2) optimizing a proxy metric under pressure can cause that metric to diverge from its intended target, with severity governed by the tail distribution of the proxy–goal discrepancy; and (3) evaluation conditions that are mismatched across systems confound instrument variance with system-level differences. We are careful to distinguish formal mathematical bounds (the Roofline ceiling) from empirical, task-framing-dependent constraints (C2-Faith ranking inversions), and from conceptual analogies (performance–competence distinctions in cognitive science of DNNs). The cross-domain contribution is the articulation of a shared diagnostic structure—not a unified theory—and each analogy is explicitly scoped to what the cited preprints support. No new experiments are reported. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2009.11224v1, 2405.04048v1, 2406.09757v2, 2410.09638v1, 2603.05167v2</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20773242"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_rooflines-proxies-and-goodhart-s-ghosts-measurement-patholog_v2.pdf",
+    "size": 78214,
+    "checksum": "md5:4f5cf4bd98de93fe4556584d4da02773"
+   }
+  ]
+ }
+}

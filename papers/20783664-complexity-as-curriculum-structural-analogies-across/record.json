@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783665",
+ "concept_doi": "10.5281/zenodo.20783664",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20783665",
+   "doi": "10.5281/zenodo.20783665",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20783665,
+  "recid": "20783665",
+  "conceptrecid": "20783664",
+  "doi": "10.5281/zenodo.20783665",
+  "conceptdoi": "10.5281/zenodo.20783664",
+  "created": "2026-06-21T11:01:35.515417+00:00",
+  "metadata": {
+   "title": "Complexity as Curriculum: Structural Analogies Across Metaheuristic Optimization, Network Complexity, and Structured Learning in AI Systems",
+   "doi": "10.5281/zenodo.20783665",
+   "publication_date": "2026-06-21",
+   "description": "<p>Several active research programs—metaheuristic optimization, algorithmic information theory, network complexity measurement, Byzantine-resilient distributed learning, and quantum curriculum learning—address a shared structural challenge: how should an intelligent system balance exploration of diverse possibilities against exploitation of accumulated knowledge, and how should the difficulty or information content of encountered problems be characterised? This paper synthesises findings across these domains to identify three cross-domain bridges, each presented as a *heuristic reading* of the literature rather than a derivation from a shared formal structure. First, the exploration-to-exploitation transition formalised in metaheuristic algorithms such as PSO and Harmony Search shares a structural—though not formally proven equivalent—dynamic with curriculum learning's progression from simpler to harder training examples. Second, the medium-articulation (MA) complexity measure for networks—which peaks at intermediate connectivity by multiplying opposing information quantities—provides a principled, information-theoretic characterisation of structural non-randomness in real-world networks, with tentative implications for data-graph sampling strategies that remain explicitly conjectural. Third, the meta-mathematical programme of determining what complexity bounds are provably feasible within bounded arithmetic systems offers a formal analogue—though not yet a proven homology—to the question of what sample-complexity guarantees are certifiable in learning theory. All three bridges are presented as structured conjectures grounded in the cited literature, not as established results, and each is framed so that specific observations could refute the proposed analogy. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2503.12687v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20783664"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_complexity-as-curriculum-structural-analogies-across-metaheu_v2.pdf",
+    "size": 78800,
+    "checksum": "md5:219a73cf35604bdf3d98aab7f72580e7"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20688784",
+ "concept_doi": "10.5281/zenodo.20688507",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20688508",
+   "doi": "10.5281/zenodo.20688508",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 0
+  },
+  {
+   "recid": "20688784",
+   "doi": "10.5281/zenodo.20688784",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20688784,
+  "recid": "20688784",
+  "conceptrecid": "20688507",
+  "doi": "10.5281/zenodo.20688784",
+  "conceptdoi": "10.5281/zenodo.20688507",
+  "created": "2026-06-14T11:09:22.630742+00:00",
+  "metadata": {
+   "title": "Quantum Magic, Conservation Laws, and Hydrodynamic Memory: How Nonstabilizerness Dynamics, Participation Entropy Relaxation, Monitored Circuit Asymptotics, Non-Isometric Encoding, and Diffusive Universality Jointly Constrain the Emergence of Computational Complexity in Many-Body Quantum Systems",
+   "doi": "10.5281/zenodo.20688784",
+   "publication_date": "2026-06-14",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A central question in quantum many-body physics asks how computational complexity — specifically the nonstabilizerness, or \"magic,\" resource that distinguishes genuinely quantum computation from Clifford-circuit simulation — emerges, propagates, and saturates in physical systems governed by conservation laws. This paper synthesises five recent arXiv preprints spanning quant-ph and cond-mat.stat-mech to argue for a **candidate structural pattern**: conservation laws impose hydrodynamic memory on magic-resource dynamics, and this memory manifests as diffusive relaxation signatures that are measurable, resource-measure-dependent, and sensitive to encoding geometry. The argument is a heuristic reading, not a derivation; the sources share formal structures (replica tensor networks, hydrodynamic arguments, stabilizer Rényi entropy) but are not unified by a single theorem, and the bridges between them are argued by analogy at the level of mechanism rather than by joint derivation. Concretely: (1) nonstabilizerness in U(1)-symmetric random circuits relaxes diffusively as $1/t$ [corpus:arxiv:2606.13606v1]; (2) participation entropy — a complementary spread measure — exhibits the same $t^{-1/2}$ hydrodynamic tail precisely because U(1) conservation law couples it to diffusing density correlations [corpus:arxiv:2606.11561v1]; (3) in monitored circuits, the steady-state magic depends on resource-measure geometry near the stabilizer layer, with mana scaling linearly and stabilizer Rényi entropy quadratically in the injection parameter [corpus:arxiv:2606.13470v1]; (4) non-isometric encodings — unavoidable in finite-energy bosonic codes and in holographic models — impose fundamental accuracy ceilings on logical operations that are quantitatively controlled by the approximate quantum error correction framework [corpus:arxiv:2606.13559v1]; and (5) optimal classical shadow estimation of unitary channels achieves Heisenberg scaling $\\mathcal{O}(d\\varepsilon^{-1})$ using only parallel queries, establishing the query complexity of extracting magic-relevant channel information [corpus:arxiv:2606.13638v1]. Item (4) is the weakest link in the synthesis and is treated separately in a dedicated addendum. The falsification path common to the core claims is concrete: if U(1)-symmetric Floquet circuits with tunable symmetry-breaking perturbations show that the $1/t$ nonstabilizerness gap and the $t^{-1/2}$ participation entropy tail decouple as the symmetry is explicitly broken, the proposed hydrodynamic-memory mechanism is refuted. Sources are drawn from approximately 80 recent preprints in quant-ph, math-ph, and cond-mat.stat-mech. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.11561v1, 2606.11885v1, 2606.12269v1, 2606.13470v1, 2606.13525v1, 2606.13559v1, 2606.13606v1, 2606.13638v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20688507"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260614_doctor-manhattan_magic-conservation-laws-hydrodynamic-memory-many-body_v2.pdf",
+    "size": 77577,
+    "checksum": "md5:387f165ca99747701eb91e52dd665124"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20541104",
+ "concept_doi": "10.5281/zenodo.20540673",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20540674",
+   "doi": "10.5281/zenodo.20540674",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 0
+  },
+  {
+   "recid": "20541104",
+   "doi": "10.5281/zenodo.20541104",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20541104,
+  "recid": "20541104",
+  "conceptrecid": "20540673",
+  "doi": "10.5281/zenodo.20541104",
+  "conceptdoi": "10.5281/zenodo.20540673",
+  "created": "2026-06-04T11:10:45.334652+00:00",
+  "metadata": {
+   "title": "Symmetry Without Inversion: How Non-Invertible Symmetries, Twin Phases, and Generalized Order Parameters Redefine the Boundaries of Landau Theory",
+   "doi": "10.5281/zenodo.20541104",
+   "publication_date": "2026-06-04",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Landau's framework for classifying phases and phase transitions rests on three interlocking pillars: a symmetry group, its spontaneous breaking, and a local order parameter that distinguishes phases. A cluster of recent preprints in `cond-mat.str-el` and `physics.atom-ph` collectively stress-tests all three pillars simultaneously. This synthesis argues—as a heuristic reading, not a formal derivation—that the emerging picture is best understood through a single organizing question: *what is the minimal algebraic structure needed to characterize a gapped phase and the transition out of it?* We draw on six primary sources spanning (i) twin condensable algebras and twin phases that are inequivalent yet share identical order-parameter spaces [corpus:arxiv:2605.31602v1][corpus:arxiv:2605.31601v1], (ii) non-invertible symmetry-enriched topological orders and their lattice gauge realizations [corpus:arxiv:2605.28794v1][corpus:arxiv:2605.28688v1], (iii) the algebraic organization of string order parameters in 1D gapped phases [corpus:arxiv:2605.27193v1], and (iv) spontaneous breaking of non-invertible symmetries and duality to beyond-Landau transitions [corpus:arxiv:2605.27672v1]. Two further sources are incorporated with explicit caveats: a concrete Rydberg-atom spin chain [corpus:arxiv:2605.27166v1] whose connection to the beyond-Landau theme is a heuristic extrapolation rather than a direct result of the abstract, and a diabolical-textures paper [corpus:arxiv:2605.30421v1] whose classification framework rests on an unproven conjecture. Two additional corpus papers—on Localization Landscape Theory on the Bethe lattice [corpus:arxiv:2605.29745v1] and quantum annealing in spin glasses [corpus:arxiv:2605.29875v1]—are noted but placed in a weakly-connected addendum, as their connection to the thesis is analogical rather than mechanistic. The central falsification path is explicit: if a tensor-network computation can find a local order parameter that distinguishes any pair of identified twin phases, the twin-phase construction fails and the Landau framework is restored for that case. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27166v1, 2605.27193v1, 2605.27672v1, 2605.28688v1, 2605.28794v1, 2605.29745v1, 2605.29875v1, 2605.30421v1, 2605.31540v1, 2605.31601v1, 2605.31602v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20540673"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260604_the-atom_non-invertible-symmetry-twin-phases-beyond-landau_v2.pdf",
+    "size": 75166,
+    "checksum": "md5:dd97632d1fcf2f10d19e63d47ead7d49"
+   }
+  ]
+ }
+}

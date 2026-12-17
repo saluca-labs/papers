@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20688789",
+ "concept_doi": "10.5281/zenodo.20688513",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20688514",
+   "doi": "10.5281/zenodo.20688514",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 0
+  },
+  {
+   "recid": "20688789",
+   "doi": "10.5281/zenodo.20688789",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20688789,
+  "recid": "20688789",
+  "conceptrecid": "20688513",
+  "doi": "10.5281/zenodo.20688789",
+  "conceptdoi": "10.5281/zenodo.20688513",
+  "created": "2026-06-14T11:09:36.254520+00:00",
+  "metadata": {
+   "title": "Locality, Rigidity, and the Propagation of Structure: How Cellular Generation, Operadic Localization, Spectral Propagation, Quiver Classification, and Topos-Theoretic Modalities Jointly Constrain the Transfer of Algebraic Data Across Categorical Boundaries",
+   "doi": "10.5281/zenodo.20688789",
+   "publication_date": "2026-06-14",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural question across contemporary categorical algebra, homotopy theory, and quantum algebra is the following: under what conditions does local algebraic data—defined on small objects, generators, or cells—propagate faithfully to global structure? This paper synthesizes five specific findings from recent arXiv preprints in math.CT, math.QA, math.AT, and math.LO to articulate a candidate structural pattern: that *locality conditions on generators*, *rigidity theorems for module categories*, *operadic localization*, *quiver-based classification*, and *topos-theoretic obstruction* each instantiate a common mechanism in which the transfer of algebraic data across categorical boundaries is governed by finiteness, cofreeness, and coherence constraints. We draw on: (1) a characterization of cellular generation in locally presentable categories via quasieffective squares [corpus:arxiv:2606.11030]; (2) a rigidity theorem for finite-dimensional polynomial modules over quantum current algebras and their bijection with Yangian modules [corpus:arxiv:2606.08937]; (3) a universality theorem for spectral propagation through compositional operator networks governed by three categorical invariants [corpus:arxiv:2606.05524]—included as a weakly-connected primary source given its distinct formalism; (4) a quiver-based classification of coquasi-Hopf algebras with the Chevalley property and finite integral tensor categories [corpus:arxiv:2606.10946]; and (5) a diagnosis of degeneracy in the centre-comonad quantum modality and a proof that precomposition comonads on presheaf topoi necessarily collapse linear logic [corpus:arxiv:2606.09467]. A weakly connected addendum considers the extension of monoidal structure along dense inclusions in vertex tensor categories [corpus:arxiv:2606.07987]. The unifying thesis is a *heuristic reading*, not a derivation: each result identifies a precise boundary condition—quasieffectivity, rigidity, operadic residue, Hopf-quiver structure, or non-precomposition—at which local data either extends faithfully or fails to do so in a structurally diagnosable way. The synthesis does not construct a common formal framework; the five domains are technically distinct and the mechanisms are not formally interchangeable. The falsification path for the thesis as a whole is explicit: the thesis collapses if any of the five identified boundary conditions can be shown to be independent of the others, admitting no common categorical formulation even at the level of a heuristic family resemblance. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.02269, 2606.05020, 2606.05524, 2606.07987, 2606.08937, 2606.09467, 2606.10946, 2606.11030, 2606.11895, 2606.12001, 2606.12046, 2606.13224</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20688513"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260614_mister-terrific_locality-rigidity-propagation-categorical-algebraic-boundaries_v2.pdf",
+    "size": 82970,
+    "checksum": "md5:78c496282ff0712f71e5956c2114ae01"
+   }
+  ]
+ }
+}

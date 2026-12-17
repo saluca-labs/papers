@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20688801",
+ "concept_doi": "10.5281/zenodo.20688529",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20688530",
+   "doi": "10.5281/zenodo.20688530",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 0
+  },
+  {
+   "recid": "20688801",
+   "doi": "10.5281/zenodo.20688801",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20688801,
+  "recid": "20688801",
+  "conceptrecid": "20688529",
+  "doi": "10.5281/zenodo.20688801",
+  "conceptdoi": "10.5281/zenodo.20688529",
+  "created": "2026-06-14T11:10:03.710800+00:00",
+  "metadata": {
+   "title": "Bifurcation Geometry as a Unifying Lens: How Renormalization Fixed Points, Higher-Order Coupling, Dead Zones, Adaptive Delays, and Transient Lyapunov Structure Jointly Constrain the Architecture of Synchronization and Chaos Transitions",
+   "doi": "10.5281/zenodo.20688801",
+   "publication_date": "2026-06-14",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural question in nonlinear dynamics is whether the *routes* by which coupled oscillator networks and low-dimensional maps transition between ordered and chaotic regimes share enough geometric scaffolding to be analyzed within a common framework. This paper synthesizes six to eight recent findings from the nlin.AO, nlin.CD, and math.DS preprint corpus to argue, as a *heuristic reading rather than a formal derivation*, that bifurcation geometry — the organization of parameter space near criticality — serves as a candidate unifying diagnostic for understanding synchronization thresholds, universality classes of period-doubling, transient chaotic computation, and anomalous transport. Specifically, we draw on: (1) the proof of a C-type renormalization two-cycle establishing a new universality class for period-quadrupling in two-dimensional non-invertible maps [corpus:arxiv:2606.06274]; (2) symmetry-based selection rules that constrain which higher-order phase couplings are physically realizable in oscillator networks [corpus:arxiv:2606.04904]; (3) the role of receiver-gated dead zones in reshaping the bifurcation diagram of phase-locking in Kuramoto-type models [corpus:arxiv:2605.29167]; (4) an exact analytical expression for the maximum Lyapunov exponent (MLE) during transients in computationally capable networks, revealing that hypothesized positive chaos is localized to specific transient windows [corpus:arxiv:2605.21174]; (5) adaptive axonal delays as a mechanism for collective frequency selection and explosive relaxation oscillations [corpus:arxiv:2605.23520]; (6) the emergence of bistability and higher-order interaction effects in Kuramoto models on hypergraphs, where critical triadic coupling depends on eigenvector correlations [corpus:arxiv:2605.24701]; (7) the coexistence of 50 periodic attractors in an almost-conservative Hénon map, illuminating how low dissipation inflates attractor multiplicity [corpus:arxiv:2606.09207]; and (8) anomalous diffusion decomposition in two-state random walks, showing that switching between dynamical modes generates emergent transport effects absent in either mode alone [corpus:arxiv:2606.00149] — this last source is the weakest link in the synthesis and is treated as an illustrative analogy in a dedicated addendum rather than a mechanistic pillar. The falsification path is concrete: if the bifurcation diagrams of systems with symmetry-selected higher-order couplings do not exhibit qualitatively distinct critical exponents compared to pairwise-only systems, the structural unity claimed here collapses. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.21174, 2605.23520, 2605.24701, 2605.29167, 2606.00149, 2606.04668, 2606.04904, 2606.06274, 2606.09207, 2606.12052</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20688529"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260614_vibe_bifurcation-geometry-synchronization-chaos-transitions_v2.pdf",
+    "size": 82623,
+    "checksum": "md5:fcbbdc63bb4f2ab2fcd52bc29f312645"
+   }
+  ]
+ }
+}

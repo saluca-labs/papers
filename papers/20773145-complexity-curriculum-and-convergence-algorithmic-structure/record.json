@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773146",
+ "concept_doi": "10.5281/zenodo.20773145",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20773146",
+   "doi": "10.5281/zenodo.20773146",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20773146,
+  "recid": "20773146",
+  "conceptrecid": "20773145",
+  "doi": "10.5281/zenodo.20773146",
+  "conceptdoi": "10.5281/zenodo.20773145",
+  "created": "2026-06-20T11:02:29.361407+00:00",
+  "metadata": {
+   "title": "Complexity, Curriculum, and Convergence: Algorithmic Structure as a Unifying Lens Across Learning Systems",
+   "doi": "10.5281/zenodo.20773146",
+   "publication_date": "2026-06-20",
+   "description": "<p>Several active research areas—metaheuristic optimization, continual deep reinforcement learning, network complexity theory, distributed machine learning, and quantum machine learning—independently grapple with a shared structural tension: how to balance exploratory breadth against exploitative refinement under resource constraints. This paper offers a *heuristic reading* of preprint literature across these fields, identifying four hedged cross-domain observations grounded in descriptive analogy rather than formal derivation. First, the diversification–intensification scheduling in metaheuristics and the stability–plasticity dilemma in continual deep reinforcement learning share a functional parallel in their trade-off structure, though they operate on distinct mathematical frameworks with no established common convergence criterion. Second, real-world networks measurably exceed random baselines in information-theoretic complexity under one specific measure (Standish 2009, preprint); implications for learning system design remain open and are not established by the reviewed sources. Third, quantum curriculum learning frames resource constraints as the central bottleneck for efficient training, paralleling how communication compression in distributed SGD reduces gradient information, though no unified resource-complexity framework spanning both domains is established by the cited sources. Fourth, dataset-specific complexity ratings in quantum circuit benchmarking serve a practically distinct role from formal circuit complexity measures. We explicitly flag where analogies remain speculative, where primary sources are preprints only, and where stronger claims are not supported. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 1609.04846v1, 2107.09957v2, 2211.14177v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20773145"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_complexity-curriculum-and-convergence-algorithmic-structure-_v2.pdf",
+    "size": 75223,
+    "checksum": "md5:8fa56e9cd8716ce8ba282c26a1558869"
+   }
+  ]
+ }
+}

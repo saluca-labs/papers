@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773143",
+ "concept_doi": "10.5281/zenodo.20773142",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20773143",
+   "doi": "10.5281/zenodo.20773143",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20773143,
+  "recid": "20773143",
+  "conceptrecid": "20773142",
+  "doi": "10.5281/zenodo.20773143",
+  "conceptdoi": "10.5281/zenodo.20773142",
+  "created": "2026-06-20T11:02:25.729481+00:00",
+  "metadata": {
+   "title": "Complexity as Curriculum: Structural Tensions in Metaheuristic Search, Algorithmic Network Complexity, and Quantum Curriculum Learning",
+   "doi": "10.5281/zenodo.20773143",
+   "publication_date": "2026-06-20",
+   "description": "<p>Three active research domains—metaheuristic optimization, algorithmic information theory applied to networks, and quantum machine learning—each grapple with a structurally similar problem: how should a computational process allocate effort across a heterogeneous search or learning space? This paper offers a *heuristic reading* across these domains to identify a defensible cross-domain connection, while carefully marking the boundaries of what the available evidence supports. Metaheuristic algorithms (PSO, Tabu Search, Harmony Search, genetic algorithms) exhibit a documented intensification/diversification duality that governs convergence quality and speed. Separately, Standish's (2011) algorithmic information-theoretic complexity measure for networks—an unreviewed preprint—demonstrates that real-world networks carry significantly higher complexity than degree-matched random graphs, and that a 'medium articulation' metric peaks at intermediate connectivity. In quantum curriculum learning, Tran et al. (also an unreviewed preprint) propose that sequencing tasks from easier to harder improves parameter initialisation for harder quantum ML tasks. We argue that these three bodies of work share a common structural motif—the productive tension between exploitation of known structure and exploration of unknown territory—but we stop short of claiming a unified formal theory, as the sources do not establish formal bridges between these domains. The cross-domain connection is a heuristic reading, not a derivation. All three primary sources are unreviewed preprints; claims are scoped accordingly. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 1003.1599v2</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20773142"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_complexity-as-curriculum-structural-tensions-in-metaheuristi_v2.pdf",
+    "size": 67456,
+    "checksum": "md5:00ae81a258e2d6726e19dfe0b6c8a079"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20580002",
+ "concept_doi": "10.5281/zenodo.20579734",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20579735",
+   "doi": "10.5281/zenodo.20579735",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 0
+  },
+  {
+   "recid": "20580002",
+   "doi": "10.5281/zenodo.20580002",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20580002,
+  "recid": "20580002",
+  "conceptrecid": "20579734",
+  "doi": "10.5281/zenodo.20580002",
+  "conceptdoi": "10.5281/zenodo.20579734",
+  "created": "2026-06-07T11:16:09.126857+00:00",
+  "metadata": {
+   "title": "Correlated Error and Structural Monoculture: How Information Correlation, Mechanism Design, and Algorithmic Homogeneity Jointly Amplify Collective Failure",
+   "doi": "10.5281/zenodo.20580002",
+   "publication_date": "2026-06-07",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern across recent work in economic theory, social physics, and computational social science is that **correlated errors are categorically more dangerous than independent errors of the same average magnitude**. This paper synthesises five findings from recent arXiv preprints to argue that a single mechanism — what we call *correlation-amplified collective failure* — operates across three apparently distinct domains: collective human information processing, market mechanism design, and algorithmic hiring. The mechanism is not identical across domains (this is a heuristic reading, not a derivation from a shared formalism), but the structural analogy is argued rather than merely asserted: in each case, a design choice that reduces observable variance at the individual level simultaneously increases the probability of a correlated, system-wide error that is harder to detect and harder to reverse. Concretely, we draw on: (1) an online experiment showing that production noise in social communication creates correlated wrong signals that trap groups in persistent false consensus [corpus:arxiv:2605.30522]; (2) a game-theoretic result showing that privacy noise in oligopoly information sharing must be complemented by external signals to be welfare-improving [corpus:arxiv:2606.02348]; (3) a market mechanism analysis showing that opaque order books eliminate costly timing games but do so via information suppression [corpus:arxiv:2605.31072]; (4) an empirical study of algorithmic monoculture in hiring showing that vendor concentration produces correlated racial and individual-level rejection outcomes [corpus:arxiv:2605.27371]; and (5) a theoretical extension of calibrated forecasting showing that proper calibration requires uniform error convergence across all proper scoring rules [corpus:arxiv:2605.26703]. The calibration paper is discussed as a conceptual bridge rather than primary evidence; two additional papers on hate-spread dynamics and political polarisation are discussed as weakly connected addenda. The central falsification path is this: if introducing a diversity requirement among algorithm vendors in hiring markets reduces the correlation of rejection outcomes across applicants without reducing average predictive accuracy, the mechanism hypothesis is supported. Conversely, if correlation persists after vendor diversification, the source of correlation is in the training data rather than the monoculture structure, and the mechanism must be revised. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.09784, 2605.21129, 2605.25192, 2605.26703, 2605.27371, 2605.29621, 2605.29749, 2605.30522, 2605.31072, 2606.02348</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20579734"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260607_question_correlated-error-monoculture-mechanism-design-collective-failure_v2.pdf",
+    "size": 69743,
+    "checksum": "md5:390c707a2285d0110c7cc4c864627ca8"
+   }
+  ]
+ }
+}

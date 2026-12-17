@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21124292",
+ "concept_doi": "10.5281/zenodo.20970675",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20970676",
+   "doi": "10.5281/zenodo.20970676",
+   "version": null,
+   "publication_date": "2026-06-27",
+   "index": 0
+  },
+  {
+   "recid": "20976447",
+   "doi": "10.5281/zenodo.20976447",
+   "version": null,
+   "publication_date": "2026-06-27",
+   "index": 1
+  },
+  {
+   "recid": "21084339",
+   "doi": "10.5281/zenodo.21084339",
+   "version": null,
+   "publication_date": "2026-06-30",
+   "index": 2
+  },
+  {
+   "recid": "21088279",
+   "doi": "10.5281/zenodo.21088279",
+   "version": null,
+   "publication_date": "2026-07-01",
+   "index": 3
+  },
+  {
+   "recid": "21124292",
+   "doi": "10.5281/zenodo.21124292",
+   "version": null,
+   "publication_date": "2026-07-02",
+   "index": 4
+  }
+ ],
+ "latest": {
+  "id": 21124292,
+  "recid": "21124292",
+  "conceptrecid": "20970675",
+  "doi": "10.5281/zenodo.21124292",
+  "conceptdoi": "10.5281/zenodo.20970675",
+  "created": "2026-07-02T04:22:08.109663+00:00",
+  "metadata": {
+   "title": "Geometric depletion of enstrophy production in the extreme vorticity tail: a Reynolds-number study toward the Navier-Stokes regularity question",
+   "doi": "10.5281/zenodo.21124292",
+   "publication_date": "2026-07-02",
+   "description": "<p><strong>v5 = paper v0.6 (2026-07-01), a correction-and-extension revision</strong> following an independent adversarial verification pass (every reference checked against its primary record; every derived claim re-derived; analysis code audited) and one new measurement. Corrections: the cross-Reynolds &ldquo;statistically resolved at top-1%&rdquo; claim is withdrawn (normal-vs-t interval slip; proper two-sample test now reported); the asserted &ldquo;conservative&rdquo; resolution-bias direction is falsified by a new paired coarse-graining experiment (&sect;6.1) that measures the bias directly (&minus;0.018&plusmn;0.005 on the top-1% ratio) and finds it absorbs most of the observed cross-Reynolds difference; &sect;7 now credits prior art (Lushnikov&ndash;Silantyev&ndash;Siegel 2021) whose periodic-domain threshold our scan reproduces, and downgrades the a=0.96 classification to inconclusive; two citation errors are fixed ([Yeung32768] author list, [CHH21] DOI). The central result &mdash; extreme-tail geometric depletion resolved below unity at both Reynolds numbers &mdash; is unchanged and strengthened by the measured systematic. A full change log precedes the references.</p><p>A human-led, agentic-AI research study of the geometric depletion of enstrophy production, D = &lt;&omega;&middot;S&omega;&gt; / &lt;|&omega;|&sup2;|S|&gt;, in the extreme vorticity tail of three-dimensional turbulence, conducted entirely on consumer hardware (a single RTX 5090/5070 workstation) using a validated pseudospectral DNS and direct analysis of the Johns Hopkins Turbulence Database via a free SciServer container.</p><p><b>Results (honest status).</b> At R&lambda;&asymp;433 the extreme vorticity tail is more geometrically depleted than the bulk (regularizing), a result robust to an independent resample. At higher Reynolds number the extreme-tail ratio is <i>not resolvable</i> at ~5&times;10&#8309; points: a data-provenance audit shows the isotropic8192 dataset mixes two Reynolds numbers (snapshots 0-4 at R&lambda;&asymp;1200-1300, snapshot 5 at R&lambda;&asymp;610) that must not be pooled, and a convergence audit shows order-unity scatter in the top-0.1% between statistically-identical snapshots. We make no claim of a Reynolds-number trend in the extreme tail. A one-dimensional Okamoto-Sakajo-Wunsch model corroborates the depletion <i>mechanism</i> in a decidable setting.</p><p><b>Methodology and transparency.</b> The work was produced by an agentic large-language-model system (literature mapping via a Topic-Keyed Hash Routing memory, code authoring, computation, and drafting) under continuous human direction and validation; a human author is solely accountable for all claims. During the study the AI system twice produced confident but incorrect extreme-tail conclusions that a human-prompted audit retracted before they could stand &mdash; we report this as the central methodological result: an AI research apparatus built around an accountable human validation layer catches its own overreach. All code, data, and this disclosure are provided so the work is checkable.</p><p>This record is a preprint; results are reproducible from the public JHTDB datasets and the archived code.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "keywords": [
+    "Navier-Stokes equations",
+    "turbulence",
+    "geometric depletion",
+    "enstrophy production",
+    "vortex stretching",
+    "vorticity-strain alignment",
+    "Johns Hopkins Turbulence Database",
+    "De Gregorio model",
+    "Constantin-Lax-Majda",
+    "agentic AI",
+    "AI-augmented research",
+    "reproducibility",
+    "research integrity",
+    "consumer hardware"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "https://github.com/saluca-labs/navier-stokes",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "url"
+    }
+   ],
+   "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 4,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20970675"
+      }
+     }
+    ]
+   },
+   "notes": "AI transparency: an agentic LLM system (Saluca Labs) performed search, coding, computation, and drafting under human direction; the human author validated and is accountable for all claims. No claim should be treated as established solely because an AI produced it."
+  },
+  "files": [
+   {
+    "filename": "geometric_depletion_paper.pdf",
+    "size": 319645,
+    "checksum": "md5:bb23664bd9e1656350312d25acbc41c6"
+   }
+  ]
+ }
+}

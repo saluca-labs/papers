@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20716788",
+ "concept_doi": "10.5281/zenodo.20716363",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20716364",
+   "doi": "10.5281/zenodo.20716364",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 0
+  },
+  {
+   "recid": "20716788",
+   "doi": "10.5281/zenodo.20716788",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20716788,
+  "recid": "20716788",
+  "conceptrecid": "20716363",
+  "doi": "10.5281/zenodo.20716788",
+  "conceptdoi": "10.5281/zenodo.20716363",
+  "created": "2026-06-16T11:09:47.906607+00:00",
+  "metadata": {
+   "title": "Correlated Errors and Structural Lock-In: How Noise Correlation, Algorithmic Monoculture, Originality Penalties, Reputation Collapse, and Collective Misinformation Jointly Define a Candidate Framework for Systemic Accuracy Failure in Sociotechnical Systems",
+   "doi": "10.5281/zenodo.20716788",
+   "publication_date": "2026-06-16",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern appears across several recent preprints spanning physics.soc-ph, econ.TH, and cs.CY: sociotechnical systems that aggregate individual signals or decisions can fail not because individual components are unreliable, but because their errors become *correlated*. This paper offers a heuristic reading — not a derivation — of five specific findings as instances of a single candidate mechanism: when the infrastructure through which agents communicate, compete, or are evaluated shares common components, independent errors collapse into correlated errors, and the system's aggregate output degrades in ways that no individual actor can detect or correct unilaterally. The five findings are: (1) production noise in collective estimation creates a shared wrong signal that persists far longer than comprehension noise [corpus:arxiv:2605.30522]; (2) algorithmic monoculture in hiring causes the same individuals to be rejected across all positions at rates exceeding chance [corpus:arxiv:2605.27371]; (3) AI-assisted content creation feeds homogenized output back into training, degrading model quality via a \"curse of precision\" [corpus:arxiv:2606.12260]; (4) language model agents lack the identity continuity required for reputation mechanisms to function as corrective feedback [corpus:arxiv:2605.30169]; and (5) re-entrant hate-spreading phases show that moderation-resistant clusters can reconstitute system-wide contagion after apparent suppression [corpus:arxiv:2605.21129]. Two additional findings on coalition dynamics and school-based substance use bifurcations are discussed as structurally parallel but more weakly connected. The thesis is that correlated-error production — not error magnitude per se — is the proximate cause of lock-in in these systems. The primary falsification path is a controlled experiment or natural experiment that varies the degree of shared infrastructure while holding individual error rates constant and measures whether aggregate accuracy degrades as predicted by correlation, not by individual error rate alone. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.21129, 2605.25192, 2605.26703, 2605.27371, 2605.29621, 2605.29749, 2605.30169, 2605.30522, 2605.31072, 2606.02348, 2606.02411, 2606.05954, 2606.07584, 2606.09083, 2606.10631, 2606.11116, 2606.11692, 2606.12260, 2606.12564</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20716363"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260616_question_correlated-errors-structural-lock-in-sociotechnical-systems_v2.pdf",
+    "size": 70174,
+    "checksum": "md5:4c5f5544e5dde16ed1eacae972db3c28"
+   }
+  ]
+ }
+}

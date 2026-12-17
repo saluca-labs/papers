@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745842",
+ "concept_doi": "10.5281/zenodo.20745536",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745537",
+   "doi": "10.5281/zenodo.20745537",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745842",
+   "doi": "10.5281/zenodo.20745842",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745842,
+  "recid": "20745842",
+  "conceptrecid": "20745536",
+  "doi": "10.5281/zenodo.20745842",
+  "conceptdoi": "10.5281/zenodo.20745536",
+  "created": "2026-06-18T11:02:28.952860+00:00",
+  "metadata": {
+   "title": "Multi-Messenger Constraints on Compact Object Populations: How Pulsar Timing Arrays, Gravitational-Wave Catalogs, Neutron Star Merger Simulations, Tidal Disruption Theory, and Clustering Bias Jointly Probe the Demographics of Massive Remnants",
+   "doi": "10.5281/zenodo.20745842",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>The demographics of compact objects — supermassive black hole binaries (SMBHBs), stellar-mass black holes, neutron stars, and exotic planetary-mass bodies in active galactic nuclei — are simultaneously constrained by at least four independent observational channels: pulsar timing array (PTA) gravitational-wave (GW) backgrounds, ground-based GW transient catalogs, electromagnetic polarimetry of near-horizon orbits, and theoretical models of tidal disruption. This paper synthesizes five to seven specific findings from the recent arXiv corpus spanning astro-ph.HE, astro-ph.CO, and astro-ph.GA to argue for a candidate structural pattern worth investigating: the inferred compact-object population properties depend critically on how unresolved and resolved source contributions are jointly modeled, and that naive single-channel analyses systematically mis-estimate both source counts and formation-channel fractions. **This is a heuristic reading across mechanistically distinct channels, not a unified derivation; the structural pattern is identified by convergent evidence, not derived from a shared formalism.** Specifically, we draw on: (1) a joint PTA model showing that 21 of 114 SMBHB candidates are in tension with NANOGrav 15-year *simulated* data when resolved and unresolved sources are modeled simultaneously [corpus:arxiv:2606.18241]; (2) the GWTC-5.0 population inference identifying two mass scales for rapidly spinning hierarchical-merger subpopulations [corpus:arxiv:2605.27226]; (3) global GRMHD simulations demonstrating magnetar formation within 3 ms of neutron star merger via Kelvin-Helmholtz-driven field amplification [corpus:arxiv:2606.11299]; (4) a semi-analytical Kerr loss-cone theory showing that global TDE rates are reportedly insensitive to black hole spin despite spin-dependent disruption boundaries [corpus:arxiv:2606.18050]; (5) a cross-correlation framework showing that PBH fraction thresholds of ~20–40% are detectable via GW clustering bias against galaxy surveys [corpus:arxiv:2606.17617]; and (6) GW microlensing models using reduced-order stochastic diffraction that enable wave-optics stellar-field lensing to be incorporated in Bayesian parameter estimation, demonstrated on injection-recovery tests rather than confirmed lensing events [corpus:arxiv:2606.17765]. The primary falsification path is direct: applying the joint SMBHB resolved+unresolved model of [corpus:arxiv:2606.18241] to actual (not simulated) NANOGrav 20-year data should either confirm or refute the claimed factor-of-21 tension excess. A meta-level falsification path for the overarching synthesis claim is described in the Discussion. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27217, 2605.27226, 2605.29069, 2605.29187, 2605.30259, 2605.30548, 2606.06134, 2606.06884, 2606.09427, 2606.09690, 2606.11299, 2606.16248, 2606.16906, 2606.17550, 2606.17614, 2606.17617, 2606.17749, 2606.17765, 2606.18050, 2606.18095, 2606.18107, 2606.18241, 2606.18248</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745536"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_power-girl_multi-messenger-compact-object-population-joint-modeling_v2.pdf",
+    "size": 71985,
+    "checksum": "md5:621a40415bb7ab85f413d7b7cdc2304f"
+   }
+  ]
+ }
+}

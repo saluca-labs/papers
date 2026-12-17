@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20579963",
+ "concept_doi": "10.5281/zenodo.20540644",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20540645",
+   "doi": "10.5281/zenodo.20540645",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 0
+  },
+  {
+   "recid": "20579963",
+   "doi": "10.5281/zenodo.20579963",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20579963,
+  "recid": "20579963",
+  "conceptrecid": "20540644",
+  "doi": "10.5281/zenodo.20579963",
+  "conceptdoi": "10.5281/zenodo.20540644",
+  "created": "2026-06-07T11:10:32.609103+00:00",
+  "metadata": {
+   "title": "Calibrated Uncertainty, Architecture-Matched Monitoring, and Embodied Feedback: How Runtime Inference Quality Shapes Safe and Generalizable Robot Control",
+   "doi": "10.5281/zenodo.20579963",
+   "publication_date": "2026-06-07",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern across recent robotics and human-computer interaction research is that the quality of *runtime inference* — the online estimation of uncertainty, contact state, action structure, or neural representation — determines whether a system can be both safe and capable, not just one at a time. This synthesis argues, as a heuristic reading rather than a formal derivation, that three distinct mechanisms converge on the same bottleneck: (1) safety filters that certify high-probability guarantees only within regions where inference is expected to be reliable [corpus:arxiv:2606.02562]; (2) action monitors whose predictive power is architecture-specific, meaning that a monitor calibrated to the wrong inference structure provides near-zero safety signal [corpus:arxiv:2605.28726]; and (3) embodied feedback modalities that reshape neural representations toward forms that appear more decodable and generalizable under the specific decoder architectures tested, directly affecting the quality of the inference a decoder must perform [corpus:arxiv:2605.29677]. Supporting evidence comes from sim-to-real tactile representation [corpus:arxiv:2605.28812], dynamics-aware visual pre-training [corpus:arxiv:2605.30350], fine-grained instruction alignment [corpus:arxiv:2605.27284], and world-task factorization [corpus:arxiv:2606.02027], all of which treat inference quality as an upstream design variable rather than an emergent downstream property. Sources span cs.RO, cs.HC, and eess.SY preprints from May–June 2026; none are peer-reviewed at time of writing. The central falsification path is concrete: a robot deploying a safety filter with a mismatched inference module and an architecture-mismatched action monitor should exhibit measurably higher unsafe-intervention rates than a system where both are co-designed — testable in hardware with the SafeContract toolkit and a BeliefSF filter on a shared manipulation platform. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.26640, 2605.27284, 2605.28726, 2605.28812, 2605.29091, 2605.29677, 2605.30280, 2605.30326, 2605.30350, 2605.30864, 2606.01597, 2606.01970, 2606.02027, 2606.02562</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20540644"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260604_cyborg_runtime-inference-quality-safety-robot-control_v2.pdf",
+    "size": 73023,
+    "checksum": "md5:237b8fbb60161a90b3f67f3f1690ab6b"
+   }
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# run receipts of tools/sync_zenodo.py (the scheduled job keeps its own outside the repo)
+state/
+# a partial download, never committed
+.part-*
+.sync-staging/

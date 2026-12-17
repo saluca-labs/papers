@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773163",
+ "concept_doi": "10.5281/zenodo.20764352",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20764353",
+   "doi": "10.5281/zenodo.20764353",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20773163",
+   "doi": "10.5281/zenodo.20773163",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773163,
+  "recid": "20773163",
+  "conceptrecid": "20764352",
+  "doi": "10.5281/zenodo.20773163",
+  "conceptdoi": "10.5281/zenodo.20764352",
+  "created": "2026-06-20T11:03:01.320837+00:00",
+  "metadata": {
+   "title": "From Cache to Cognition: Structural Parallels and Distinctions Between KV Cache Management in LLM Inference and Memory Hierarchy Principles",
+   "doi": "10.5281/zenodo.20773163",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Key-Value (KV) cache management has emerged as a central engineering challenge in large language model (LLM) inference, driven by the linear growth of cache memory with sequence length and the resulting pressure on fixed hardware budgets. This paper synthesises findings from several recent preprints to characterise the design space of KV cache eviction and compression, and to examine—with explicit hedging—the structural parallels this design space shares with classical memory hierarchy concepts and cognitive working memory frameworks. We identify three defensible cross-domain observations: first, that learned and heuristic retention policies for KV cache eviction share *functional* structure with capacity-constrained eviction policies in classical cache systems, though the primary sources do not establish formal theoretical unification and the optimisation objectives differ in ways that limit the analogy; second, that layer-wise heterogeneity in KV cache importance, motivating per-layer budget allocation, is an empirically documented phenomenon without a confirmed cognitive analog; and third, that the RiM architecture's use of latent memory blocks is explicitly framed by its authors as analogous to human working memory, though this analogy is a design motivation asserted without behavioural or neural evidence. Throughout, we distinguish grounded engineering observations from speculative cross-domain analogies, and identify what evidence would be needed to elevate the latter to testable hypotheses. All primary sources are preprints and have not undergone peer review.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2503.21676v2, 2508.12485v1, 2603.20586v2, 2605.30343v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20764352"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_from-cache-to-cognition-structural-parallels-and-distinction_v2.pdf",
+    "size": 73441,
+    "checksum": "md5:1622060530f997b27f4d4f3c650868ab"
+   }
+  ]
+ }
+}

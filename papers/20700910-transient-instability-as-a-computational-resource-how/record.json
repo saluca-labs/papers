@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20701381",
+ "concept_doi": "10.5281/zenodo.20700910",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20700911",
+   "doi": "10.5281/zenodo.20700911",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 0
+  },
+  {
+   "recid": "20701381",
+   "doi": "10.5281/zenodo.20701381",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20701381,
+  "recid": "20701381",
+  "conceptrecid": "20700910",
+  "doi": "10.5281/zenodo.20701381",
+  "conceptdoi": "10.5281/zenodo.20700910",
+  "created": "2026-06-15T11:10:33.397281+00:00",
+  "metadata": {
+   "title": "Transient Instability as a Computational Resource: How Exact Lyapunov Exponents, Anomalous Diffusion Coupling, Higher-Order Symmetry Selection, Dead-Zone Phase Organization, and Adaptive Delay Plasticity Jointly Constrain the Dynamical Substrate of Transient Computation",
+   "doi": "10.5281/zenodo.20701381",
+   "publication_date": "2026-06-15",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural question in nonlinear dynamics is whether transient, non-asymptotic behavior can serve as a reliable computational or organizational substrate — and, if so, what dynamical primitives make this possible. This synthesis assembles five specific findings from recent preprints in nlin.AO, nlin.CD, and math.DS to argue for a candidate reading: that transient positive instability, anomalous transport arising from state-switching, symmetry-constrained coupling selection, dead-zone-mediated phase flexibility, and delay-adaptive attractor formation collectively define a coherent — though not yet formally unified — set of mechanisms by which dynamical systems exploit transients rather than asymptotic fixed points for functional organization. This is a heuristic reading, not a derivation; the five mechanisms share vocabulary (transient, phase organization, attractor) but do not yet share a common formalism. Specifically, we draw on: (1) an exact analytical expression for the time-dependent maximum Lyapunov exponent (MLE) during computationally useful transients in a solvable network [corpus:arxiv:2605.21174]; (2) the decomposition of anomalous diffusion into Joseph, Noah, and Moses effects in two-state switching systems with power-law sojourn distributions, showing that state-coupling fundamentally reshapes transport mechanisms [corpus:arxiv:2606.00149]; (3) symmetry-based selection rules that determine which higher-order phase couplings are physically admissible in oscillator networks [corpus:arxiv:2606.04904]; (4) receiver-gated dead zones that broaden phase-locked distributions and enable flexible phase organization beyond classical Kuramoto dynamics [corpus:arxiv:2605.29167]; and (5) adaptive axonal delays driving collective frequency selection and explosive relaxation oscillations in coupled oscillator networks, demonstrated numerically on brain connectivity data and ring networks [corpus:arxiv:2605.23520]. The synthesis thesis is: transient computation and flexible phase organization are not anomalies requiring special tuning but emerge naturally when instability is bounded, transport is heterogeneous, coupling is symmetry-filtered, and adaptation operates on delay or gating timescales. A concrete falsification path: if the exact MLE expression from [corpus:arxiv:2605.21174] cannot be extended to networks with dead-zone gating or adaptive delays without losing its algebraic tractability, the proposed unification dissolves at the mechanism level. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.21174, 2605.21806, 2605.23520, 2605.24666, 2605.27058, 2605.28997, 2605.29167, 2606.00149, 2606.04904, 2606.06728, 2606.12947, 2606.13373, 2606.13384, 2606.13446</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20700910"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260615_vibe_transient-instability-lyapunov-phase-organization-oscillator-networks_v2.pdf",
+    "size": 69951,
+    "checksum": "md5:d7ca49ae6379d6350b7e63307e785323"
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783674",
+ "concept_doi": "10.5281/zenodo.20783673",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20783674",
+   "doi": "10.5281/zenodo.20783674",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20783674,
+  "recid": "20783674",
+  "conceptrecid": "20783673",
+  "doi": "10.5281/zenodo.20783674",
+  "conceptdoi": "10.5281/zenodo.20783673",
+  "created": "2026-06-21T11:01:50.173449+00:00",
+  "metadata": {
+   "title": "Lifecycle Governance as a Robustness Mechanism: Bridging Agentic AI Failure Modes and Institutional Control Architectures",
+   "doi": "10.5281/zenodo.20783674",
+   "publication_date": "2026-06-21",
+   "description": "<p>Agentic AI systems introduce failure modes distributed across multi-step workflows—perceive, plan, act, reflect, and learn—such that no single-point technical defense is sufficient for robustness. Separately, institutional AI governance literature argues that static compliance frameworks are insufficient for operational stability, requiring continuous, lifecycle-spanning oversight mechanisms. This paper offers a heuristic reading of structural parallels between these two bodies of preprint work; it does not derive equivalences from a shared formal structure. Drawing on a preprint survey of agentic AI trustworthiness, a preprint governance control stack framework, and a preprint deployment assurance framework, we identify four candidate convergences: (1) the per-stage risk distribution in agentic systems and the lifecycle-phase structure of institutional governance share a partial structural alignment that may facilitate targeted transfer of mitigations, though comprehensive isomorphism is not established; (2) capability-aware oversight—scaling governance intensity with system capability—is a principle present in both domains but underspecified in each; (3) continuous auditing mechanisms in institutional governance share functional overlap with iterative post-action reassessment in agentic safety, yet differ in operational scope; and (4) safety and robustness share defense mechanisms in agentic systems and should be co-designed rather than treated as orthogonal. These convergences are offered as a research agenda rather than established findings, and each is accompanied by a specific falsification path.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2503.12687v1, 2508.02866v3, 2512.11931v1, 2604.03262v1, 2605.27827v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20783673"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_lifecycle-governance-as-a-robustness-mechanism-bridging-agen_v2.pdf",
+    "size": 81111,
+    "checksum": "md5:152e9f2e3e7fbf1da58f8be97b752839"
+   }
+  ]
+ }
+}

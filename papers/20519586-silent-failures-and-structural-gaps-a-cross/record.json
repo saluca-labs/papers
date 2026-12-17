@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520079",
+ "concept_doi": "10.5281/zenodo.20519586",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519587",
+   "doi": "10.5281/zenodo.20519587",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520079",
+   "doi": "10.5281/zenodo.20520079",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520079,
+  "recid": "20520079",
+  "conceptrecid": "20519586",
+  "doi": "10.5281/zenodo.20520079",
+  "conceptdoi": "10.5281/zenodo.20519586",
+  "created": "2026-06-03T04:06:43.104594+00:00",
+  "metadata": {
+   "title": "Silent Failures and Structural Gaps: A Cross-Domain Framework for Evaluation Rigor in Large-Model Systems",
+   "doi": "10.5281/zenodo.20520079",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Large-model systems are evaluated at multiple layers—statistical, algorithmic, systems, and behavioral—yet each layer's evaluation methodology has been developed largely in isolation. This paper identifies a shared structural pattern across these layers: evaluations that are locally valid but globally misleading. Drawing on recent preprints spanning federated learning, LLM inference, causal inference, high-dimensional statistics, latent reasoning, and multi-agent coherence, we offer a *heuristic reading* that a common pattern recurs: a system or estimator satisfies its local objective (loss reduction, throughput, oracle test passage, component-level coherence) while concealing a deeper failure that only manifests at a different scale, composition, or distribution shift. We call this the **local-validity trap**. Specifically, we synthesize evidence that (1) oracle-based testing may miss semantically incorrect but symptom-reducing fixes in AI-assisted development; (2) component-level probabilistic coherence does not guarantee joint coherence in multi-agent LLM systems; (3) measurement error silently biases high-dimensional regression even when penalized estimators converge; (4) asynchronous pipeline parallelism bounds staleness locally but may accumulate convergence error globally; and (5) contribution metrics in federated learning should track optimization trajectories rather than static snapshots to avoid misattribution. We propose that evaluation rigor for large-model systems may benefit from explicit cross-scale consistency checks, analogous to structural constraints studied in the algorithmic and statistical literatures, and outline candidate design principles for building such checks into system pipelines. The \"local-validity trap\" framing is introduced here as an organizing heuristic; it is not a term used in any cited source, and the cross-domain structural analogy is asserted on the basis of shared vocabulary rather than shared mechanism. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29566v1, 2605.29639v1, 2605.29664v1, 2605.29740v1, 2605.29944v1, 2605.30075v1, 2605.30113v1, 2605.30153v1, 2605.30158v1, 2605.30319v1, 2605.30321v1, 2605.30327v1, 2605.30335v1, 2605.30336v1, 2605.30341v1, 2605.30343v1, 2605.30353v1</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519586"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260529_silent-failures-and-structural-gaps-a-cross-domain-framework_v2.pdf",
+    "size": 85837,
+    "checksum": "md5:ec1f9220e3b44fc067c2f5d795efa3df"
+   }
+  ]
+ }
+}

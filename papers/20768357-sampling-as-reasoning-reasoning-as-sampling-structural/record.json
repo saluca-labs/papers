@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20768358",
+ "concept_doi": "10.5281/zenodo.20768357",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20768358",
+   "doi": "10.5281/zenodo.20768358",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20768358,
+  "recid": "20768358",
+  "conceptrecid": "20768357",
+  "doi": "10.5281/zenodo.20768358",
+  "conceptdoi": "10.5281/zenodo.20768357",
+  "created": "2026-06-20T01:32:33.545584+00:00",
+  "metadata": {
+   "title": "Sampling as Reasoning, Reasoning as Sampling: Structural Symmetries and Statistical Guarantees Across Generative Inference",
+   "doi": "10.5281/zenodo.20768358",
+   "publication_date": "2026-06-20",
+   "description": "<p>Generative inference—whether in diffusion models, language model reasoning, or probabilistic graphical models—relies on sampling procedures whose statistical properties shape output quality and faithfulness. This paper identifies and defends a set of structural symmetries across these domains that are not stated in any single source but emerge from reading them together. First, antithetic noise in diffusion models (pairing each Gaussian sample z with −z) empirically produces strongly negatively correlated outputs across diverse architectures, consistent with classical variance-reduction logic, though the authors frame this as a conjecture rather than a proven guarantee. Second, the autoregressive factorization of chain-of-thought traces shares formal structural similarity with sequential importance sampling proposal decompositions, a parallel made explicit by the inference-network framework of Paige &amp; Wood (2016); however, no source establishes this as a proven theoretical equivalence. Third, power-distribution sampling for eliciting reasoning targets a tilted version of the base model's distribution, structurally resembling importance sampling from a tilted target, though the analogy is not formally established in the source. Fourth, formal verification guarantees proof validity but not formalization faithfulness, a gap that constitutes a form of specification gaming measurable on benchmarks. We defend these connections carefully, flag where they remain conjectural, and identify what observations would refute each.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20768357"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_sampling-as-reasoning-reasoning-as-sampling-structural-symme.pdf",
+    "size": 64512,
+    "checksum": "md5:af6b7df5a1e1e7f8f18262d665b5dd38"
+   }
+  ]
+ }
+}

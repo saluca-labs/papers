@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21400815",
+ "concept_doi": "10.5281/zenodo.21400108",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21400109",
+   "doi": "10.5281/zenodo.21400109",
+   "version": null,
+   "publication_date": "2026-07-16",
+   "index": 0
+  },
+  {
+   "recid": "21400815",
+   "doi": "10.5281/zenodo.21400815",
+   "version": "0.1.1",
+   "publication_date": "2026-07-16",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 21400815,
+  "recid": "21400815",
+  "conceptrecid": "21400108",
+  "doi": "10.5281/zenodo.21400815",
+  "conceptdoi": "10.5281/zenodo.21400108",
+  "created": "2026-07-16T19:05:52.607915+00:00",
+  "metadata": {
+   "title": "Seen, Not Sorted: Question-Led AI Tutoring for Every Mind, and a Behavioral Proposal for Developmental Potential",
+   "doi": "10.5281/zenodo.21400815",
+   "publication_date": "2026-07-16",
+   "description": "<p>Bryan Cassady's argument — that in an age of abundant machine knowledge the one thing worth teaching is how to ask good questions — is a pedagogy hiding a measurement opportunity. This paper makes three linked claims and is careful about the epistemic status of each. First (pedagogy, defensible now): an adaptive AI tutor that is question-led, self-paced, and persistent — one that remembers a particular learner across time — is a neurodiversity-affirming way to teach, because it replaces the \"banking model's\" up-front executive-function tax with curiosity-led, application-first learning that meets each mind on its own terms. Second (a proposal, not a result): the longitudinal *behavioral* data such tutoring generates is a candidate — worth building and testing, not yet validated — for a relatively objective, low-verbal-demand assay of constructs in Kazimierz Dąbrowski's Theory of Positive Disintegration (the overexcitabilities, the third factor, developmental level), and thereby a fairer way to surface giftedness and twice-exceptionality in learners the standard system mislabels as failures. Third (an ethical and architectural commitment): any such signal must be a byproduct of good teaching rather than its purpose, and must be owned by the learner, private by default, and portable — so that, transferred with the learner's consent through content-blind protocols, it improves *human-to-human* understanding rather than institutional sorting. We hold one line throughout: attaching a psychological label to interaction data one has not validated is the defining error this program must refuse. Measurement, if it comes, must serve being *seen*, never being *sorted*.</p><p><strong>AI disclosure.</strong> Authored by Cristian Ruvalcaba with the Saluca Agentic AI Research Team (a human-directed, multi-agent large-language-model research system); the theory-of-positive-disintegration and clinical-psychology material was developed with the system's mental-health/psychology persona. The human author originated the thesis, made all decisions, and is solely accountable for every claim. No claim should be treated as established merely because an AI helped produce it. Nothing here is validated science; it is a proposal to be tested.</p><p><em>Working draft (v0.1). This is a PROPOSAL, not a validated instrument; references are pending verification. The theory-of-positive-disintegration material was developed with the Saluca Agentic AI Research Team's mental-health/psychology persona.</em></p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca LLC"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "adaptive learning",
+    "theory of positive disintegration",
+    "overexcitability",
+    "giftedness",
+    "twice-exceptionality",
+    "neurodiversity",
+    "educational measurement",
+    "AI tutoring",
+    "learner-owned data",
+    "questions"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "https://www.youtube.com/watch?v=LjOl5GpVWe0",
+     "relation": "references",
+     "scheme": "url"
+    },
+    {
+     "identifier": "10.5281/zenodo.21400666",
+     "relation": "isContinuedBy",
+     "scheme": "doi"
+    }
+   ],
+   "version": "0.1.1",
+   "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+   },
+   "license": {
+    "id": "cc-by-nc-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21400108"
+      }
+     }
+    ]
+   },
+   "notes": "Working draft; proposal not a validated instrument. References pending verification before publication."
+  },
+  "files": [
+   {
+    "filename": "Seen-Not-Sorted-v0.1.1.pdf",
+    "size": 116031,
+    "checksum": "md5:cfbc6b2f0573e90a5943ea0b47563817"
+   }
+  ]
+ }
+}

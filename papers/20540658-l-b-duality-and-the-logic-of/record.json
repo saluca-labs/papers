@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20541091",
+ "concept_doi": "10.5281/zenodo.20540658",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20540659",
+   "doi": "10.5281/zenodo.20540659",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 0
+  },
+  {
+   "recid": "20541091",
+   "doi": "10.5281/zenodo.20541091",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20541091,
+  "recid": "20541091",
+  "conceptrecid": "20540658",
+  "doi": "10.5281/zenodo.20541091",
+  "conceptdoi": "10.5281/zenodo.20540658",
+  "created": "2026-06-04T11:10:11.921608+00:00",
+  "metadata": {
+   "title": "Löb, Duality, and the Logic of Self-Reference: How Categorical Proof Theory, Fibred Coding, and Profinite Duality Compose Into a Structural Account of Internalization",
+   "doi": "10.5281/zenodo.20541091",
+   "publication_date": "2026-06-04",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural motif in recent work across mathematical logic, category theory, and homotopy theory is the problem of *internalization*: how can a formal system, a geometric structure, or a logical theory represent, classify, or reason about itself or its own components? This paper synthesizes five specific findings from the recent arXiv corpus—spanning categorical proof theory, localic classification, duality for logical theories, operadic models of Teichmüller towers, and monoidal structures on dependent type theories—into a candidate reading of internalization as a multi-layered categorical phenomenon. The core thesis is a *heuristic reading, not a derivation*: these five findings each instantiate a common pattern wherein a \"coding\" or \"classification\" device (a fibration with code structure, a classifying localic category, a profinite duality, a modular operad, or a closed monoidal structure on theories) enables a formal system or geometric object to represent its own morphisms, proofs, or internal structure, and that the coherence conditions required for this self-representation impose recognizable algebraic structures—Frobenius, Löb-type modal axioms, profinite monoidal constraints—on the resulting objects. Primary categories of the corpus sources include math.LO, math.CT, math.QA, and math.AT. The falsification path for the central claim is explicit: if the Frobenius conditions identified in monoidal 2-categories [corpus:arxiv:2606.02046v1] (a weakly-connected addendum source; see Limitations) and the code structures on fibrations [corpus:arxiv:2606.01165v1] can be shown to impose *distinct, incompatible* coherence requirements when composed, the proposed structural unity dissolves. All sources are preprints; no claim should be read as established beyond what the respective abstracts state. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.20407v2, 2605.21323v1, 2605.22071v1, 2605.22571v1, 2605.24240v1, 2605.26972v1, 2605.27197v1, 2605.29921v1, 2605.30285v1, 2606.00952v1, 2606.01165v1, 2606.01466v1, 2606.02025v1, 2606.02046v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20540658"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260604_mister-terrific_categorical-internalization-lob-duality-classification_v2.pdf",
+    "size": 77889,
+    "checksum": "md5:ebe9982bc07e6133d7baf27575ade033"
+   }
+  ]
+ }
+}

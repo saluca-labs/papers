@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22072388",
+ "concept_doi": "10.5281/zenodo.22072387",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "22072388",
+   "doi": "10.5281/zenodo.22072388",
+   "version": null,
+   "publication_date": "2026-08-23",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 22072388,
+  "recid": "22072388",
+  "conceptrecid": "22072387",
+  "doi": "10.5281/zenodo.22072388",
+  "conceptdoi": "10.5281/zenodo.22072387",
+  "created": "2026-08-23T21:13:17.064540+00:00",
+  "metadata": {
+   "title": "Deterministic Function, Non-Reproducible Deployment: A Minimal Reproduction of Batch-Dependent Output Variation in a Language Model, and What It Implies for Auditability",
+   "doi": "10.5281/zenodo.22072388",
+   "publication_date": "2026-08-23",
+   "description": "<p><strong>Epistemic status: a reproduction and a position note, not a discovery.\nNot peer reviewed.</strong> The underlying phenomenon was identified, characterised and fixed by\nothers, and this note says so throughout.</p>\n\n<p>A transformer forward pass is a deterministic function of its weights, its input tokens and its\nnumeric environment. It is widely believed that setting sampling temperature to zero therefore\nrestores reproducibility. It does not, because the kernels used to serve the model are not\nbatch-invariant: the reduction order inside them depends on which other requests share the\nbatch.</p>\n\n<p>We report a minimal reproduction requiring no GPU, no API key and no cluster. Using greedy\ndecoding throughout, so that sampling is absent rather than merely disabled, we find that:</p>\n<ul>\n<li>the same configuration run twice is bitwise identical, at every precision and batch size\ntested;</li>\n<li>at bfloat16 the identical prompt produces a different answer from generated token 13 onward as\nsoon as it shares a batch with unrelated requests;</li>\n<li>the operative variable is whether the request is alone, not how large the batch is: batches of\n2, 4, 8 and 32 all diverge at the same token and produce text identical to one another;</li>\n<li>at float32 the perturbation is present and extensive, altering 146,797 of 151,936 output\nscores, but sits four orders of magnitude below the margin between leading candidates and never\nreaches the output.</li>\n</ul>\n\n<p>No padding is used anywhere: filler sequences are truncated to exactly the length of the\nsequence under test, so each batch is a clean rectangle and the row under test is mathematically\nidentical whether computed alone or in company. Every measured difference is floating-point\nreduction order.</p>\n\n<p>We argue the practical consequence concerns records rather than model behaviour. Determinism\ndoes not confer predictability; it confers the possibility of reconstruction, and that possibility\nis forfeited by serving stacks which do not retain the inputs and numeric conditions under which\nan output was produced.</p>\n\n<p>All code, captured output and machine-readable results:\n<a href=\"https://github.com/saluca-labs/llm-determinism-probe\">github.com/saluca-labs/llm-determinism-probe</a>\n(Apache-2.0).</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca LLC"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "large language models",
+    "reproducibility",
+    "determinism",
+    "batch invariance",
+    "floating point",
+    "inference",
+    "AI governance",
+    "auditability",
+    "provenance"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "https://github.com/saluca-labs/llm-determinism-probe",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://github.com/saluca-labs/velamen",
+     "relation": "references",
+     "resource_type": "software",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://www.saluca.com/p/demystifying-ai-an-llm-is-a-function",
+     "relation": "references",
+     "resource_type": "publication-other",
+     "scheme": "url"
+    }
+   ],
+   "resource_type": {
+    "title": "Report",
+    "type": "publication",
+    "subtype": "report"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "22072387"
+      }
+     }
+    ]
+   },
+   "notes": "Reproduction and position note. Not peer reviewed. All figures from a single CPU run on 2026-08-23; reproduction code is public under Apache-2.0."
+  },
+  "files": [
+   {
+    "filename": "Deterministic-Function-Non-Reproducible-Deployment.pdf",
+    "size": 228416,
+    "checksum": "md5:de5e6e21be8e69fa0c8798cb5c8e1916"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20541099",
+ "concept_doi": "10.5281/zenodo.20540664",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20540665",
+   "doi": "10.5281/zenodo.20540665",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 0
+  },
+  {
+   "recid": "20541099",
+   "doi": "10.5281/zenodo.20541099",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20541099,
+  "recid": "20541099",
+  "conceptrecid": "20540664",
+  "doi": "10.5281/zenodo.20541099",
+  "conceptdoi": "10.5281/zenodo.20540664",
+  "created": "2026-06-04T11:10:25.572661+00:00",
+  "metadata": {
+   "title": "Information Structure as Governance Infrastructure: How Noise Correlation, Mechanism Design, and Identity Continuity Jointly Determine Whether Markets, Groups, and Institutions Can Self-Correct",
+   "doi": "10.5281/zenodo.20541099",
+   "publication_date": "2026-06-04",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern appears across several recent preprints spanning economic theory, computational social science, and human behavioral experiments: the *type* of information asymmetry present in a system—not merely its quantity—determines whether that system can self-correct toward efficient or accurate outcomes. This paper synthesizes five to seven findings from the recent arXiv corpus to argue, as a heuristic reading rather than a formal derivation, that information structure functions as governance infrastructure. Specifically, we identify three mechanisms through which information structure shapes self-correction capacity: (1) **noise correlation architecture**, in which the topological relationship between signal perturbations (shared versus independent) determines whether collective errors persist or disperse; (2) **mechanism transparency trade-offs**, in which the visibility of order flow or participation rules creates strategic timing games that reduce aggregate welfare even as they appear to improve individual informedness; and (3) **identity-signal decoupling**, in which the absence of persistent, non-fungible identity undermines the feedback loops that reputation mechanisms require to sustain trustworthy behavior. Sources span econ.TH, physics.soc-ph, and cs.CY categories. The thesis is a heuristic unification: the cited papers do not share a common formalism, and the bridges between them are argued by mechanism analogy, not derivation. The primary falsification path is a controlled experiment varying noise correlation structure (comprehension vs. production noise) within a market mechanism (lit vs. dark) while tracking convergence to correct equilibria—if the welfare and accuracy advantages attributed to opacity and independent noise do not interact in the predicted direction, the unifying claim fails. We also flag weakly connected sources and disclose the selection process in full. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.09784, 2605.21129, 2605.27371, 2605.29749, 2605.30169, 2605.30522, 2605.31072, 2606.02348</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20540664"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260604_question_information-structure-governance-noise-correlation-identity_v2.pdf",
+    "size": 70095,
+    "checksum": "md5:9cdb5f0391fdceaf20b7bc2e9efcc012"
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21891073",
+ "concept_doi": "10.5281/zenodo.20219297",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20219298",
+   "doi": "10.5281/zenodo.20219298",
+   "version": null,
+   "publication_date": "2026-05-16",
+   "index": 0
+  },
+  {
+   "recid": "21891073",
+   "doi": "10.5281/zenodo.21891073",
+   "version": "v2",
+   "publication_date": "2026-08-11",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 21891073,
+  "recid": "21891073",
+  "conceptrecid": "20219297",
+  "doi": "10.5281/zenodo.21891073",
+  "conceptdoi": "10.5281/zenodo.20219297",
+  "created": "2026-08-11T15:31:48.733783+00:00",
+  "metadata": {
+   "title": "Alfred: The Architecture of a Trusted AI Partner",
+   "doi": "10.5281/zenodo.21891073",
+   "publication_date": "2026-08-11",
+   "description": "<p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "version": "v2",
+   "resource_type": {
+    "title": "Thesis",
+    "type": "publication",
+    "subtype": "dissertation"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20219297"
+      }
+     }
+    ]
+   },
+   "notes": "Version 2. Corrections to the version deposited 16 May 2026. The concept DOI is unchanged; this version supersedes the previous one. Full erratum below and appended to the deposited file.\n\n# Erratum - *Alfred: The Architecture of a Trusted AI Partner*\n\n**Concept DOI:** 10.5281/zenodo.20219298\n**Applies to:** version deposited 16 May 2026\n**Issued by:** Cristian Xavier Ruvalcaba, Saluca LLC\n\n---\n\n**Scope note.** This whitepaper is an architectural specification. It describes the composition of SALUCA-012 through SALUCA-020 into a single agent and the properties that composition is designed to provide. It is not a deployment report: it presents no measurements, benchmarks, or evaluation of a running system. Where the text states that a property holds, it states what the architecture specifies. Several of the described mechanisms are implemented in part, and some are not yet enforced at runtime. Readers assessing the system as deployed rather than as designed should treat the claims in this paper as specifications to be verified rather than as verified results.\n\nThe following passages are corrected because their phrasing does not admit that distinction.\n\n**1. §4, hash-chain tamper evidence.** The paper stated: \"There is no plausible deniability about tampering; the math does not allow it.\" A hash chain provides tamper evidence only when it is verified, and only over the span the verification covers. In the current implementation the chain is written but is not verified on the read path, and continuity across the deployed log has not been established. A chain that is written and never checked provides no more assurance than an ordinary log. The design intent of SALUCA-013 is that verification runs on the read path; that is the condition under which the stated property holds.\n\n**2. §7, forensic sealing.** The paper described sessions as \"forensically sealed in a hash-chain archive that can be audited without any possibility of tampering.\" A hash chain makes tampering detectable, not impossible. The corrected characterisation is that sessions are written into a hash-chain archive designed so that tampering is detectable on audit, subject to the verification condition in item 1.\n\n**3. §8, closing claim.** The paper stated: \"The architecture works. The stack is live.\" The stack runs. What the composition demonstrates is that the described components operate together, not that every property claimed for them has been independently verified in deployment. That verification remains outstanding, and this paper is the specification against which it should be run.\n\n**4. §5, threshold-slider escalation.** The escalation ladder described in this section (stall, honeypot, and terminating responses at successive risk bands) is specified rather than fully enforced in the current build. The risk score is computed and recorded and the escalation policy is expressed, but the terminating actions at the upper bands are not yet interrupting.\n\n**5. Housekeeping.** The front matter carried `DOI: to be assigned on Zenodo deposit`. The DOI is **10.5281/zenodo.20219298**.\n\n**6. House style.** Beyond the corrections above, this version applies the author's house style throughout the paper: em-dashes are replaced by hyphens, or the sentences that used them are recast. This is punctuation and sentence shape only. No claim, mechanism, figure, table or reference changes with it.\n\n---\n\n**Not affected.** The paper's treatment of the Hermes steganographic layer (§4) is correctly scoped as published, including its explicit disclaimer of theoretical undetectability and its citation of the steganalysis literature against its own position. The prior-art positioning against MemGPT/Letta, Mem0, ChatGPT memory, LangMem, LangGraph, CrewAI and AutoGen, and the regulatory references to the EU AI Act, NIST AI RMF and ISO/IEC 42001, are accurate as published.\n\nNo numeric result in this paper is corrected, because the paper reports none of its own."
+  },
+  "files": [
+   {
+    "filename": "saluca-alfred-whitepaper.pdf",
+    "size": 4773309,
+    "checksum": "md5:c789328c0fc3eb8548cc5a8d172a166f"
+   },
+   {
+    "filename": "2026-03-09_SALUCA-whitepaper-alfred-v2.md",
+    "size": 49358,
+    "checksum": "md5:bedb7c47d750ab25597090a45da83e93"
+   },
+   {
+    "filename": "saluca-alfred-whitepaper.docx",
+    "size": 4528936,
+    "checksum": "md5:8ef8332542e381c156d4e2697323ac73"
+   },
+   {
+    "filename": "saluca-alfred-whitepaper.html",
+    "size": 6215814,
+    "checksum": "md5:18615f019ed6cb59d1f5af387b941db0"
+   }
+  ]
+ }
+}

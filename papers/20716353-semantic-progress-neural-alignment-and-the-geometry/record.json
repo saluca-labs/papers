@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981510",
+ "concept_doi": "10.5281/zenodo.20716353",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20716354",
+   "doi": "10.5281/zenodo.20716354",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 0
+  },
+  {
+   "recid": "20716776",
+   "doi": "10.5281/zenodo.20716776",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 1
+  },
+  {
+   "recid": "22981510",
+   "doi": "10.5281/zenodo.22981510",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981510,
+  "recid": "22981510",
+  "conceptrecid": "20716353",
+  "doi": "10.5281/zenodo.22981510",
+  "conceptdoi": "10.5281/zenodo.20716353",
+  "created": "2026-09-26T21:10:31.382242+00:00",
+  "metadata": {
+   "title": "Semantic Progress, Neural Alignment, and the Geometry of Shared Representations: A Candidate Framework for How Information Accumulation Constraints Are Shared Across Brains and Language Models",
+   "doi": "10.5281/zenodo.22981510",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>This version corrects a wrong arXiv identifier. Version 2 cited the theoretical paper on chaotic regularization in recurrent neural networks, \"Discrete signaling mediates chaotic regularization in recurrent neural networks\", as <a href=\"https://arxiv.org/abs/2606.04428\">arXiv:2606.04428</a> in six places, including item 3 of the abstract. That identifier belongs to an unrelated astrophysics paper; the correct identifier is <a href=\"https://arxiv.org/abs/2606.04426\">arXiv:2606.04426</a>, and all six citations are corrected. What the text says about the paper matches its abstract, so no claim changes. An internal reference in the selection criteria is reworded, typographic dashes are removed, the Greek letter eta now renders in the PDF, and the file carries a neutral name. The abstract below differs from version 2 only in that citation and in punctuation. The error was found by an automated check and confirmed by hand against arXiv; this version has not had a full claim-by-claim audit.</strong></p><p>A recurring structural pattern appears across recent work in computational neuroscience and natural language processing: the accumulation of new, non-redundant information over sequential inputs is governed by measurable geometric and information-theoretic constraints that appear to operate similarly, though not identically, in human neural systems and large language models (LLMs). This paper synthesizes six to seven findings from recent arXiv preprints (primary categories: q-bio.NC and cs.CL) to articulate a candidate framework we call <em>semantic accumulation geometry</em>: the hypothesis that the rate and structure of information gain over sequential inputs is constrained by representational geometry, and that this constraint produces measurable alignment between neural and model-derived accounts of meaning.</p><p>Specifically, we draw on evidence that (1) LLMs selectively converge with human-shared neural semantic representations along specific semantic dimensions rather than globally <a href=\"https://arxiv.org/abs/2606.11598\">arXiv:2606.11598</a>; (2) semantic progress in multi-turn dialogue can be formalized as question-conditioned uncertainty reduction with tractable geometric structure <a href=\"https://arxiv.org/abs/2606.12332\">arXiv:2606.12332</a>; (3) chaotic recurrent networks produce smooth population codes through intrinsic regularization, providing a mechanistic substrate for stable representational geometry <a href=\"https://arxiv.org/abs/2606.04426\">arXiv:2606.04426</a>; (4) speech foundation models exhibit hierarchical brain alignment that is temporally structured rather than static <a href=\"https://arxiv.org/abs/2606.02305\">arXiv:2606.02305</a>; (5) hyperbolic geometry in hippocampal population activity may confer capacity and decoding advantages consistent with the demands of accumulating structured information <a href=\"https://arxiv.org/abs/2606.10238\">arXiv:2606.10238</a>; (6) the policy compression framework, when extended to include irreducible uncertainty costs, reframes cognitive cost as a joint function of complexity and conditional entropy <a href=\"https://arxiv.org/abs/2606.13132\">arXiv:2606.13132</a>; and (7) sparse autoencoder representations of neural activity obey optimality constraints that produce hierarchical feature structure <a href=\"https://arxiv.org/abs/2606.02385\">arXiv:2606.02385</a>.</p><p>This is explicitly a heuristic reading, not a derivation: the sources share vocabulary and structural analogies but do not share a common formal apparatus. Falsification paths are named for each major claim. The framework is offered as a candidate structural pattern worth investigating, not a paradigm-level claim.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-16, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20716353"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_semantic-progress-neural-alignment-and-the-geometry-of-shared_v3.pdf",
+    "size": 72001,
+    "checksum": "md5:ca4a2a060b0f57afac3d7e432768b43d"
+   }
+  ]
+ }
+}

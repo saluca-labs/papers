@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21799472",
+ "concept_doi": "10.5281/zenodo.21799471",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21799472",
+   "doi": "10.5281/zenodo.21799472",
+   "version": null,
+   "publication_date": "2026-08-05",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 21799472,
+  "recid": "21799472",
+  "conceptrecid": "21799471",
+  "doi": "10.5281/zenodo.21799472",
+  "conceptdoi": "10.5281/zenodo.21799471",
+  "created": "2026-08-05T01:51:43.919010+00:00",
+  "metadata": {
+   "title": "Synced Credentials and the Silent Counter: What Synchronisation Does to WebAuthn's Anti-Cloning Primitive",
+   "doi": "10.5281/zenodo.21799472",
+   "publication_date": "2026-08-05",
+   "description": "<p><em>Detection-engineering working paper. Saluca Labs.</em></p>\n\n<p><strong>Precondition, stated first because every retelling drops it.</strong> The research this\npaper builds on requires malware already running on the victim's device. No privilege escalation is\nneeded after that, and no user interaction, but this is a post-compromise analysis throughout. The\nunderlying cryptography is not broken, and the original researchers say so explicitly.</p>\n\n<p><strong>The finding.</strong> WebAuthn includes a signature counter as an anti-cloning primitive:\nan authenticator increments it per assertion, so a relying party that sees the value fail to advance\nhas evidence a credential has been copied. Synchronised passkey implementations commonly report a\nconstant instead, because a monotonic per-authenticator counter is meaningless once a credential\nexists on several devices.</p>\n\n<p><strong>Both constants fail, and the specification's own verification algorithm is why.</strong>\nThe clone check runs only if the incoming or the stored counter is nonzero. A constant of zero means\nthe check never executes at all, conformantly and silently, in correct code. A constant other than\nzero means it fires on every legitimate login and must be suppressed. The anti-cloning control is\ntherefore not weakened for synchronised credentials, it is absent in both directions, and absent in a\nway that produces no error, no warning and no log line. This argument is checked against the\nspecification source rather than a rendered summary.</p>\n\n<p>The paper also notes that the Backup Eligibility flag, fixed at registration, already gives every\nrelying party a machine-readable one-time notice that counter-based clone detection will not work for\nthat credential, and that every worked example in the standard's guidance for that flag concerns\naccount availability rather than detection.</p>\n\n<p><strong>What is contributed beyond the source:</strong> the counter argument in full; a detection\nsurface developed into implementable controls with telemetry, false-positive load and cost stated per\nitem, including one attractive signal we could not build and record as a gap rather than a detection;\nthe relying-party control that works today, since correct user-verification flag validation defeats\nthe primary attack and is available to any service without vendor cooperation; and a short ledger of\nwhat cannot be detected at all.</p>\n\n<p><strong>Stated against our own argument:</strong> the counter detects a copied private key, and\nonly one of the three published attacks does that. A working relying-party counter would have been\npositioned to catch one of three rather than all three. This narrows the practical loss without\nchanging its character, and relocates the missing control to the credential provider, which mints all\nthree.</p>\n\n<p>Extends the same structural argument made for agent-originated intrusion in <em>Detection Without\nIndicators</em> (doi:10.5281/zenodo.21770781): a legitimate credential, used through the designed\nmechanism, with nothing malformed on the wire, and the one field that would have revealed it\nneutralised by the architecture.</p>\n\n<p>Credit for the vulnerability research, the attacks, the disclosure outcomes and the\nconstant-counter observation belongs to Unit 42 at Palo Alto Networks. This paper analyses what\nfollows for defenders and claims nothing about the discovery. Patch state is recorded as verified on\n2026-08-04 and readers should re-check it; the situation was four days old at the time of writing.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction, and is credited as a contributor. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author, because authorship entails accountability that a model cannot hold.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC",
+     "type": "Other"
+    }
+   ],
+   "keywords": [
+    "detection engineering",
+    "WebAuthn",
+    "passkeys",
+    "signature counter",
+    "credential theft",
+    "post-compromise",
+    "authentication",
+    "threat detection",
+    "security telemetry",
+    "relying party"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "10.5281/zenodo.21770781",
+     "relation": "isDerivedFrom",
+     "resource_type": "publication-preprint",
+     "scheme": "doi"
+    }
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21799471"
+      }
+     }
+    ]
+   },
+   "notes": "Analyses third-party vulnerability research by Unit 42, Palo Alto Networks; the discovery, the attacks and the constant-counter observation are theirs and are credited throughout. Post-compromise scope: all analysed attacks assume malware already present on the device. Scoped to one password manager in one browser on Windows with a TPM; not a general claim about passkeys, which are not broken. Patch state verified 2026-08-04 and expected to move."
+  },
+  "files": [
+   {
+    "filename": "SYNCED-CREDENTIALS-AND-THE-SILENT-COUNTER.md",
+    "size": 30628,
+    "checksum": "md5:fc743626120036802c2363b1889c5810"
+   },
+   {
+    "filename": "SYNCED-CREDENTIALS-AND-THE-SILENT-COUNTER.pdf",
+    "size": 329475,
+    "checksum": "md5:5e9b1e7b71481e33aede5c31fa969752"
+   }
+  ]
+ }
+}

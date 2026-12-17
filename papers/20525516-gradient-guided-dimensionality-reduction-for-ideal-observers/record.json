@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20526015",
+ "concept_doi": "10.5281/zenodo.20525516",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525517",
+   "doi": "10.5281/zenodo.20525517",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20526015",
+   "doi": "10.5281/zenodo.20526015",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20526015,
+  "recid": "20526015",
+  "conceptrecid": "20525516",
+  "doi": "10.5281/zenodo.20526015",
+  "conceptdoi": "10.5281/zenodo.20525516",
+  "created": "2026-06-03T11:09:41.601593+00:00",
+  "metadata": {
+   "title": "Gradient-Guided Dimensionality Reduction for Ideal Observers: Conjugate Gradient Channels as a Signal-Processing Bridge Between Tractability and Optimality in Medical Image Quality Assessment",
+   "doi": "10.5281/zenodo.20526015",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Task-based image quality assessment (IQ) in medical imaging faces a structural tension: the theoretical optimality of Bayesian and Hotelling ideal observers is well-established, yet their direct application to high-dimensional imaging data is computationally intractable. The gap between principled statistical detection theory and practical system optimisation is not merely an engineering inconvenience — it is a fundamental bottleneck that determines whether objective figures of merit (FOMs) can actually guide hardware and algorithm design. This synthesis examines a candidate resolution: the use of conjugate gradient (CG)-based channel construction to perform efficient, task-relevant dimensionality reduction that preserves the performance-ranking properties of ideal observers while remaining computationally feasible. Drawing primarily from a single focused contribution in eess.IV [corpus:arxiv:2605.29415], we situate the CG channel method within the broader signal-processing landscape of ideal observer theory, dimensionality reduction, and detection-theoretic optimality. The thesis advanced here — offered explicitly as a heuristic structural reading rather than a derivation from the abstract's stated content — is that the conjugate gradient method, when applied to channel construction, constitutes a principled iterative projection of the high-dimensional detection problem onto a sequence of Krylov subspaces that monotonically improves observer approximation quality. This framing bridges Krylov-subspace numerical linear algebra, Bayesian detection theory, and medical imaging system optimisation in a way that is mechanistically argued rather than merely analogical, though it remains unconfirmed by the abstract itself. The falsification path is concrete: if CG-constructed channels fail to monotonically improve Hotelling observer SNR approximations as channel dimensionality increases, the Krylov-subspace interpretation collapses. Similarly, if the channels constructed do not outperform standard principal-component or Laguerre-Gauss channel families on matched detection tasks, the efficiency claim is falsified. Limitations include abstract-only reading of the primary source, a single-paper corpus, the absence of empirical benchmark comparisons from the abstract itself, and uncertainty about whether results in the full paper are validated on simulated or real scanner data, and in 2D or 3D image spaces. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29415</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525516"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260603_static-shock_conjugate-gradient-channels-ideal-observer-medical-iq_v2.pdf",
+    "size": 71563,
+    "checksum": "md5:176b626021c96b2ccebc23727006d165"
+   }
+  ]
+ }
+}

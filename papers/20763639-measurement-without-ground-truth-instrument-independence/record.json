@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773170",
+ "concept_doi": "10.5281/zenodo.20763639",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20763640",
+   "doi": "10.5281/zenodo.20763640",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20773170",
+   "doi": "10.5281/zenodo.20773170",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773170,
+  "recid": "20773170",
+  "conceptrecid": "20763639",
+  "doi": "10.5281/zenodo.20773170",
+  "conceptdoi": "10.5281/zenodo.20763639",
+  "created": "2026-06-20T11:03:13.414322+00:00",
+  "metadata": {
+   "title": "Measurement Without Ground Truth: Instrument Independence, Proxy Optimization, and Matched Conditions as Cross-Domain Benchmarking Controls",
+   "doi": "10.5281/zenodo.20773170",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Benchmarking in both high-performance computing (HPC) and machine learning (ML) faces a common structural challenge: measurements can be corrupted by the very system under test, by optimization pressure on the metric rather than the underlying goal, or by unequal conditions across comparands. Yet the specific mechanisms and mitigations differ substantially across domains, and no single source draws these connections explicitly. This synthesis paper identifies three cross-domain parallels offered as heuristic readings of primary sources, not as formally derived structural identities. First, the Roofline model's use of runtime-generated assembly code to achieve compiler-agnostic peak-performance measurement shares a structural function—deliberate isolation of the measurement instrument from the system under test—with the use of hidden test sets in ML code-generation benchmarks, though the threat models differ (compiler dead-code elimination vs. training-data leakage). Second, the formally proven relationship between proxy-measure over-optimization and goal degradation under heavy-tailed discrepancy distributions is offered as a candidate mathematical account of ML benchmark score inflation via SOTA-chasing, a connection the primary source does not itself draw and whose applicability depends on unverified distributional assumptions. Third, the methodological requirement for matched testing conditions in LLM-versus-human comparisons reflects a general principle of comparand equivalence that the HPC literature addresses through explicit resource controls, though the sources do not establish these as identical requirements and the mechanisms differ. Together, these parallels suggest a candidate taxonomy of benchmarking pathologies that cuts across systems and ML evaluation; whether this taxonomy reflects deep structural unity or surface analogy remains an open question.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29740v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20763639"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_measurement-without-ground-truth-instrument-independence-pro_v2.pdf",
+    "size": 79507,
+    "checksum": "md5:723e9febb487c8798d6be49ed51ab7e9"
+   }
+  ]
+ }
+}

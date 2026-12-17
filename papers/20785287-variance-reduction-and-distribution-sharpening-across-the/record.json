@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20785288",
+ "concept_doi": "10.5281/zenodo.20785287",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20785288",
+   "doi": "10.5281/zenodo.20785288",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20785288,
+  "recid": "20785288",
+  "conceptrecid": "20785287",
+  "doi": "10.5281/zenodo.20785288",
+  "conceptdoi": "10.5281/zenodo.20785287",
+  "created": "2026-06-21T13:57:29.923491+00:00",
+  "metadata": {
+   "title": "Variance Reduction and Distribution Sharpening Across the Generative Reasoning Stack: Structural Parallels and Their Limits",
+   "doi": "10.5281/zenodo.20785288",
+   "publication_date": "2026-06-21",
+   "description": "<p>Several recent preprints address, in isolation, a common statistical challenge: reducing the gap between a model's operative sampling distribution and a desired target distribution. This paper draws explicit structural connections across four domains—antithetic sampling in diffusion models, differentiable antithetic sampling in variational inference, power-distribution reasoning in language models, and sequential Monte Carlo with learned proposals—while carefully delimiting what the available sources do and do not support. We argue that antithetic sampling, as applied in both diffusion models and stochastic variational inference, constitutes a concrete instantiation of classical variance-reduction principles that measurably narrows the gap between empirical and target distributions. We further note that the autoregressive factorization of chain-of-thought traces in DiffCoT shares formal structural similarity with sequential importance sampling weight decompositions, though the sources do not demonstrate that this similarity yields practical per-step diagnostics. We document that efficient sampling from power distributions and catastrophic forgetting in generative replay each represent distribution-mismatch problems, but resist the stronger claim—unsupported by the excerpts—that these are formally equivalent to proposal drift in SMC. Throughout, we distinguish empirically grounded parallels from structural analogies that remain conjectural, offering a map of where cross-domain transfer of variance-reduction methodology is warranted and where it is not.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20785287"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260621_variance-reduction-and-distribution-sharpening-across-the-ge.pdf",
+    "size": 60605,
+    "checksum": "md5:baddae35c07c79138ee66abdf76e00e8"
+   }
+  ]
+ }
+}

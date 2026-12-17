@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20716766",
+ "concept_doi": "10.5281/zenodo.20716331",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20716332",
+   "doi": "10.5281/zenodo.20716332",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 0
+  },
+  {
+   "recid": "20716766",
+   "doi": "10.5281/zenodo.20716766",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20716766,
+  "recid": "20716766",
+  "conceptrecid": "20716331",
+  "doi": "10.5281/zenodo.20716766",
+  "conceptdoi": "10.5281/zenodo.20716331",
+  "created": "2026-06-16T11:09:08.925135+00:00",
+  "metadata": {
+   "title": "Post-Quantum Migration as an Operational Security Problem: How API Coupling, Covert Channel Evolution, Constant-Time Gaps, Autonomous Penetration Capability, Supply Chain Lock-In, and Adversarial Code Mutation Jointly Define a Candidate Attack Surface for the Cryptographic Transition",
+   "doi": "10.5281/zenodo.20716766",
+   "publication_date": "2026-06-16",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>The post-quantum cryptographic (PQC) transition is typically framed as an algorithm-replacement problem: swap RSA and ECDH for CRYSTALS-Kyber and Dilithium, recompile, ship. This paper argues that framing is dangerously incomplete. Drawing on six to seven findings from recent cs.CR preprints, we synthesize a candidate framework that reframes PQC migration as a multi-layer *operational security problem* whose attack surface extends well beyond primitive substitution. The thesis, stated as a heuristic reading rather than a formal derivation, is: the transition window created by PQC migration simultaneously widens at least five distinct attack surfaces — API coupling that prevents agile key creation, covert command-and-control channels that will outlast algorithm rotation, constant-time model gaps that survive primitive replacement, AI-accelerated vulnerability discovery that compresses the remediation window, supply-chain kernel lock-in that blocks firmware-level migration, and adversarial code mutation that persists through model compression — and that no single defensive measure closes more than one of these surfaces. The falsification path for the central thesis is concrete: a longitudinal study of enterprise PQC deployments that measures each surface independently before and after migration would either confirm that the surfaces co-evolve as predicted or reveal that one surface is already closed by existing tooling, falsifying the joint-surface claim. Sources span cryptographic API design, Android malware longitudinal analysis, constant-time model systemization, autonomous penetration evaluation, SOHO supply-chain analysis, and compressed CodeLLM security assessment. Methodological limits — abstract-only reading, preprint status, and heuristic cross-domain bridges — are disclosed throughout. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.06254, 2606.11022, 2606.11175, 2606.12887, 2606.13000, 2606.13079, 2606.13107, 2606.13425, 2606.13445</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20716331"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260616_black-lightning_pqc-migration-operational-attack-surface-framework_v2.pdf",
+    "size": 70580,
+    "checksum": "md5:a6f5e6b20eae3bbf3602153e15316116"
+   }
+  ]
+ }
+}

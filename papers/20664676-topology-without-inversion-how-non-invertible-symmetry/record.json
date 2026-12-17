@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20665150",
+ "concept_doi": "10.5281/zenodo.20664676",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20664677",
+   "doi": "10.5281/zenodo.20664677",
+   "version": null,
+   "publication_date": "2026-06-12",
+   "index": 0
+  },
+  {
+   "recid": "20665150",
+   "doi": "10.5281/zenodo.20665150",
+   "version": null,
+   "publication_date": "2026-06-12",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20665150,
+  "recid": "20665150",
+  "conceptrecid": "20664676",
+  "doi": "10.5281/zenodo.20665150",
+  "conceptdoi": "10.5281/zenodo.20664676",
+  "created": "2026-06-12T11:10:49.307074+00:00",
+  "metadata": {
+   "title": "Topology Without Inversion: How Non-Invertible Symmetry Breaking, Categorical Order Parameters, Anomaly-Driven Criticality, and Defect Statistics Jointly Constrain Beyond-Landau Phase Structure",
+   "doi": "10.5281/zenodo.20665150",
+   "publication_date": "2026-06-12",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A structural pattern is emerging across several recent preprints in strongly correlated and topological quantum matter: the machinery of non-invertible symmetry — symmetries whose defects do not compose invertibly — provides a coherent organizational framework for phases and transitions that resist conventional Landau-Ginzburg-Wilson description. This synthesis draws on seven papers from the cond-mat.str-el and cond-mat.mes-hall categories, spanning lattice spin chains, topological field theory, sequential circuit invariants, and mesoscopic collider experiments. The thesis, offered as a heuristic reading rather than a derivation from a shared formalism, is as follows: non-invertible symmetry simultaneously (i) enriches the classification of topological orders beyond the invertible-symmetry-enriched (SET) framework, (ii) controls the universal categorical structure of deconfined quantum critical points (DQCPs) via LSM anomalies in spectral sequences, (iii) generates order parameters organized as Lagrangian algebras in Drinfeld centers, (iv) enables twin phases — inequivalent phases with isomorphic ground-state spaces that undergo transitions without any hidden symmetry breaking, and (v) produces measurable loop-excitation statistics in (3+1)D that are detectable through sequential-circuit invariants. A concrete falsification path runs through numerics: DMRG computation of the central charge and entanglement spectrum at the Rep(H₈)-type DQCP candidate in the spin-1/2 D₈ chain should yield c ≈ 1 with specific operator content; deviation from this prediction, or discovery of a first-order signal, would overturn the categorical Landau description reported for that transition. The synthesis is limited by abstract-only reading and the heuristic nature of the cross-paper unification. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27193, 2605.27672, 2605.28688, 2605.28794, 2605.30421, 2605.31601, 2605.31602, 2606.04958, 2606.05856, 2606.06343, 2606.11147, 2606.11303, 2606.11527</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20664676"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260612_the-atom_non-invertible-symmetry-beyond-landau-phase-structure_v2.pdf",
+    "size": 67912,
+    "checksum": "md5:416075140953d4ae3be57522fb371862"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520104",
+ "concept_doi": "10.5281/zenodo.20519761",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519762",
+   "doi": "10.5281/zenodo.20519762",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520104",
+   "doi": "10.5281/zenodo.20520104",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520104,
+  "recid": "20520104",
+  "conceptrecid": "20519761",
+  "doi": "10.5281/zenodo.20520104",
+  "conceptdoi": "10.5281/zenodo.20519761",
+  "created": "2026-06-03T04:07:44.842472+00:00",
+  "metadata": {
+   "title": "The Multi-Messenger Expansion Landscape: Cross-Validating Dynamical Dark Energy and Gravitational-Wave Cosmology Through Complementary Probes",
+   "doi": "10.5281/zenodo.20520104",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A convergent body of recent preprint evidence suggests that the standard cosmological model (ΛCDM) is under measurable pressure from multiple independent observational channels simultaneously. This synthesis examines five interlocking findings: (1) gravitational-wave standard sirens from GWTC-5.0 yielding a Hubble constant measurement of H₀ = 71.0⁺⁹·⁰₋₇.₁ km s⁻¹ Mpc⁻¹ [corpus:arxiv:2605.27227]; (2) model-independent dark energy equation-of-state reconstructions from combined BAO, supernova, and CMB data that exclude ΛCDM at 95% confidence under specific GP-reconstruction assumptions and favor w₀ ∈ (−0.8, −0.5) [corpus:arxiv:2605.27230]; (3) physics-informed neural network reconstruction of w_DE(z) crossing the phantom divide in the redshift window z = 0.27–0.42, in agreement with the CPL parameterisation [corpus:arxiv:2605.30139]; (4) Big Bang Nucleosynthesis constraints that tightly bound any early dark energy contribution during the radiation-dominated era under specific equation-of-state parameterisations [corpus:arxiv:2605.26749]; and (5) late-time vacuum decay models that provide a statistically acceptable fit to DESI DR2 BAO and supernova data while accommodating dark matter conversion and domain-wall production [corpus:arxiv:2605.30259]. We offer a heuristic reading — not a formal derivation — of these findings: taken together, they are consistent with a post-recombination transition in the vacuum energy sector rather than a fundamental phantom scalar field, a distinction clarified by effective reconstruction theory [corpus:arxiv:2605.27301]. The primary falsification path is a future multi-messenger catalog combining bright GW sirens with next-generation BAO surveys at z &gt; 2, where derivative-sensitive diagnostics maximise their discriminatory power [corpus:arxiv:2605.27357]. Preprint-only status, small GW siren samples, shared DESI DR2 inputs across analyses, and unresolved supernova systematics are explicitly acknowledged as limitations. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.26749, 2605.27226, 2605.27227, 2605.27230, 2605.27301, 2605.27357, 2605.30139, 2605.30259</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519761"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260602_power-girl_multi-messenger-dark-energy-gw-vacuum-transition_v2.pdf",
+    "size": 81477,
+    "checksum": "md5:0626fdb4f56175b17ddcec0bf622a2a2"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20731633",
+ "concept_doi": "10.5281/zenodo.20731140",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20731141",
+   "doi": "10.5281/zenodo.20731141",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20731633",
+   "doi": "10.5281/zenodo.20731633",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20731633,
+  "recid": "20731633",
+  "conceptrecid": "20731140",
+  "doi": "10.5281/zenodo.20731633",
+  "conceptdoi": "10.5281/zenodo.20731140",
+  "created": "2026-06-17T11:09:55.639520+00:00",
+  "metadata": {
+   "title": "Quantum Resource Conversion Under Noise: How Coherence-to-Entanglement Transduction, Noise-Channel Geometry, Fermionic Nonlocality, Precision Transport, and Scrambling Morphology Jointly Constrain a Candidate Framework for Noisy Quantum Resource Dynamics",
+   "doi": "10.5281/zenodo.20731633",
+   "publication_date": "2026-06-17",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Quantum resources — coherence, entanglement, nonlocality, and information precision — are not static properties. They are dynamically interconvertible, and their fates under noise channels define the practical boundaries of quantum advantage. This paper synthesises six recent preprints from the quant-ph and cond-mat.stat-mech arXiv corpus to develop a candidate heuristic framework (not a unified derivation) for understanding how noise-channel geometry governs the conversion, degradation, and preservation of quantum resources across distinct physical platforms. The central thesis, stated as a structural pattern worth investigating rather than a proven theorem, is: **the qualitative behaviour of quantum resource dynamics under noise — whether degradation is monotonic, sudden-death-exhibiting, or dimension-dependent — is determined primarily by the geometric structure of the noise channel, not by the magnitude of the resource being converted.** This pattern appears independently across coherence-to-entanglement transduction in qubits [corpus:arxiv:2606.16916], high-dimensional qudit systems [corpus:arxiv:2606.16695], bath-memory-mediated transport precision [corpus:arxiv:2606.17026], entanglement fragility in W-class states [corpus:arxiv:2606.12307], and quantum scrambling in scarred billiards [corpus:arxiv:2606.16865]. A sixth paper on non-Hermitian grid-state deformation [corpus:arxiv:2606.17036] is retained in a weakly-connected addendum: its complex symplectic geometry is structurally suggestive but connects to the thesis by analogy only, and the results are restricted to no-jump evolution under an effective non-Hermitian Hamiltonian rather than a standard noise channel. The falsification path for the central thesis is concrete: if a systematic survey of noise channels finds that sudden-death thresholds and monotonicity classes are not predictable from channel geometry alone — specifically, if amplitude-damping and phase-damping channels produce qualitatively identical degradation signatures for the same input resource magnitude — the geometric-structure thesis fails. The paper identifies this as a computable test using existing density-matrix simulation tools. Sources span quant-ph (primary, five papers) and cond-mat.stat-mech (one paper, weakly connected via precision transport). The abstract-only reading constraint is acknowledged throughout; all conclusions should be verified against full texts before downstream use. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.12307, 2606.12700, 2606.16695, 2606.16712, 2606.16865, 2606.16916, 2606.16948, 2606.17026, 2606.17036</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20731140"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_doctor-manhattan_quantum-resource-conversion-noise-channel-geometry_v2.pdf",
+    "size": 77368,
+    "checksum": "md5:41cd204adda3f28bdf5350152a547ded"
+   }
+  ]
+ }
+}

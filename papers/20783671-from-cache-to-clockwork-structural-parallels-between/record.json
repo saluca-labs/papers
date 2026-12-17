@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783672",
+ "concept_doi": "10.5281/zenodo.20783671",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20783672",
+   "doi": "10.5281/zenodo.20783672",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20783672,
+  "recid": "20783672",
+  "conceptrecid": "20783671",
+  "doi": "10.5281/zenodo.20783672",
+  "conceptdoi": "10.5281/zenodo.20783671",
+  "created": "2026-06-21T11:01:44.292124+00:00",
+  "metadata": {
+   "title": "From Cache to Clockwork: Structural Parallels Between Memory Hierarchy Management and Scheduling Theory in LLM Inference Systems",
+   "doi": "10.5281/zenodo.20783672",
+   "publication_date": "2026-06-21",
+   "description": "<p>Recent work on large language model (LLM) inference has independently developed techniques for KV-cache compression, memory offloading, and request scheduling that bear structural resemblance to classical problems in computer systems: tiered memory management, deadline-constrained scheduling, and job-size-aware queueing. This paper draws explicit, hedged connections across these domains, grounding each analogy in primary-source evidence while carefully distinguishing demonstrated structural similarity from unverified formal equivalence. These analogies are offered as *heuristic readings* of the primary sources, not as formal derivations from a shared mathematical structure. We find that (1) layer-wise KV-cache budget allocation exhibits non-uniform, depth-dependent importance—empirically grounded in cosine-similarity measurements—motivating differentiated allocation analogous to tiered storage, though the mechanisms differ (access-frequency vs. static depth-proxy) and classical cache replacement theory has not been formally validated in this context; (2) response-length prediction enabling an ISRTF scheduling policy in ELIS is structurally analogous to job-size estimation in Shortest-Job-First scheduling, with the preprint reporting reduced average waiting time relative to FCFS, though formal queueing-theoretic recapitulation is not established; (3) SLO-aware offloading in Select-N shares admission-control logic with deadline-constrained scheduling without demonstrating formal equivalence to EDF; and (4) MoE expert paging structurally resembles the working-set model, though the underlying mechanisms differ (routing-function-determined sparsity vs. temporal access frequency) and Belady-optimal replacement is not claimed. Each analogy is scoped to what the primary sources support, and we identify where classical theory could productively inform future LLM systems work. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2604.26557v1, 2606.09061v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20783671"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_from-cache-to-clockwork-structural-parallels-between-memory-_v2.pdf",
+    "size": 79183,
+    "checksum": "md5:70abcb2194baee61641ce3a171ff2dbc"
+   }
+  ]
+ }
+}

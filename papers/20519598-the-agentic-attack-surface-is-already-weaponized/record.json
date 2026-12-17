@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520087",
+ "concept_doi": "10.5281/zenodo.20519598",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519599",
+   "doi": "10.5281/zenodo.20519599",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520087",
+   "doi": "10.5281/zenodo.20520087",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520087,
+  "recid": "20520087",
+  "conceptrecid": "20519598",
+  "doi": "10.5281/zenodo.20520087",
+  "conceptdoi": "10.5281/zenodo.20519598",
+  "created": "2026-06-03T04:07:01.557127+00:00",
+  "metadata": {
+   "title": "The Agentic Attack Surface Is Already Weaponized: A Synthesis of Concurrent Threats Against LLM-Driven Pipelines",
+   "doi": "10.5281/zenodo.20520087",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>The agentic AI stack—LLMs orchestrating tools, memory, skills, and inter-agent communication—has accumulated a threat surface that is broader, more persistent, and more difficult to instrument than the chat-model threat surface it is displacing. This paper synthesizes eight specific findings from the recent arXiv corpus to argue a single, falsifiable thesis: **the dominant security failure mode in deployed agentic systems is not model-level jailbreak but architectural trust-boundary collapse, where attacker-controlled content injected at one layer persists, propagates, or amplifies across layers that were never designed to distrust it.** The corpus sources span four primary categories: (1) agentic attack primitives—prompt injection, skill poisoning, memory poisoning, and multi-agent coordination attacks; (2) detection and defense mechanisms—stateful monitors, agent guards, and access-control frameworks; (3) infrastructure-layer threats—supply-chain attacks on watermarking PRNGs, LoRA adapter backdoors, and token-billing fraud; and (4) benchmark methodology—attack-success-rate measurement, consistency studies, and overeager-behavior elicitation. The falsification path for the central thesis is: if a comprehensive deployment study found that model-level safety alignment (refusal rates, RLHF) reliably contained the attack classes described here without architectural instrumentation, the thesis would be falsified. No such study exists in the corpus; the evidence runs in the opposite direction. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.28071, 2605.28122, 2605.28588, 2605.28632, 2605.29178, 2605.29960, 2605.30040, 2605.30096, 2605.30189, 2605.30883, 2605.31042, 2605.31593, 2606.01494, 2606.01508, 2606.01567, 2606.02240</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519598"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260602_black-lightning_agentic-attack-surface-trust-boundary-collapse_v2.pdf",
+    "size": 62220,
+    "checksum": "md5:22c09a609917131f9297ecdc8318fa6e"
+   }
+  ]
+ }
+}

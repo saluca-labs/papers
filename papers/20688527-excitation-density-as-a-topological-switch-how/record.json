@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20688798",
+ "concept_doi": "10.5281/zenodo.20688527",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20688528",
+   "doi": "10.5281/zenodo.20688528",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 0
+  },
+  {
+   "recid": "20688798",
+   "doi": "10.5281/zenodo.20688798",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20688798,
+  "recid": "20688798",
+  "conceptrecid": "20688527",
+  "doi": "10.5281/zenodo.20688798",
+  "conceptdoi": "10.5281/zenodo.20688527",
+  "created": "2026-06-14T11:09:59.321060+00:00",
+  "metadata": {
+   "title": "Excitation Density as a Topological Switch: How Protocol-Dependent Defect Production, Non-Hermitian Enhancement, Non-Invertible Symmetry Structure, and Categorical Order Parameters Jointly Constrain the Emergence and Characterization of Topological Phases",
+   "doi": "10.5281/zenodo.20688798",
+   "publication_date": "2026-06-14",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring pattern across several recent preprints in condensed-matter physics is that the *density of excitations above the ground state* functions as a decisive control parameter for whether topological order can emerge, persist, or be characterized — and that this density is shaped not only by equilibrium phase boundaries but by the microscopic dynamics of how a system is driven, the boundary conditions imposed, the non-Hermitian structure of the effective Hamiltonian, and the algebraic framework used to classify order parameters. This synthesis draws on six papers from cond-mat.str-el and cond-mat.dis-nn (plus one connecting result from cond-mat.mes-hall) to develop a candidate reading — explicitly heuristic, not a derivation — of how these mechanisms compose. The central thesis is: topological order is not merely a property of a ground-state wave function but a *dynamically conditional* object whose emergence requires simultaneous suppression of excitation density (controlled by ramp protocol [corpus:arxiv:2606.11303]), non-Hermitian boundary-condition sensitivity [corpus:arxiv:2606.06466], and categorical symmetry structure [corpus:arxiv:2605.27672; corpus:arxiv:2606.05856; corpus:arxiv:2606.06343; corpus:arxiv:2605.31601]. The microscopic universal theory of symmetry-enriched topological quantum spin liquids [corpus:arxiv:2606.08558] provides an overarching static framework within which these conditions could, in principle, be stated precisely — though that theory is formulated for equilibrium ground states and has not been extended to dynamical or non-Hermitian settings. The falsification path is concrete: DMRG or tensor-network simulation of an interacting non-Hermitian SSH chain under controlled ramp protocols should reveal whether the exceptional-point amplification of charge-density-wave order [corpus:arxiv:2606.06466] suppresses or merely delays SPT order buildup in a manner quantitatively consistent with Kibble-Zurek defect counting. A weakly-connected candidate experimental platform (Rydberg quantum simulators [corpus:arxiv:2605.27166]) is discussed in a clearly labelled addendum; its connection to the core thesis is by model-structure analogy, not shared formalism, and the core thesis does not depend on it. The synthesis is limited by abstract-only reading and by the fact that the papers do not share a common formalism; bridges between them are argued by mechanism, not derived. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27166, 2605.27672, 2605.29745, 2605.29875, 2605.31540, 2605.31601, 2606.02512, 2606.04651, 2606.04748, 2606.04958, 2606.05856, 2606.06343, 2606.06412, 2606.06432, 2606.06466, 2606.06490, 2606.07241, 2606.08558, 2606.08805, 2606.09722, 2606.09759, 2606.11048, 2606.11060, 2606.11303, 2606.12089, 2606.12180, 2606.12353</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20688527"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260614_the-atom_excitation-density-topological-switch-categorical-symmetry_v2.pdf",
+    "size": 79480,
+    "checksum": "md5:8baed14947cc97842a3ae3a325496b89"
+   }
+  ]
+ }
+}

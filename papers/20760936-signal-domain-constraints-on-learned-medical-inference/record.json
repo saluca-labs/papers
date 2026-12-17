@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760938",
+ "concept_doi": "10.5281/zenodo.20760936",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20760937",
+   "doi": "10.5281/zenodo.20760937",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20760938",
+   "doi": "10.5281/zenodo.20760938",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20760938,
+  "recid": "20760938",
+  "conceptrecid": "20760936",
+  "doi": "10.5281/zenodo.20760938",
+  "conceptdoi": "10.5281/zenodo.20760936",
+  "created": "2026-06-19T11:05:23.778057+00:00",
+  "metadata": {
+   "title": "Signal-Domain Constraints on Learned Medical Inference: How Resolution Agnosticism, Morphology Conditioning, Manifold Correction, Synthetic Augmentation, and Amortized Optimization Jointly Define a Candidate Framework for Clinically Grounded AI Diagnostics",
+   "doi": "10.5281/zenodo.20760938",
+   "publication_date": "2026-06-19",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Medical AI systems increasingly operate on signals that are heterogeneous in resolution, modality, and subject-specific physiology. This paper argues, as a heuristic reading rather than a formal derivation, that five structural design choices—resolution-agnostic encoding, morphology-conditioned feature modulation, generative manifold correction, synthetic data augmentation, and amortized optimization—converge on a candidate framework for clinically grounded learned inference in medical signal processing. Each choice addresses a distinct bottleneck that emerges when learned models are applied to real-world biomedical signals: spatial standardization artifacts in fMRI [corpus:arxiv:2606.11500], amplitude-dominated shortcuts in PPG-based blood pressure estimation [corpus:arxiv:2606.11125], perceptual-fidelity gaps in speech separation [corpus:arxiv:2606.09677], data scarcity in lesion detection [corpus:arxiv:2606.07463], and iterative inference cost in electronic design automation signal integrity [corpus:arxiv:2606.07463]. We further situate these findings within the broader critique that algorithm-centric incentive structures systematically undervalue the conceptual reframing that makes such design choices possible [corpus:arxiv:2606.19270], and we note that task-based image quality assessment via ideal observers provides a heuristically analogous dimensionality-reduction scaffold that could, if the analogy holds at the level of mechanism, inform evaluation across these domains [corpus:arxiv:2605.29415]. The synthesis identifies a common structural pattern: each approach trades a brittle universal representation for a signal-adapted one, at the cost of additional inductive bias that must be validated against held-out clinical populations. Falsification paths are named for each major claim: the framework is overturned if resolution-agnostic models fail to generalise across scanner manufacturers, if morphology heads produce no gradient benefit over amplitude-only baselines, if generative correctors degrade SI-SDR by more than 1 dB under distribution shift, if synthetic lesions do not close the sensitivity gap with real expanded data, or if amortised policies fail to recover optimality within a 15% tolerance on novel channel configurations. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29415, 2606.07463, 2606.09677, 2606.11107, 2606.11125, 2606.11500, 2606.19270</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20760936"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_static-shock_signal-adapted-representations-medical-inference-framework_v2.pdf",
+    "size": 70350,
+    "checksum": "md5:d90a070532f3698430e472721ee5f549"
+   }
+  ]
+ }
+}

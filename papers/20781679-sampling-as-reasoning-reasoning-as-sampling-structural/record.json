@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783695",
+ "concept_doi": "10.5281/zenodo.20781679",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20781680",
+   "doi": "10.5281/zenodo.20781680",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  },
+  {
+   "recid": "20783695",
+   "doi": "10.5281/zenodo.20783695",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20783695,
+  "recid": "20783695",
+  "conceptrecid": "20781679",
+  "doi": "10.5281/zenodo.20783695",
+  "conceptdoi": "10.5281/zenodo.20781679",
+  "created": "2026-06-21T11:02:30.900035+00:00",
+  "metadata": {
+   "title": "Sampling as Reasoning, Reasoning as Sampling: Structural Parallels and Their Limits Across Generative Inference",
+   "doi": "10.5281/zenodo.20783695",
+   "publication_date": "2026-06-21",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Several active research threads—antithetic noise in diffusion models, power-distribution sampling for chain-of-thought reasoning, inference networks for sequential Monte Carlo, diffusion-styled chain-of-thought, and generative replay in continual learning—share a common substrate: they all manipulate the sampling process of a learned generative model to improve some downstream objective. This paper offers a **heuristic reading** of the structural connections across these threads; it does not derive them from a shared formal framework. We identify four hedged cross-domain bridges: (1) antithetic sampling in diffusion models instantiates classical variance-reduction principles, with empirically observed near-minus-one pairwise noise correlations explained by a conjectured—but unproven—affine antisymmetry of the score network; (2) power-distribution sampling for reasoning shares the reweighting intuition of tempered importance sampling but lacks formal statistical guarantees in the surveyed literature; (3) inference networks for SMC construct proposals via learned inverse graphical models, and a structural analogy to proposal design over reasoning traces is conceptually suggestive but entirely unestablished; and (4) generative replay in continual learning faces a model-fidelity degradation problem structurally reminiscent of—but not formally equivalent to—importance-weight degeneracy in SMC. We treat each bridge at the level of structural analogy, not proven equivalence, and flag precisely what evidence would be required to elevate each to a formal result. All cited sources are preprints and have not undergone peer review. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 1602.06701v2, 2103.07492v4, 2504.15253v2, 2506.06185v2, 2512.09535v2, 2601.03559v2, 2602.07833v1, 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20781679"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260621_sampling-as-reasoning-reasoning-as-sampling-structural-paral_v2.pdf",
+    "size": 82518,
+    "checksum": "md5:fca345897dbf14471c201aea0cb98206"
+   }
+  ]
+ }
+}

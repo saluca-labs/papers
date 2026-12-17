@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20786304",
+ "concept_doi": "10.5281/zenodo.20786303",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20786304",
+   "doi": "10.5281/zenodo.20786304",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20786304,
+  "recid": "20786304",
+  "conceptrecid": "20786303",
+  "doi": "10.5281/zenodo.20786304",
+  "conceptdoi": "10.5281/zenodo.20786303",
+  "created": "2026-06-21T15:52:49.547855+00:00",
+  "metadata": {
+   "title": "Sampling as Reasoning, Reasoning as Sampling: A Hedged Structural Survey of Inference Analogies Across Generative Models",
+   "doi": "10.5281/zenodo.20786304",
+   "publication_date": "2026-06-21",
+   "description": "<p>Several recent lines of work in machine learning have independently converged on a shared operational motif: iterative, correctable sampling as a mechanism for improving the quality of generative outputs. Chain-of-thought reasoning in autoregressive language models, diffusion-styled revision of reasoning traces, power-distribution sampling for training-free reasoning elicitation, differentiable antithetic sampling for variational inference, amortized sequential Monte Carlo proposals in graphical models, and generative replay in continual learning each address a distinct problem yet share a recognizable structural pattern—progressive refinement of a sample toward a higher-quality target. This paper surveys these connections as structural analogies rather than formal equivalences. We carefully distinguish what the primary sources establish from what remains conjecture: none of the cited works formally proves that chain-of-thought generation is sequential importance sampling, that SMC convergence bounds govern power-distribution reasoning, or that antithetic variance reduction transfers to reasoning-trace scoring. What the sources do establish—and what we synthesize—is that each domain independently identifies sample impoverishment or variance as a central bottleneck, and proposes corrective mechanisms (iterative refinement, correlated sampling, amortized proposals, mode-mixing) that are structurally analogous. We argue that recognizing these analogies, while respecting their limits, can guide cross-domain borrowing of techniques. All primary sources are preprints; claims are hedged accordingly.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1, 2605.30343v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20786303"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260621_sampling-as-reasoning-reasoning-as-sampling-a-hedged-structu.pdf",
+    "size": 64196,
+    "checksum": "md5:33973737778855b1cdc44d03be29da9d"
+   }
+  ]
+ }
+}

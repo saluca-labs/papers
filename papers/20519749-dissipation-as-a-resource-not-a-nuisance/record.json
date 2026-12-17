@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520093",
+ "concept_doi": "10.5281/zenodo.20519749",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519750",
+   "doi": "10.5281/zenodo.20519750",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520093",
+   "doi": "10.5281/zenodo.20520093",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520093,
+  "recid": "20520093",
+  "conceptrecid": "20519749",
+  "doi": "10.5281/zenodo.20520093",
+  "conceptdoi": "10.5281/zenodo.20519749",
+  "created": "2026-06-03T04:07:21.688228+00:00",
+  "metadata": {
+   "title": "Dissipation as a Resource, Not a Nuisance: Structural Mechanisms Linking Thermodynamic Cost to Information Reliability in Nonequilibrium Quantum Systems",
+   "doi": "10.5281/zenodo.20520093",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A quiet but structurally suggestive pattern runs through recent work in quantum information, nonequilibrium statistical mechanics, and open quantum systems: dissipation, long treated as the adversary of coherence and precision, is increasingly understood to serve as a *calibration mechanism* — a resource that suppresses fluctuations, sculpts target dynamics, and enables reliable information processing at a thermodynamic cost that can, in principle, be precisely accounted for. This synthesis draws on five to seven recent findings across quant-ph and cond-mat.stat-mech to advance a **heuristic reading** — not a formal derivation — of a candidate structural thesis: the relationship between dissipation and information reliability is not merely a trade-off but a decomposable, mechanism-specific coupling whose structure can be *read off*, by analogy, from the system's nonequilibrium geometry. Specifically, we connect (i) the thermokinetic decomposition of information fluctuations in Langevin systems [corpus:arxiv:2605.29957], (ii) the programmable use of logical noise in fault-tolerant quantum circuits [corpus:arxiv:2605.30217], (iii) quantum synchronization and its breakdown via phase slips in continuous-variable systems [corpus:arxiv:2605.30302], (iv) measurement-assisted quantum battery charging with quantifiable resource costs [corpus:arxiv:2605.31319], (v) the noise-as-resource geometric mechanism in quantum computing [corpus:arxiv:2605.30026], and (vi) the partial entropy production framework for active particles with hidden states [corpus:arxiv:2605.29201], with supporting context from sample-based Lindbladian simulation [corpus:arxiv:2605.30301]. The central falsification path is structural: if dissipation's role in information reliability is purely subtractive (i.e., noise always reduces mutual information monotonically and uniformly), then the thermokinetic decomposition's prediction that dissipation suppresses *fluctuations* of predictability without affecting *average* predictability would be violated. Similarly, if programmable dissipation cannot be distinguished from uncontrolled decoherence in logical dynamics, the fault-tolerant sculpting proposal collapses. We identify the conditions under which each mechanism operates and where they might fail. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29201, 2605.29957, 2605.30026, 2605.30217, 2605.30271, 2605.30301, 2605.30302, 2605.31319, 2605.31347, 2605.31379, 2605.31493</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519749"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260602_doctor-manhattan_dissipation-resource-information-reliability-nonequilibrium-quantum_v2.pdf",
+    "size": 79796,
+    "checksum": "md5:5ae829a7bec72293ec6c414c5b64cb65"
+   }
+  ]
+ }
+}

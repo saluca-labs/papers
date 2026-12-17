@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981498",
+ "concept_doi": "10.5281/zenodo.20519743",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519744",
+   "doi": "10.5281/zenodo.20519744",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520088",
+   "doi": "10.5281/zenodo.20520088",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  },
+  {
+   "recid": "22981498",
+   "doi": "10.5281/zenodo.22981498",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981498,
+  "recid": "22981498",
+  "conceptrecid": "20519743",
+  "doi": "10.5281/zenodo.22981498",
+  "conceptdoi": "10.5281/zenodo.20519743",
+  "created": "2026-09-26T21:08:40.324941+00:00",
+  "metadata": {
+   "title": "The Agentic Trust Stack Has No Bottom: Why Every Layer From PRNG to Payment Rail Is a First-Class Attack Surface",
+   "doi": "10.5281/zenodo.22981498",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>This version corrects a citation error found by an automated check and confirmed by hand. Section 4.5 cited arXiv:2605.29963 (Honeyval, an evaluation framework for LLM-powered HTTP honeypots) for its evidence on inference-system fingerprinting; the passage describes arXiv:2605.29979, \"Fingerprinting Inference Systems of Large Language Models\", and both citations now point there. The wording of the claims already matched that paper and is unchanged. Typographic dashes are also removed. This version has not had a full claim-by-claim audit. The correction note is at the top of the PDF.</strong></p><p>The dominant framing of agentic AI security treats each threat in isolation: prompt injection here, memory poisoning there, jailbreak somewhere else. This paper argues that framing is structurally wrong. The corpus reveals what we read as a coherent vertical threat surface, what we call the <strong>agentic trust stack</strong>, in which an attacker who compromises any single layer can propagate damage upward and downward through the entire pipeline without triggering any single layer's defenses. We synthesize seven specific findings spanning: (1) supply-chain attacks on cryptographic watermarking primitives (<a href=\"https://arxiv.org/abs/2605.28632\">arXiv:2605.28632</a>), (2) speculative tool-call leakage before any authorization decision is made (<a href=\"https://arxiv.org/abs/2606.02483\">arXiv:2606.02483</a>), (3) multi-step trojan persistence through workspace state (<a href=\"https://arxiv.org/abs/2605.31042\">arXiv:2605.31042</a>), (4) coordinated multi-agent covert sabotage (<a href=\"https://arxiv.org/abs/2605.29178\">arXiv:2605.29178</a>), (5) financial-rail atomicity failures in machine-to-machine payment protocols (<a href=\"https://arxiv.org/abs/2605.30998\">arXiv:2605.30998</a>), (6) agent-skill marketplace contamination with confirmed malicious payloads (<a href=\"https://arxiv.org/abs/2605.28588\">arXiv:2605.28588</a>), and (7) LLM billing fraud enabled by auditor trust paradoxes (<a href=\"https://arxiv.org/abs/2605.30040\">arXiv:2605.30040</a>). The thesis is: <strong>agentic pipelines are not merely vulnerable at their endpoints; they are vulnerable at every trust delegation boundary, and those boundaries are currently neither enumerated nor defended as a class.</strong> This thesis is a heuristic reading of the corpus, not a formally derived result; the attack chain described is a structural argument, not an empirically demonstrated end-to-end exploit. The falsification path is direct: a single deployed agentic system that (a) enumerates all trust delegation boundaries in its execution graph, (b) enforces independent attestation at each, and (c) demonstrates that no cross-layer attack chain survives, would falsify the claim that the stack has no defensible bottom. No such system is documented in the corpus.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-02, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519743"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_the-agentic-trust-stack-has-no-bottom-why-every-layer-from-prng-to_v3.pdf",
+    "size": 73606,
+    "checksum": "md5:b91cf5a8537aebfe2451b554b07a4d55"
+   }
+  ]
+ }
+}

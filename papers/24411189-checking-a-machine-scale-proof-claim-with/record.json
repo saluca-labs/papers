@@ -1,0 +1,150 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/24411190",
+ "concept_doi": "10.5281/zenodo.24411189",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "24411190",
+   "doi": "10.5281/zenodo.24411190",
+   "version": "0.1",
+   "publication_date": "2026-11-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 24411190,
+  "recid": "24411190",
+  "conceptrecid": "24411189",
+  "doi": "10.5281/zenodo.24411190",
+  "conceptdoi": "10.5281/zenodo.24411189",
+  "created": "2026-11-21T04:52:31.772856+00:00",
+  "metadata": {
+   "title": "Checking a Machine-Scale Proof Claim with Curated, Provenance-Bound Context: A Static Audit of the November 2026 Lean Release Claiming the Riemann Hypothesis",
+   "doi": "10.5281/zenodo.24411190",
+   "publication_date": "2026-11-21",
+   "description": "<p>On 20 November 2026 a four-page note announced a proof of the Riemann Hypothesis and of the Generalized Riemann Hypothesis, released only as a Lean 4 development of 175,187 files and 17,374,215 lines. This research note reports a static audit of that release and the method used to keep the audit honest at that scale: a curated context pack in which every item carries its origin and SHA-256, a hash-chained retrieval store (TKHR) built from it, and a rule that a claim counts as supported only when a quote is found at the cited lines of a hashed primary item.</p><p><strong>Status.</strong> The formal target is Mathlib's own RiemannHypothesis plus GRH for Dirichlet L-functions only. The source contains no sorry, admit, axiom, native_decide, extern, unsafe, opaque or kernel-skipping option; three metaprograms bypass elaboration-time checks while leaving kernel checking in place. The independent comparator run (two kernel designs) had not reported at 2026-11-21 03:41 UTC, so the claim is graded <strong>UNVERIFIED</strong>. Compilation is not the comparator check. This note takes no position on whether the claim is true and will be revised by a new version under the same concept DOI when the verifiers report.</p><p><strong>Method results.</strong> Of 44 load-bearing claims asked as English questions, 37 were retrieved from the curated pack within the top five passages (32 without identifier splitting); 6 planted false claims and all 132 mutated citations were rejected; adding uncurated bulk (2,000 files) cost one claim; adding our own audit notes made our commentary the top answer for 25 of 44 questions. The checks caught three errors in our own earlier notes, corrected here, including an overstated reading of Lean issue #16489.</p><p><strong>Bundle.</strong> Code (the checks and the corpus builder), the claim fixture, results, a chunk index without text, the context-pack manifest with SHA-256 per item, and the claims ledger. The Lean development, the claimant's note and the community verification repository state no licence and are not redistributed; they are cited by URL and hash.</p><p>Not peer reviewed. Prepared with AI assistance (see Notes).</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "keywords": [
+    "Riemann Hypothesis",
+    "Generalized Riemann Hypothesis",
+    "Lean 4",
+    "formal verification",
+    "Mathlib",
+    "kernel soundness",
+    "AI-generated proofs",
+    "curated context",
+    "provenance",
+    "Topic-Keyed Hash Routing",
+    "TKHR",
+    "retrieval evaluation",
+    "claims verification",
+    "reproducibility",
+    "AI security"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "10.5281/zenodo.21247053",
+     "relation": "references",
+     "resource_type": "publication-preprint",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.23125188",
+     "relation": "references",
+     "resource_type": "publication-preprint",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "https://alpo.ge/remark.pdf",
+     "relation": "reviews",
+     "resource_type": "publication-other",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://github.com/leanprover-community/riemann-hypothesis/tree/371a1a26d5e17f604428e3a8ce6ce341cf517434",
+     "relation": "references",
+     "resource_type": "software",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474",
+     "relation": "references",
+     "resource_type": "software",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://github.com/leanprover/lean4/issues/16489",
+     "relation": "references",
+     "resource_type": "other",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://github.com/leanprover/lean4/issues/14576",
+     "relation": "references",
+     "resource_type": "other",
+     "scheme": "url"
+    }
+   ],
+   "version": "0.1",
+   "language": "eng",
+   "resource_type": {
+    "title": "Report",
+    "type": "publication",
+    "subtype": "report"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "24411189"
+      }
+     }
+    ]
+   },
+   "notes": "AI disclosure: drafted, and its checks built and run, by Saluca's agentic research apparatus, which includes large language models from Anthropic, the same family of models named in the claim under review. No model is an author. The named human author reviewed the deposit and is accountable for it. Not peer reviewed. The report text is CC-BY-4.0; the code in the bundle (code/) is Apache-2.0, see code/LICENSE-APACHE-2.0.txt. Third-party material (the Lean archive, the note, the community repository, Lean issue text) is cited by URL and SHA-256 and is not included."
+  },
+  "files": [
+   {
+    "filename": "20261120_checking-a-machine-scale-proof-claim-with-curated-provenance-bound-context_v1.pdf",
+    "size": 365351,
+    "checksum": "md5:faeb592490c8a3fedf05b29c9a482a5d"
+   },
+   {
+    "filename": "paper.md",
+    "size": 27297,
+    "checksum": "md5:23922126bdede70a1c856325c8cffbca"
+   },
+   {
+    "filename": "rh-lean-response-bundle-v0.1.zip",
+    "size": 1079630,
+    "checksum": "md5:d5d164b89d3f05ba5b42fea72b3317b7"
+   }
+  ]
+ }
+}

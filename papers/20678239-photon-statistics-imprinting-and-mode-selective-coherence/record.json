@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20678589",
+ "concept_doi": "10.5281/zenodo.20678239",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20678240",
+   "doi": "10.5281/zenodo.20678240",
+   "version": null,
+   "publication_date": "2026-06-13",
+   "index": 0
+  },
+  {
+   "recid": "20678589",
+   "doi": "10.5281/zenodo.20678589",
+   "version": null,
+   "publication_date": "2026-06-13",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20678589,
+  "recid": "20678589",
+  "conceptrecid": "20678239",
+  "doi": "10.5281/zenodo.20678589",
+  "conceptdoi": "10.5281/zenodo.20678239",
+  "created": "2026-06-13T11:09:33.126958+00:00",
+  "metadata": {
+   "title": "Photon-Statistics Imprinting and Mode-Selective Coherence: How Quantum-Light Spectroscopy, Hot-State Probes, Time-Frequency Encoding, Nonreciprocal Sensing, and Certified Network Metrology Jointly Constrain the Extractability of Classical-Field Approximations in Optical Quantum Information",
+   "doi": "10.5281/zenodo.20678589",
+   "publication_date": "2026-06-13",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A structural pattern emerges across five recent results in optical quantum information: the classical-field approximation—the assumption that a bosonic mode with large occupation or a coherent-state input suffices to replace quantum light—fails precisely at the boundaries where quantum-optical resources are most useful. This synthesis, drawing primarily from the **physics.optics** and **quant-ph** categories of the arXiv corpus, argues as a heuristic reading (not a derivation) that photon statistics are not merely a background parameter but are actively imprinted onto observable spectra, metrological sensitivity, and network-level certification. Five specific findings anchor the argument: (1) quantum-light RABBIT spectroscopy maps photon autocorrelation and cross-correlation functions directly onto photoelectron sideband amplitudes and phases [corpus:arxiv:2606.13447]; (2) hot-state displacement sensing shows that thermal mixedness can be compatible with enhanced quantum Fisher information via parity selection or coherence between displaced components, suggesting that the assumption of ground-state cooling as a prerequisite may not be universally valid [corpus:arxiv:2606.13650]; (3) time-frequency grid states provide a mode-selective, model-free correction framework that improves Gaussian-shape fidelity from 76.2% to 90.0% (figures taken directly from the abstract and treated as hypothesized pending peer review) without requiring a prior physical distortion model [corpus:arxiv:2606.12216]; (4) a theoretical proposal for nonreciprocal quantum rotation sensing encodes angular velocity into virtual-excitation energy denominators via the Sagnac effect, with the prediction of intrinsically direction-dependent quantum Fisher information contingent on the ultrastrong-coupling condition being experimentally satisfied [corpus:arxiv:2606.10984]; and (5) certified network sensing via bilateral Pauli-twirling forces an effective Bell-diagonal channel structure that, according to the abstract, simultaneously preserves metrological sensitivity and certifies privacy across a parameter regime whose breadth is not quantified in the abstract [corpus:arxiv:2606.10700]. Together, these results suggest a candidate organizing principle: the degree to which photon statistics and mode structure are explicitly tracked—rather than averaged over—determines both the achievable precision and the security of optical quantum information protocols. A concrete falsification path is identified for each claim. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.09759, 2606.09765, 2606.10055, 2606.10700, 2606.10865, 2606.10984, 2606.11882, 2606.12168, 2606.12216, 2606.12313, 2606.13375, 2606.13412, 2606.13447, 2606.13650</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20678239"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260613_dr-light_photon-statistics-imprinting-mode-selective-coherence-optical-quantum_v2.pdf",
+    "size": 75872,
+    "checksum": "md5:b5065c0cf9c239af535de7a390056e5f"
+   }
+  ]
+ }
+}

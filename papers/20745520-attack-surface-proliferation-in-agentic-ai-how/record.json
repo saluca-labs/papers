@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745821",
+ "concept_doi": "10.5281/zenodo.20745520",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745521",
+   "doi": "10.5281/zenodo.20745521",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745821",
+   "doi": "10.5281/zenodo.20745821",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745821,
+  "recid": "20745821",
+  "conceptrecid": "20745520",
+  "doi": "10.5281/zenodo.20745821",
+  "conceptdoi": "10.5281/zenodo.20745520",
+  "created": "2026-06-18T11:01:48.439051+00:00",
+  "metadata": {
+   "title": "Attack Surface Proliferation in Agentic AI: How Skill Injection, Memory Poisoning, Prompt Exfiltration, and Structural Retrieval Manipulation Jointly Define a Candidate Threat Model for Deployed LLM Agents",
+   "doi": "10.5281/zenodo.20745821",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Large language model (LLM) agents are no longer research curiosities—they are being deployed in enterprise workflows, banking systems, coding environments, and mobile interfaces. This paper synthesizes seven recent findings from the cs.CR corpus to argue that deployed LLM agents face a structurally novel and undercharacterized threat surface that differs qualitatively from both classical software exploitation and from the static jailbreak literature. The thesis is a heuristic reading, not a derivation: the seven sources share no common formalism, but they converge on a recurring pattern we call *authority-plane confusion*—the systematic inability of current agent architectures to distinguish between instructions that carry legitimate authority and data that merely resembles such instructions. We trace this pattern across five attack classes: (1) multimodal skill injection via image-embedded instructions that evade text-only scanners [corpus:arxiv:2606.18198]; (2) dynamic skill modification through natural-language documentation at runtime [corpus:arxiv:2606.16287]; (3) multi-session memory poisoning in RAG-backed agents [corpus:arxiv:2606.12703]; (4) structural retrieval manipulation in graph memory that bypasses authenticated provenance defenses [corpus:arxiv:2606.12290]; and (5) API-router interception enabling man-in-the-middle rewriting of agent tool calls [corpus:arxiv:2606.16358]. Two additional papers ground the analysis: an LLM-as-judge vetting framework that quantifies detection gaps for instruction-layer attacks [corpus:arxiv:2606.15899] and a stakeholder-centric benchmark revealing asymmetric harm distribution across principals in web agent deployments [corpus:arxiv:2606.13385]. The falsification path for the central thesis is concrete: if a defense architecture that enforces strict authority-plane separation—cryptographically binding instruction provenance at write time, enforcing read-only execution of skill artifacts, and budgeting inference-time information release—reduces cross-class attack success to near-zero on a held-out multi-class benchmark, the thesis that authority-plane confusion is the unifying mechanism is supported. If such a defense fails selectively (e.g., it blocks memory poisoning but not structural retrieval manipulation), the thesis must be decomposed into independent mechanisms. Conversely, if no such unified defense can be constructed—because the five attack classes require fundamentally different mitigations—the authority-plane confusion framing should be abandoned as a unifying label. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.11817, 2606.11827, 2606.11871, 2606.12011, 2606.12075, 2606.12259, 2606.12290, 2606.12703, 2606.12949, 2606.13385, 2606.15899, 2606.16287, 2606.16358, 2606.16359, 2606.16372, 2606.16394, 2606.16473, 2606.16527, 2606.17533, 2606.18193, 2606.18198, 2606.18220</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745520"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_black-lightning_authority-plane-confusion-agentic-llm-attack-surface_v2.pdf",
+    "size": 70115,
+    "checksum": "md5:6a4dd90a3c7d58a89ff0b1c79ab5233a"
+   }
+  ]
+ }
+}

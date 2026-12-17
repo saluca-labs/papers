@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20609585",
+ "concept_doi": "10.5281/zenodo.20608564",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20608565",
+   "doi": "10.5281/zenodo.20608565",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 0
+  },
+  {
+   "recid": "20609585",
+   "doi": "10.5281/zenodo.20609585",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20609585,
+  "recid": "20609585",
+  "conceptrecid": "20608564",
+  "doi": "10.5281/zenodo.20609585",
+  "conceptdoi": "10.5281/zenodo.20608564",
+  "created": "2026-06-09T11:09:08.552183+00:00",
+  "metadata": {
+   "title": "Geometry-Aware Generalization and the Latent Structure of Learning Dynamics: How Curvature Stratification, Singular Directions, Score Decomposition, Task Diversity, and Topological Representation Analysis Converge on a Candidate Diagnostic Framework",
+   "doi": "10.5281/zenodo.20609585",
+   "publication_date": "2026-06-09",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern across several recent machine learning theory papers is that standard aggregate metrics—whether generalization bounds, score matching losses, benchmark leaderboards, or representation similarity measures—systematically misrepresent the underlying geometry of learning. This paper synthesises five specific findings from recent arXiv preprints to argue that a geometry-aware diagnostic lens offers a more faithful characterisation of learning dynamics, model quality, and representational structure than scalar aggregate summaries. The synthesis spans cs.LG and stat.ML, drawing on: (1) a curvature-stratified evaluation framework showing that model rankings shift dramatically across geometric regimes [corpus:arxiv:2606.06397]; (2) a geometric decomposition of score matching error revealing that the standard L² metric is an unreliable proxy for distributional quality in diffusion models [corpus:arxiv:2606.06179]; (3) a singular learning theory perspective showing that dead directions—degenerate Fisher metric directions—encode structural invariants of both the operator and the network's representational capacity [corpus:arxiv:2606.05957]; (4) a low-dimensional subspace model explaining how training task diversity shapes in-context learning generalisation through subspace non-overlap, with provable guarantees established for linear attention only [corpus:arxiv:2606.06814]; and (5) a topological representation analysis toolkit that introduces normalised, scale-invariant divergence measures to overcome sample-size dependence in cross-scenario benchmarking [corpus:arxiv:2606.06342]. This is a heuristic reading, not a derivation: the five papers do not share a common formal framework, but each independently identifies a failure mode arising from geometry-blindness in a different part of the learning pipeline. The unifying hypothesis—treated here as a candidate reading, not a proven claim—is that geometry-aware diagnostics provide more reliable signals than their scalar counterparts. The thesis would be substantially weakened if: (a) curvature-stratified rankings proved unstable under changes to the curvature estimation method; (b) the gradient component of score error failed to correlate with sample quality on non-Gaussian targets; (c) dead-direction KL orders diverged from ground-truth RLCT contributions on tractable models; (d) ICL generalisation proved insensitive to subspace non-overlap under heavy-tailed task distributions; or (e) NTS rankings proved inconsistent with behavioural similarity for models with known architectural relationships. All five source papers are unreviewed preprints. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.05942, 2606.05957, 2606.06179, 2606.06288, 2606.06342, 2606.06385, 2606.06397, 2606.06440, 2606.06453, 2606.06742, 2606.06814, 2606.07416, 2606.07488, 2606.07489, 2606.07496, 2606.07500</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20608564"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260609_amazo_geometry-aware-diagnostics-learning-dynamics-scalar-metrics_v2.pdf",
+    "size": 68711,
+    "checksum": "md5:9f072d74c6a0416d9c090d0d269debfd"
+   }
+  ]
+ }
+}

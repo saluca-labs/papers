@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760925",
+ "concept_doi": "10.5281/zenodo.20760921",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20760922",
+   "doi": "10.5281/zenodo.20760922",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20760925",
+   "doi": "10.5281/zenodo.20760925",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20760925,
+  "recid": "20760925",
+  "conceptrecid": "20760921",
+  "doi": "10.5281/zenodo.20760925",
+  "conceptdoi": "10.5281/zenodo.20760921",
+  "created": "2026-06-19T11:04:55.279135+00:00",
+  "metadata": {
+   "title": "Hubble Tension as a Multi-Probe Diagnostic: How Early Dark Energy, Late-Universe Modifications, Neutrino Mass Bounds, and Gravitational-Wave Cross-Checks Jointly Constrain Candidate Resolutions",
+   "doi": "10.5281/zenodo.20760925",
+   "publication_date": "2026-06-19",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>The Hubble tension — the ~4–5σ discrepancy between early-Universe inferences of H₀ and local distance-ladder measurements — remains one of the most persistent quantitative anomalies in modern cosmology. Recent preprints from astro-ph.CO and astro-ph.HE offer a dense cluster of candidate resolutions, each exploiting a distinct physical mechanism and a distinct observational channel. This paper synthesizes six specific findings into a coherent, candidate diagnostic framework. The framework is presented as a heuristic reading, not a formal derivation: the sources share observational targets and tension metrics, but not a common Lagrangian or unified formalism. The core thesis is that no single-sector modification — whether early dark energy (EDE), a late-Universe barotropic fluid, out-of-equilibrium axions, damped oscillator dark energy, or quantum vacuum decay — resolves the Hubble tension without simultaneously generating testable residuals in at least one of three cross-check channels: (i) the neutrino mass upper limit and its sensitivity to the assumed dark energy equation of state; (ii) the gravitational-wave background spectrum measured by pulsar timing arrays (PTAs) and its implied supermassive binary black hole (SMBHB) population; and (iii) the CMB curl-mode lensing power spectrum as a probe of exotic early-Universe sources such as cosmic strings. The multi-messenger character of these cross-checks — electromagnetic CMB, BAO, Type Ia supernovae, gravitational waves, and neutrino sector constraints — may provide independent leverage that single-channel analyses cannot supply; whether this leverage is decisive remains an open empirical question. Primary sources span astro-ph.CO (EDE models, neutrino mass constraints, cosmic string limits, inference methodology) and astro-ph.HE (PTA–SMBHB joint modeling, gravitational-wave population catalogs). The principal falsification path is: a model that raises H₀ to ≥71.5 km/s/Mpc must simultaneously (a) keep Σmν below the hierarchy-informed prior of 0.092 eV, (b) not overproduce the GWB strain amplitude beyond NANOGrav 15-year bounds, and (c) leave the CMB curl-mode spectrum consistent with Gμ ≤ 4.3×10⁻⁵ (derived within the velocity-dependent one-scale framework). Any candidate that fails one of these three checks is disfavored under this heuristic reading. Passing all three checks would constitute a strong survival criterion, but not proof of correctness. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.26749, 2605.30259, 2606.09427, 2606.16248, 2606.17550, 2606.17614, 2606.17749, 2606.17994, 2606.18241, 2606.19090, 2606.19337</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20760921"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_power-girl_hubble-tension-multi-probe-diagnostic-framework_v2.pdf",
+    "size": 78374,
+    "checksum": "md5:0d031d69c930027df7dd0ec14fd5c5a1"
+   }
+  ]
+ }
+}

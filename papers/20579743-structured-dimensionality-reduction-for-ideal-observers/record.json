@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20580010",
+ "concept_doi": "10.5281/zenodo.20579743",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20579744",
+   "doi": "10.5281/zenodo.20579744",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 0
+  },
+  {
+   "recid": "20580010",
+   "doi": "10.5281/zenodo.20580010",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20580010,
+  "recid": "20580010",
+  "conceptrecid": "20579743",
+  "doi": "10.5281/zenodo.20580010",
+  "conceptdoi": "10.5281/zenodo.20579743",
+  "created": "2026-06-07T11:16:58.945281+00:00",
+  "metadata": {
+   "title": "Structured Dimensionality Reduction for Ideal Observers: Conjugate Gradient Channels as Adaptive Spectral Filters in Task-Based Image Quality Assessment",
+   "doi": "10.5281/zenodo.20580010",
+   "publication_date": "2026-06-07",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Task-based image quality assessment (IQ) in medical imaging is governed by the performance of ideal observers — mathematical constructs that set theoretical upper bounds on detection task performance. The Bayesian Ideal Observer (IO) and the Hotelling Observer (HO), the canonical ideal linear observer, provide objective figures of merit (FOMs) that quantify imaging system performance independent of human perceptual heuristics. Yet their direct application to high-dimensional image data is computationally intractable, a barrier that has historically constrained their deployment in practical system optimization workflows. This paper synthesizes the single corpus source available — an unreviewed preprint on conjugate gradient (CG)-based channel construction for ideal observer approximation [corpus:arxiv:2605.29415] — into a broader signal-processing framework. We argue, as a *heuristic reading rather than a derivation*, that CG-based channel construction is structurally analogous to adaptive spectral filtering: the iterative CG process preferentially selects directions in image space that carry maximum task-relevant signal energy, suppressing dimensions that contribute noise without detection benefit. This framing connects channel mechanisms to classical matched-filter theory, Karhunen-Loève decomposition, and iterative Krylov-subspace solvers, providing a conceptual scaffold that may guide both algorithmic extensions and hardware-level system optimization. The primary corpus source is drawn from eess.IV (image and video processing). Because only a single preprint anchors this synthesis, the analysis is necessarily more expository than comparative; all claims about mechanism generalization are explicitly hedged as hypotheses requiring empirical or derivational confirmation. Cross-domain analogies to rate-distortion theory and Bayesian estimation are the least tightly coupled to the source and are relocated to a dedicated addendum. The central falsification path is concrete: if CG-constructed channels do not demonstrably concentrate task-relevant Fisher information into a small subspace more efficiently than fixed basis alternatives (e.g., PCA channels, Laguerre-Gauss channels) on matched detection tasks, the adaptive-filter framing collapses to a restatement of standard dimensionality reduction. We identify specific experimental designs capable of testing this claim. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29415</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20579743"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260607_static-shock_cg-channels-adaptive-spectral-filters-ideal-observers_v2.pdf",
+    "size": 73933,
+    "checksum": "md5:c1c33b3b324914e4c429418a84584f8c"
+   }
+  ]
+ }
+}

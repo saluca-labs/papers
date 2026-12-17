@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783692",
+ "concept_doi": "10.5281/zenodo.20783691",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20783692",
+   "doi": "10.5281/zenodo.20783692",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20783692,
+  "recid": "20783692",
+  "conceptrecid": "20783691",
+  "doi": "10.5281/zenodo.20783692",
+  "conceptdoi": "10.5281/zenodo.20783691",
+  "created": "2026-06-21T11:02:21.455221+00:00",
+  "metadata": {
+   "title": "Memory Hierarchies as Scheduling Primitives: Grounded Connections Between KV Cache Management and Systems-Level Inference Orchestration",
+   "doi": "10.5281/zenodo.20783692",
+   "publication_date": "2026-06-21",
+   "description": "<p>Large language model (LLM) inference systems have evolved along two largely parallel tracks: ML-side research optimising KV cache eviction and compression policies, and systems-side research orchestrating memory offloading, request scheduling, and SLO compliance. This paper synthesises findings from both tracks to identify three defensible cross-domain connections that the individual literatures do not explicitly draw. These connections are offered as a heuristic reading of the combined corpus, not as conclusions derived from a shared formal framework. First, SqueezeAttention's per-layer variable token budgets and xKV's cross-layer SVD compression target orthogonal axes of the (layer × sequence) KV-cache matrix, making their composition architecturally non-redundant—though whether doing so yields multiplicative rather than additive memory reduction remains an open empirical question. Second, response-length predictors developed for scheduling fairness in systems such as ELIS are plausible candidates for pre-allocating per-request KV cache budgets before generation begins, but no reviewed source demonstrates that ML-side eviction schemes currently exploit this signal. Third, Dual-Blade's dynamic page-cache budget estimation, which reduces thrashing and improves NVMe utilisation at the component level, suggests a structural role for bandwidth-aware budget signals in layer-wise allocators—a connection not yet validated end-to-end. Together, these observations identify concrete interface points between the two tracks where coordinated design could reduce over-eviction and improve memory efficiency, subject to empirical validation. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.09061v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20783691"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260621_memory-hierarchies-as-scheduling-primitives-grounded-connect_v2.pdf",
+    "size": 71277,
+    "checksum": "md5:6656425888a36e8d84f55cf0dbaba9d1"
+   }
+  ]
+ }
+}
