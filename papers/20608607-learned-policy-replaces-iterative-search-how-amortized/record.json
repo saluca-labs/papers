@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20609607",
+ "concept_doi": "10.5281/zenodo.20608607",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20608608",
+   "doi": "10.5281/zenodo.20608608",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 0
+  },
+  {
+   "recid": "20609607",
+   "doi": "10.5281/zenodo.20609607",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20609607,
+  "recid": "20609607",
+  "conceptrecid": "20608607",
+  "doi": "10.5281/zenodo.20609607",
+  "conceptdoi": "10.5281/zenodo.20608607",
+  "created": "2026-06-09T11:09:57.306403+00:00",
+  "metadata": {
+   "title": "Learned Policy Replaces Iterative Search: How Amortized Optimization, Differentiable Surrogates, and Data-Augmented Observers Converge on a Candidate Framework for Inference-Time Efficiency in Signal and Image Processing",
+   "doi": "10.5281/zenodo.20609607",
+   "publication_date": "2026-06-09",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring bottleneck across signal integrity design, medical image analysis, and task-based image quality assessment is the cost of inference-time computation: iterative black-box optimization loops, large annotated training corpora, and intractable high-dimensional integrals each impose a distinct but structurally similar tax on practical deployment. This synthesis identifies a candidate unifying pattern—**amortizing expensive inference operations offline so that runtime reduces to a single forward pass or a compact low-dimensional projection**—across three recent arXiv preprints spanning electronic design automation (eess.SP) and medical image processing (eess.IV). Specifically, we draw on: (1) amortized neural optimization (ANO) for pre-layout signal integrity design space exploration [corpus:arxiv:2606.07463], which replaces iterative black-box search with a learned global policy trained on differentiable surrogate gradients; (2) synthetic lesional MRI augmentation for focal cortical dysplasia (FCD) detection in low-data regimes [corpus:arxiv:2606.07381], which amortizes annotation cost by substituting generative synthesis for manual labeling; and (3) conjugate-gradient channel construction for ideal observer approximation in medical imaging [corpus:arxiv:2605.29415], which—as a suggestive structural parallel rather than a confirmed instance—amortizes the cost of high-dimensional integral evaluation by projecting image data onto compact, task-matched channel bases computed offline. This is explicitly a heuristic reading, not a derivation: the three works share no common formalism, but each plausibly instantiates the same structural move—shifting expensive computation from the inference phase to an offline learning or construction phase. The candidate thesis is that this offline-amortization pattern constitutes a reusable engineering heuristic whose efficiency gains are governed by a common trade-off: the fidelity loss incurred by the offline approximation versus the computational savings realized at runtime. We propose concrete falsification paths for each claim and acknowledge that the corpus consists of three preprints read at abstract level only; all numerical results should be treated as preliminary. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29415, 2606.07381, 2606.07463</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20608607"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260609_static-shock_amortized-inference-signal-integrity-medical-imaging_v2.pdf",
+    "size": 72329,
+    "checksum": "md5:54f63b5ef24993d9970ba9ed22726118"
+   }
+  ]
+ }
+}

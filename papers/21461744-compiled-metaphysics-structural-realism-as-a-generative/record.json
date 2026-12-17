@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21461745",
+ "concept_doi": "10.5281/zenodo.21461744",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21461745",
+   "doi": "10.5281/zenodo.21461745",
+   "version": "0.2",
+   "publication_date": "2026-07-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 21461745,
+  "recid": "21461745",
+  "conceptrecid": "21461744",
+  "doi": "10.5281/zenodo.21461745",
+  "conceptdoi": "10.5281/zenodo.21461744",
+  "created": "2026-07-20T20:27:46.220989+00:00",
+  "metadata": {
+   "title": "Compiled Metaphysics: Structural Realism as a Generative Method, Demonstrated Across Gravity, Quantum Measurement, and Cognition",
+   "doi": "10.5281/zenodo.21461745",
+   "publication_date": "2026-07-20",
+   "description": "<p><em>Working draft v0.2 (2026-07-20) — not for citation.</em></p><p>This paper names and characterizes a method rather than defending a physical theory. The method — <em>compiled metaphysics</em> — treats a structural-realist ontology (reality as self-consistent emergent structure rather than substance) as a generative design-and-derivation principle, and 'compiles' that single ontology into distinct technical domains. Three independent compilations serve as evidence: a spacetime realization in which geometry emerges from an entropic action ('gravity from entropy'); a participatory-structural reading of quantum measurement in which objectivity arises from redundancy rather than substance, sharpened by Bell nonseparability; and a cognitive architecture in which a shared model is a substrate no user owns and each user's context is an owned observer-frame — instantiated in a live sovereign SHI instance (pr0fx) with a sealed constitution, temporal memory decay, and a revocable retirement key. The central claim is strictly methodological: using a structural ontology as a generative principle is real, repeatable, and productive. The three compilations are evidence of the method's generality, not that gravity, quantum mechanics, and AI are physically unified — they are siblings under a worldview, not a unified theory; each stands alone; none validates another. The method's value is generativity and coherence, never truth. Companion to <em>The Observer-Frame</em> (doi:10.5281/zenodo.21461056).</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction, and is credited as a contributor. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author, because authorship entails accountability that a model cannot hold.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca LLC",
+     "orcid": "0009-0008-3891-8120"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC",
+     "type": "Other"
+    }
+   ],
+   "keywords": [
+    "structural realism",
+    "ontic structural realism",
+    "metaphysics of science",
+    "entropic gravity",
+    "quantum measurement",
+    "quantum Darwinism",
+    "Bell nonlocality",
+    "participatory universe",
+    "philosophy of artificial intelligence",
+    "generative ontology",
+    "compiled metaphysics",
+    "synthetic human intellect"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "10.5281/zenodo.21461056",
+     "relation": "isSupplementTo",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.19715074",
+     "relation": "references",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.20219298",
+     "relation": "references",
+     "scheme": "doi"
+    }
+   ],
+   "version": "0.2",
+   "language": "eng",
+   "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+   },
+   "license": {
+    "id": "cc-by-nc-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21461744"
+      }
+     }
+    ]
+   },
+   "notes": "Working draft (v0.2). Companion to 'The Observer-Frame' (10.5281/zenodo.21461056). Cited SHI (10.5281/zenodo.19715074) and Alfred (10.5281/zenodo.20219298) companions are published; the gravity-from-entropy realization is forthcoming."
+  },
+  "files": [
+   {
+    "filename": "paper.md",
+    "size": 30891,
+    "checksum": "md5:1d8c867d51639dc2de96f725042d5441"
+   },
+   {
+    "filename": "Compiled-Metaphysics_method_v0.2_draft.pdf",
+    "size": 81274,
+    "checksum": "md5:33572daddae7d664c3d94544e2dc56c2"
+   },
+   {
+    "filename": "Compiled-Metaphysics_method_v0.2_draft.epub",
+    "size": 18111,
+    "checksum": "md5:f86bd22376da2a78641e55c9ea37d8ad"
+   }
+  ]
+ }
+}

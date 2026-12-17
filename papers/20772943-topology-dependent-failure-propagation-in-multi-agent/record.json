@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773269",
+ "concept_doi": "10.5281/zenodo.20772943",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20772944",
+   "doi": "10.5281/zenodo.20772944",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773269",
+   "doi": "10.5281/zenodo.20773269",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773269,
+  "recid": "20773269",
+  "conceptrecid": "20772943",
+  "doi": "10.5281/zenodo.20773269",
+  "conceptdoi": "10.5281/zenodo.20772943",
+  "created": "2026-06-20T11:12:58.502758+00:00",
+  "metadata": {
+   "title": "Topology-Dependent Failure Propagation in Multi-Agent Networks: How Graph Structure, Admission Policy, and Equilibrium Selection Jointly Determine Collective Reliability",
+   "doi": "10.5281/zenodo.20773269",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Multi-agent AI systems are increasingly deployed in topologies ranging from sparse peer graphs to centralized hub-and-spoke orchestration networks. A structural pattern worth investigating emerges across recent work: the reliability of a multi-agent network is not reducible to the reliability of its individual agents, but is instead jointly determined by (1) the graph topology over which agents communicate, (2) the admission and emission policies that govern what information flows across edges, (3) the equilibrium selection mechanism that resolves conflicts when multiple valid coordination outcomes exist, and (4) the failure-propagation dynamics that amplify local errors into system-wide collapse. This synthesis draws on preprints spanning cs.MA, cs.DC, and cs.NI to argue—as a heuristic reading rather than a formal derivation—that these four factors interact in ways that existing single-agent reliability frameworks do not capture. Specific findings grounding the thesis include: a density-evolution model showing that three distinct failure modes (agent abstention, verifier erasure, message loss) propagate differently across sparse factor graphs and require new threshold results beyond standard LDPC theory [corpus:arxiv:2606.18121]; a formal mesh-inference model proving that convergence is guaranteed by M-matrix coupling structure but that identification completeness depends on a carrier-connectivity condition sensitive to topology [corpus:arxiv:2606.19537]; a Braess-paradox result in network function virtualization showing that adding defensive capacity can worsen equilibrium outcomes by concentrating traffic on shared resources [corpus:arxiv:2606.17987]; evidence from multi-agent prediction-market oracles that deliberative consensus degrades accuracy below single-model baselines due to error propagation during debate, with inter-model error correlations of 0.529–0.689 bounding ensemble gains [corpus:arxiv:2605.30802]; and a social-learning analysis establishing an irreducible gap between decentralized and centralized error probabilities that is a function of both network connectivity and prior information [corpus:arxiv:2606.09176]. The falsification path for the central claim is concrete: if a multi-agent system with randomized topology but fixed individual-agent reliability shows no statistically significant variation in system-level failure rates across topologies, the topology-dependence hypothesis is refuted. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30539, 2605.30802, 2606.01170, 2606.08457, 2606.09176, 2606.11284, 2606.13076, 2606.17987, 2606.18121, 2606.18668, 2606.19537, 2606.19931</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20772943"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_captain-atom_topology-dependent-failure-propagation-multi-agent-networks_v2.pdf",
+    "size": 72176,
+    "checksum": "md5:3869753a91672a5e735b0a8c301ef4a3"
+   }
+  ]
+ }
+}

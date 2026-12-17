@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760946",
+ "concept_doi": "10.5281/zenodo.20760944",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20760945",
+   "doi": "10.5281/zenodo.20760945",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20760946",
+   "doi": "10.5281/zenodo.20760946",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20760946,
+  "recid": "20760946",
+  "conceptrecid": "20760944",
+  "doi": "10.5281/zenodo.20760946",
+  "conceptdoi": "10.5281/zenodo.20760944",
+  "created": "2026-06-19T11:05:42.772937+00:00",
+  "metadata": {
+   "title": "Noise, Criticality, and Coordination Failure: How Demographic Fluctuations, Spectral Dimension, and Basin Reorganization Jointly Shape Collective Oscillator Dynamics",
+   "doi": "10.5281/zenodo.20760946",
+   "publication_date": "2026-06-19",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern across recent work in nonlinear dynamics and adaptive oscillator theory is that the *route* to collective synchronization—and the *failure modes* of that synchronization—depends critically on three interacting factors: (1) the character of internal noise (demographic vs. external, common vs. idiosyncratic), (2) the spectral geometry of the underlying interaction network, and (3) the organization of coexisting attractors in phase space. This paper synthesizes seven specific findings from recent arXiv preprints spanning nlin.AO, nlin.CD, and math.DS to argue, as a heuristic reading rather than a formal derivation, that these three factors may constitute a *candidate* minimal diagnostic triplet for understanding collective oscillator transitions. We draw on results concerning noise-seeded quasi-cycles and third-species suppression [corpus:arxiv:2606.19181], spectral-dimension-controlled criticality in nonreciprocal Kuramoto systems [corpus:arxiv:2606.16427], multiple hysteresis widths from inertial-triadic interactions [corpus:arxiv:2606.14452], self-propulsion-induced basin reorganization in swarmalators [corpus:arxiv:2606.10282], symmetry-based selection rules for higher-order phase couplings [corpus:arxiv:2606.04904], second-order phase reduction revealing hidden cluster states [corpus:arxiv:2606.04668], and common-noise-induced group-level synchronization without inter-group coupling [corpus:arxiv:2605.29529]. The central falsifiable claim is that suppression of quasi-cycles by a third fluctuating species, spectral-dimension thresholds for criticality, and basin reorganization (rather than local bifurcation) as the chaos-onset mechanism are three mechanistically distinct but co-occurring signatures of a single underlying competition between noise-driven exploration and attractor-geometry-driven confinement. A concrete falsification path is proposed: construct a three-species noisy Kuramoto system on a network with tunable spectral dimension and measure whether quasi-cycle suppression tracks the spectral-dimension criticality threshold. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29529, 2606.03735, 2606.04668, 2606.04904, 2606.06796, 2606.10282, 2606.14452, 2606.16427, 2606.18359, 2606.19181</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20760944"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_vibe_noise-criticality-basin-collective-oscillator-dynamics_v2.pdf",
+    "size": 80467,
+    "checksum": "md5:8979f544d4189352d88ed24262c6cef3"
+   }
+  ]
+ }
+}

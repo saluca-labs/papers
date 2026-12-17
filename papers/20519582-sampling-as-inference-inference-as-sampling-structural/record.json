@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520078",
+ "concept_doi": "10.5281/zenodo.20519582",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519583",
+   "doi": "10.5281/zenodo.20519583",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520078",
+   "doi": "10.5281/zenodo.20520078",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520078,
+  "recid": "20520078",
+  "conceptrecid": "20519582",
+  "doi": "10.5281/zenodo.20520078",
+  "conceptdoi": "10.5281/zenodo.20519582",
+  "created": "2026-06-03T04:06:38.773497+00:00",
+  "metadata": {
+   "title": "Sampling as Inference, Inference as Sampling: Structural Bridges and Open Questions Between Generative Models and LLM Reasoning Systems",
+   "doi": "10.5281/zenodo.20520078",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Recent work across machine learning and statistics has produced a cluster of results that, taken together, suggest a productive but underexplored structural analogy: the challenges of efficient sampling, error accumulation, and uncertainty quantification in large language model (LLM) reasoning share *surface-level and motivational* similarities with well-studied problems in statistical inference and generative modeling. This paper consolidates and critically examines four such structural connections, grounded strictly in the cited primary sources, and presented explicitly as a **heuristic reading** rather than a derivation from shared formal structure. First, DiffCoT's sliding diffusion window addresses exposure bias in chain-of-thought (CoT) reasoning through step-level denoising within an autoregressive framework, a mechanism that structurally resembles discrete-time score-based denoising, though formal sample-complexity translations remain unestablished. Second, the 'cutting at decision points' heuristic in power-distribution sampling shares surface structure with sequential stopping rules, but no formal optimality guarantee is yet established. Third, RiM's latent reasoning via memory blocks operationalizes a separation between internal computation and external communication, though its relationship to Bayesian marginalization is analogical rather than formal. Fourth, conformal prediction under temporal dependence offers a candidate framework for uncertainty quantification over sequential reasoning, but direct adaptation to autoregressive reasoning chains remains an open problem. We identify what formal results would be needed to upgrade each analogy into a theorem, and flag where current sources leave the connection as conjecture. All cited sources are preprints and have not undergone peer review. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30095v1, 2605.30153v1, 2605.30292v1, 2605.30321v1, 2605.30327v1, 2605.30343v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519582"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260529_sampling-as-inference-inference-as-sampling-structural-bridg_v2.pdf",
+    "size": 83587,
+    "checksum": "md5:e3f572765af054e5efec4fcd2a7be7d0"
+   }
+  ]
+ }
+}

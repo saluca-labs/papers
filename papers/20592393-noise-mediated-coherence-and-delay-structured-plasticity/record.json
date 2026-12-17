@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20592882",
+ "concept_doi": "10.5281/zenodo.20592393",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20592394",
+   "doi": "10.5281/zenodo.20592394",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 0
+  },
+  {
+   "recid": "20592882",
+   "doi": "10.5281/zenodo.20592882",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20592882,
+  "recid": "20592882",
+  "conceptrecid": "20592393",
+  "doi": "10.5281/zenodo.20592882",
+  "conceptdoi": "10.5281/zenodo.20592393",
+  "created": "2026-06-08T11:09:56.230791+00:00",
+  "metadata": {
+   "title": "Noise-Mediated Coherence and Delay-Structured Plasticity: How Common-Noise Synchronization, Adaptive Delays, and Repulsive Coupling Jointly Organize Collective Phase States Beyond Classical Kuramoto Dynamics",
+   "doi": "10.5281/zenodo.20592882",
+   "publication_date": "2026-06-08",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Classical Kuramoto-type models predict that synchronization arises from attractive coupling between identical or near-identical oscillators, with the order parameter growing smoothly past a critical coupling threshold. A growing body of recent work challenges this picture by identifying mechanisms that organize collective phase states through routes orthogonal to direct attractive coupling: common noise shared across uncoupled groups, adaptive axonal delays that reshape the attractor landscape, repulsive nonlocal coupling that stabilizes multi-cluster chimeras, and adversarial phase perturbations that exploit slow relaxation near criticality. This paper synthesizes five specific findings from recent arXiv preprints in nlin.AO and math.DS to argue — as a heuristic reading rather than a derivation — that a common structural pattern underlies these superficially distinct mechanisms: each operates on the geometry of the phase-difference manifold in a way that the standard mean-field Kuramoto picture systematically misses. We use \"operates on\" deliberately: some mechanisms deform the manifold (adaptive delays, higher-order coupling), some inject coherence through a non-coupling channel (common noise), some stabilize topologically distinct configurations (repulsive chimeras), and one exploits the existing flat geometry near bifurcation without deforming it (adversarial kicks). These are distinct relationships to the manifold, and the heuristic bridge should not be read as claiming they are formally equivalent. Specifically, we identify three candidate organizing principles: (1) noise-induced inter-group coherence without coupling, explained analytically via phase-density evolution [corpus:arxiv:2605.29529]; (2) delay-plasticity-driven frequency selection and explosive relaxation oscillations through adaptive axonal delays [corpus:arxiv:2605.23520]; and (3) repulsive nonlocal coupling producing antiphase and splay multi-cluster chimeras whose stability boundaries are analytically tractable via Ott–Antonsen reduction [corpus:arxiv:2605.15628]. Two additional findings — adversarial kick-based synchronization control [corpus:arxiv:2605.14492] and higher-order hypergraph interactions that introduce bistability and triadic-coupling-dependent critical thresholds [corpus:arxiv:2605.24701] — complete the picture by showing how perturbative and structural modifications of the coupling graph reshape the bifurcation diagram in qualitatively distinct ways. The primary falsification path for the unifying claim is: if any of these mechanisms can be shown to reduce to standard mean-field Kuramoto dynamics under a suitable coordinate change, the structural distinctness claim collapses. Each subsection names a concrete test. The corpus spans nlin.AO and math.DS; all citations are preprints and should be treated accordingly. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.14492, 2605.15628, 2605.21806, 2605.21844, 2605.23520, 2605.24701, 2605.25221, 2605.29529, 2605.30309, 2605.30432, 2606.06274</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20592393"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260608_vibe_noise-delay-repulsion-collective-phase-states-oscillators_v2.pdf",
+    "size": 77123,
+    "checksum": "md5:c2204b9644c7f6aba1be63bbc1c1a061"
+   }
+  ]
+ }
+}

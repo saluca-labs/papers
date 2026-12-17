@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20769160",
+ "concept_doi": "10.5281/zenodo.20769159",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20769160",
+   "doi": "10.5281/zenodo.20769160",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20769160,
+  "recid": "20769160",
+  "conceptrecid": "20769159",
+  "doi": "10.5281/zenodo.20769160",
+  "conceptdoi": "10.5281/zenodo.20769159",
+  "created": "2026-06-20T03:52:29.934400+00:00",
+  "metadata": {
+   "title": "Sampling as Reasoning, Reasoning as Sampling: Structural Symmetries and Statistical Guarantees Across Generative Inference",
+   "doi": "10.5281/zenodo.20769160",
+   "publication_date": "2026-06-20",
+   "description": "<p>Generative inference—whether in diffusion models, sequential Monte Carlo, or autoregressive chain-of-thought reasoning—shares a common skeletal concern: how to draw high-quality samples from an intractable target distribution using a tractable proposal. This paper argues, on the basis of existing preprint literature, that three structural parallels across these domains are worth making explicit, while carefully delimiting what those parallels do and do not imply. First, antithetic noise in diffusion models exploits an approximate affine antisymmetry of the learned score function to produce strongly negatively correlated sample pairs, consistent with classical variance-reduction logic but not yet formally unified with it. Second, the autoregressive factorization of chain-of-thought reasoning traces is structurally isomorphic to a sequential importance-sampling product of step-conditional distributions, though the sources support only the structural resemblance, not functional equivalence or formal guarantees. Third, faithfulness failures in LLM reasoning—from causal-validity gaps to specification gaming in formal verification—are documented empirical phenomena whose relationship to proposal-quality failure modes in Monte Carlo inference remains analogical rather than formal. We also note that benchmark stratification by information density parallels variance stratification in stratified sampling, suggesting a methodological import. All claims are hedged to what the cited preprints directly support.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20769159"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_sampling-as-reasoning-reasoning-as-sampling-structural-symme.pdf",
+    "size": 68509,
+    "checksum": "md5:c33a6697684e0c41f12d2c8d888a53c9"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773248",
+ "concept_doi": "10.5281/zenodo.20769929",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20769930",
+   "doi": "10.5281/zenodo.20769930",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773248",
+   "doi": "10.5281/zenodo.20773248",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773248,
+  "recid": "20773248",
+  "conceptrecid": "20769929",
+  "doi": "10.5281/zenodo.20773248",
+  "conceptdoi": "10.5281/zenodo.20769929",
+  "created": "2026-06-20T11:12:09.123592+00:00",
+  "metadata": {
+   "title": "Sampling as Reasoning, Reasoning as Sampling: Structural Parallels and Their Limits Across Generative Models and Language Model Inference",
+   "doi": "10.5281/zenodo.20773248",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Several recent preprints, spanning diffusion models, variational autoencoders, sequential Monte Carlo, chain-of-thought reasoning, and continual learning, independently develop mechanisms that regulate variance, distributional fidelity, or mode coverage during stochastic generation. This paper identifies three defensible structural parallels across these literatures and carefully delineates where the analogy breaks down. First, antithetic noise in diffusion models exploits an empirically confirmed approximate affine antisymmetry of score networks to achieve variance reduction; this mechanism is structurally analogous to classical antithetic variates in Monte Carlo estimation, but whether analogous directional symmetries exist in chain-of-thought step-spaces is not established by the available evidence. Second, autoregressive neural networks can serve as learned proposal distributions in sequential Monte Carlo, mirroring the role of the autoregressive policy in chain-of-thought generation, though a formal recast of CoT as sequential importance sampling is not present in the cited sources. Third, power-distribution sampling for LLM reasoning sharpens the base model distribution in a manner structurally similar to importance-weight reweighting toward a target, but the practical mixing challenge identified in that literature is only loosely analogous to multi-modal MCMC challenges, and the cited sources do not establish a formal equivalence. Throughout, we distinguish claims grounded in primary sources from conjectures that require further theoretical development. **Important caveats.** All cited sources are preprints and have not undergone peer review. The symmetry conjecture underlying the antithetic noise result is explicitly framed as a conjecture in the source paper, not a proven theorem. The three cross-domain bridges presented here are offered as *heuristic readings* of structural similarity across formalisms, not as derivations from a shared formal theory. They should be treated as hypotheses for future theoretical and empirical investigation. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20769929"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_sampling-as-reasoning-reasoning-as-sampling-structural-paral_v2.pdf",
+    "size": 74669,
+    "checksum": "md5:f7b3696f643338901381e5994aff16ec"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773298",
+ "concept_doi": "10.5281/zenodo.20772960",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20772961",
+   "doi": "10.5281/zenodo.20772961",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773298",
+   "doi": "10.5281/zenodo.20773298",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773298,
+  "recid": "20773298",
+  "conceptrecid": "20772960",
+  "doi": "10.5281/zenodo.20773298",
+  "conceptdoi": "10.5281/zenodo.20772960",
+  "created": "2026-06-20T11:13:58.785833+00:00",
+  "metadata": {
+   "title": "Topology Without Landau: Categorical Symmetry, Non-Invertible Order, and the Microscopic Routes to Beyond-Landau Phase Transitions",
+   "doi": "10.5281/zenodo.20773298",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring pattern in recent condensed matter theory is the inadequacy of the Landau paradigm—spontaneous breaking of invertible symmetry characterized by a local order parameter—to describe a growing class of quantum phase transitions. This synthesis examines a cluster of eight recent preprints (primarily from cond-mat.str-el, with supporting results from cond-mat.mes-hall and cond-mat.dis-nn) that collectively develop the microscopic underpinnings of beyond-Landau transitions. The central thesis, offered as a **heuristic reading rather than a derivation**, is the following structural pattern: when the symmetry protecting or separating phases is non-invertible—meaning defect fusion does not close in a group—the conventional Landau machinery (local order parameter, symmetry-breaking pattern, Ginzburg-Landau effective field theory) must be replaced by categorical data encoding fusion, F-symbols, and tube-algebra modules. This replacement is not merely formal: it has concrete microscopic consequences for which transitions are allowed, what order parameters signal them, and whether a conventional hidden symmetry-breaking description is even possible after gauging. The corpus sources span deconfined quantum critical points (DQCPs), twin phases, non-invertible symmetry-enriched topological orders (NI-SETOs), Rydberg-chain phase diagrams, topological edge memory under quenches, and the algebraic structure of string order parameters. We identify a falsification path for the central claim: if a numerical (DMRG/tensor-network) study of any of the proposed Rep(H₈)- or Rep(D₈)-type lattice models finds a conventional Landau description after an exhaustive gauging search, the categorical necessity argument collapses. The Limitations section acknowledges abstract-only reading and the absence of full proofs from several sources. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27166, 2605.27193, 2605.27672, 2605.28688, 2605.28794, 2605.29745, 2605.31601, 2605.31602, 2606.05856, 2606.06343, 2606.06466, 2606.08558, 2606.11303, 2606.12089, 2606.18529, 2606.19437, 2606.20403, 2606.20522</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20772960"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_the-atom_categorical-symmetry-beyond-landau-phase-transitions_v2.pdf",
+    "size": 73227,
+    "checksum": "md5:537295b16749886e23384f6843020948"
+   }
+  ]
+ }
+}

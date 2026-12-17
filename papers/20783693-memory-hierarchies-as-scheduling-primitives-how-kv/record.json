@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783694",
+ "concept_doi": "10.5281/zenodo.20783693",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20783694",
+   "doi": "10.5281/zenodo.20783694",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20783694,
+  "recid": "20783694",
+  "conceptrecid": "20783693",
+  "doi": "10.5281/zenodo.20783694",
+  "conceptdoi": "10.5281/zenodo.20783693",
+  "created": "2026-06-21T11:02:25.124053+00:00",
+  "metadata": {
+   "title": "Memory Hierarchies as Scheduling Primitives: How KV Cache Management Borrows from—and Diverges from—Systems-Level Inference Orchestration",
+   "doi": "10.5281/zenodo.20783694",
+   "publication_date": "2026-06-21",
+   "description": "<p>The KV cache has become the dominant memory pressure point in large language model (LLM) inference, and recent systems manage it through eviction, quantization, offloading, and architectural compression. This paper offers a **heuristic reading**—not a formal derivation—of a cross-domain connection between ML-layer semantics and systems-level memory-hierarchy policy. Specifically, we observe that the layer-wise variation in KV cache importance documented by xKV and SqueezeAttention bears a structural resemblance to the priority signals used in tiered memory placement, and that systems such as Select-N, Dual-Blade, and MoE-Lightning have independently converged on scheduling-like primitives without formal reduction to real-time scheduling theory. We identify four hedged claims: (1) KV cache management borrows OS concepts without formal scheduling reduction; (2) layer-wise importance signals already implicitly drive differentiated memory allocation, suggesting—but not demonstrating—an analogy to tiered memory placement; (3) the prefill/decode asymmetry documented in DAK implies that no single offloading policy can be simultaneously optimal across both phases; and (4) Dual-Blade and Select-N address orthogonal tiers of the storage hierarchy without a unified tiering policy. Each claim is scoped carefully against what the cited preprints actually demonstrate versus what they leave open, and each is accompanied by a specific falsification path.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.11733v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20783693"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260621_memory-hierarchies-as-scheduling-primitives-how-kv-cache-man_v2.pdf",
+    "size": 73184,
+    "checksum": "md5:b99c79baea75caf72bfca2e9188d4034"
+   }
+  ]
+ }
+}

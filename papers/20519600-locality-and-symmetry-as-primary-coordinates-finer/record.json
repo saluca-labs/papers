@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981345",
+ "concept_doi": "10.5281/zenodo.20519600",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519601",
+   "doi": "10.5281/zenodo.20519601",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520094",
+   "doi": "10.5281/zenodo.20520094",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  },
+  {
+   "recid": "22981345",
+   "doi": "10.5281/zenodo.22981345",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981345,
+  "recid": "22981345",
+  "conceptrecid": "20519600",
+  "doi": "10.5281/zenodo.22981345",
+  "conceptdoi": "10.5281/zenodo.20519600",
+  "created": "2026-09-26T20:57:28.226724+00:00",
+  "metadata": {
+   "title": "Locality and Symmetry as Primary Coordinates: Finer Structure Behind Scalar Labels in Recent Many-Body Results",
+   "doi": "10.5281/zenodo.22981345",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>Version 3 (2026-09-26).</strong> Version 3 corrects version 2 and narrows its thesis and title, following an independent audit and a second review of the corrected draft. (1) Version 2 relied in part on <a href=\"https://arxiv.org/abs/2605.30238\">arXiv:2605.30238</a> (Surace, Minagawa and Kunjwal) for a reversal of the real-complex hierarchy under indefinite causal order. On 2026-06-05 its authors posted that the claimed separation between real and complex quantum theory \"is therefore not established\" and that they are revising the affected claims. The \"even reality\" strand built on it has been removed, and a notice is included. (2) The locality-dimension claim was inverted. Lu, Fu and Liu (<a href=\"https://arxiv.org/abs/2605.31441\">arXiv:2605.31441</a>) define the dimension intrinsically from the code, independent of background geometry, so it is not an externally imposed metric, and the text now says so. (3) A statement that one state can carry volume-law entanglement and be prepared by a constant-depth circuit was wrong and has been replaced (<a href=\"https://arxiv.org/abs/2605.31448\">arXiv:2605.31448</a>). A garbled description of pseudoentanglement has been rewritten. (4) The local SW-SSB diagnostic of <a href=\"https://arxiv.org/abs/2605.28967\">arXiv:2605.28967</a> is detected, with poly(N) resources, up to a volume scale of O(log N). Version 2 wrongly said it needs only O(log N) resources. (5) Smaller overstatements have been corrected: the frustration-graph wording, \"independent confirmation\", a claim about universality classes that is not in the source, the ECF condition, the relation between entropies in <a href=\"https://arxiv.org/abs/2605.30798\">arXiv:2605.30798</a>, and a \"fault-tolerant\" qualifier. With these corrections, version 2's thesis that dimensionality, universality and \"even reality\" are conditional on a choice of locality metric no longer holds. Version 3 states a narrower thesis: several scalar labels of many-body physics are refined by finer locality structure and symmetry resolution. The title changes accordingly, from \"Locality and Symmetry as Primary Coordinates: A Structural Reorganization of Quantum Many-Body Hilbert Space\" to \"Locality and Symmetry as Primary Coordinates: Finer Structure Behind Scalar Labels in Recent Many-Body Results\". The file has a neutral name, and the full list of corrections is at the top of the PDF.</p><p>Version 2 was revised in response to an external structural review and an automated critique pass; its change log is kept as the \"Response to Review\" appendix in the PDF.</p><p>A recurring pattern in the recent quant-ph, math-ph, math.QA, and cond-mat.stat-mech preprints, read over a thirty-day window ending 2026-06-02, suggests that several quantities long treated as primary scalar coordinates of many-body Hilbert space are coarse summaries of finer structure. Entanglement magnitude, the existence of a free-fermion language, the classification of quantum phase transitions, the dimension that bounds a quantum code, and eigenstate entropy each appear, in independent recent work, to refine into finer distinctions once one asks two prior questions: <em>what is the locality structure?</em> and <em>which symmetry resolves the count?</em></p><p>We collect six specific findings: Gheorghiu's constant-depth pseudoentanglement separation <a href=\"https://arxiv.org/abs/2605.31448\">arXiv:2605.31448v1</a>, Lu, Fu and Liu's intrinsic-locality dimension for stabilizer codes <a href=\"https://arxiv.org/abs/2605.31441\">arXiv:2605.31441v1</a>, Jindal and Hosur's non-Abelian-ETH entropy correction <a href=\"https://arxiv.org/abs/2605.30798\">arXiv:2605.30798v1</a>, Fukai, Pozsgay and Vona's path-product expansion for hidden free fermions <a href=\"https://arxiv.org/abs/2605.31453\">arXiv:2605.31453v1</a>, Sinha and collaborators' hidden Ising structure from a generalized Yang-Baxter equation <a href=\"https://arxiv.org/abs/2605.30007\">arXiv:2605.30007v1</a>, and Balducci and collaborators' traversable-versus-nontraversable quantum phase transitions <a href=\"https://arxiv.org/abs/2605.31472\">arXiv:2605.31472v1</a>. We also use Divi, Lessa and Wang's local strong-to-weak SSB diagnostic <a href=\"https://arxiv.org/abs/2605.28967\">arXiv:2605.28967v1</a> as an internal cross-check. (Version 2 also used a result on the real-complex hierarchy under indefinite causal order that its authors now state is not established; see the Version 3 note.)</p><p>The thesis we synthesize is a <em>heuristic reading</em>, not a derivation from a shared formal structure: <em>several scalar labels of a quantum many-body system (a code's dimension, the entanglement entropy across a cut, eigenstate entropy, free-fermion solvability, the type of a phase transition) are refined by finer structural data, namely a locality structure (an intrinsic dimension, a frustration graph, a shallow-circuit geometry, a local diagnostic) and a symmetry resolution, and the scalar alone does not determine the structural conclusion.</em> The six results sit in different formalisms; the pattern we identify across them is interpretive. The falsification path: each refinement we cite is operationally testable (a constructed example, a closed-form bound, or a finite-data diagnostic), and the thesis fails if the underlying mechanisms are retracted, or if a counter-example emerges in which the finer locality or symmetry data do not change the structural conclusion. The contribution here is the synthesis, not the underlying results.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-02, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>Cited arXiv preprints:</strong> <a href=\"https://arxiv.org/abs/2605.28967\">arXiv:2605.28967v1</a>, <a href=\"https://arxiv.org/abs/2605.30007\">arXiv:2605.30007v1</a>, <a href=\"https://arxiv.org/abs/2605.30798\">arXiv:2605.30798v1</a>, <a href=\"https://arxiv.org/abs/2605.31441\">arXiv:2605.31441v1</a>, <a href=\"https://arxiv.org/abs/2605.31448\">arXiv:2605.31448v1</a>, <a href=\"https://arxiv.org/abs/2605.31453\">arXiv:2605.31453v1</a>, <a href=\"https://arxiv.org/abs/2605.31472\">arXiv:2605.31472v1</a>, <a href=\"https://arxiv.org/abs/2605.30238\">arXiv:2605.30238v1</a> (cited in version 2 only; its authors now state the result used is not established, and it is removed in version 3)</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519600"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "saluca-locality-symmetry-v3.pdf",
+    "size": 83712,
+    "checksum": "md5:7a6e060ae576da0dc1fe702bd80efc58"
+   }
+  ]
+ }
+}

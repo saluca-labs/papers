@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981503",
+ "concept_doi": "10.5281/zenodo.20579749",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20579750",
+   "doi": "10.5281/zenodo.20579750",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 0
+  },
+  {
+   "recid": "20580012",
+   "doi": "10.5281/zenodo.20580012",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 1
+  },
+  {
+   "recid": "22981503",
+   "doi": "10.5281/zenodo.22981503",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981503,
+  "recid": "22981503",
+  "conceptrecid": "20579749",
+  "doi": "10.5281/zenodo.22981503",
+  "conceptdoi": "10.5281/zenodo.20579749",
+  "created": "2026-09-26T21:09:58.869237+00:00",
+  "metadata": {
+   "title": "Categorical Symmetry as Phase Organizer: How Non-Invertible Symmetries, Fusion Categories, and Generalized Gauging Classify Beyond-Landau Transitions in One and Two Dimensions",
+   "doi": "10.5281/zenodo.22981503",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>This version corrects two citation errors. Six passages cited the identifier 2605.31856, which does not exist on arXiv; the passages describe arXiv:2606.05856 (Understanding deconfined quantum critical points from crystalline categorical Landau paradigm), and all six now cite it. An excluded paper on quantum thermal logic gates was listed under the wrong identifier and now carries its correct one, arXiv:2606.06432. The wording of the claims is unchanged. This version corrects specific citation errors found by an automated check and confirmed by hand; it has not had a full claim-by-claim audit. The full list of corrections is at the top of the PDF.</strong></p><p>The Landau paradigm organizes phases of matter by the spontaneous breaking of invertible symmetries, with order parameters valued in representations of ordinary groups. A cluster of recent preprints in cond-mat.str-el suggests, through complementary microscopic and categorical analyses, that this framework is insufficient even in principle for a broad class of transitions: those governed by non-invertible symmetries, whose fusion rules do not close in a group but in a richer algebraic structure called a fusion category. This paper synthesizes six primary findings from that corpus into a <strong>candidate structural reading, explicitly a heuristic unification, not a derivation from a single formalism</strong>, of how categorical symmetry data organizes gapped phases, critical points, and order parameters beyond the Landau-Ginzburg-Wilson paradigm.</p><p>The core thesis is as follows. (1) Gapped phases in 1+1d and 2+1d are classified not by which symmetry group is broken, but by which Lagrangian algebra in the Drinfel'd center of the symmetry category is preserved in the ground-state subspace. (2) Deconfined quantum critical points (DQCPs) arise generically when gauging an anomalous invertible symmetry produces a non-invertible dual, and the resulting transition is dual to spontaneous breaking of that non-invertible symmetry. (3) Twin phases, inequivalent gapped phases sharing identical anyon content and ground-state degeneracy, are the categorical signature of transitions that are intrinsically beyond Landau even after all possible gaugings. (4) These structures are not merely formal: they are realized in concrete lattice models, including Rydberg spin chains and spin-1/2 chains with D<sub>8</sub> and H<sub>8</sub> symmetry, where numerical DMRG and exact diagonalization confirm the predicted critical theories. Claim (5), that non-invertible symmetry-enriched topological order requires a relative-center construction, is treated as a speculative bridge between two formalisms whose equivalence is not established in the abstracts, and is placed in a weakly-connected addendum (§A).</p><p>The primary falsification path is numerical: a DMRG or quantum Monte Carlo study of the dimer-to-ferromagnet transition in the D<sub>8</sub> spin chain (<a href=\"https://arxiv.org/abs/2606.06343\">arXiv:2606.06343</a>, <a href=\"https://arxiv.org/abs/2606.05856\">arXiv:2606.05856</a>) should find central charge c ≈ 1 and confirm that no local order parameter distinguishes the two sides after gauging, if either condition fails, the categorical classification is incomplete. Sources are drawn from cond-mat.str-el (six papers), with additional papers noted but not incorporated into the main synthesis (see §4.2 and §A).</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-07, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>Cited arXiv preprints:</strong> <a href=\"https://arxiv.org/abs/2605.27166\">arXiv:2605.27166</a>, <a href=\"https://arxiv.org/abs/2605.27193\">arXiv:2605.27193</a>, <a href=\"https://arxiv.org/abs/2605.27672\">arXiv:2605.27672</a>, <a href=\"https://arxiv.org/abs/2605.28688\">arXiv:2605.28688</a>, <a href=\"https://arxiv.org/abs/2605.28794\">arXiv:2605.28794</a>, <a href=\"https://arxiv.org/abs/2605.29745\">arXiv:2605.29745</a>, <a href=\"https://arxiv.org/abs/2605.29875\">arXiv:2605.29875</a>, <a href=\"https://arxiv.org/abs/2605.30421\">arXiv:2605.30421</a>, <a href=\"https://arxiv.org/abs/2605.31185\">arXiv:2605.31185</a>, <a href=\"https://arxiv.org/abs/2605.31540\">arXiv:2605.31540</a>, <a href=\"https://arxiv.org/abs/2605.31601\">arXiv:2605.31601</a>, <a href=\"https://arxiv.org/abs/2605.31602\">arXiv:2605.31602</a>, <a href=\"https://arxiv.org/abs/2606.05856\">arXiv:2606.05856</a>, <a href=\"https://arxiv.org/abs/2606.06343\">arXiv:2606.06343</a>, <a href=\"https://arxiv.org/abs/2606.06432\">arXiv:2606.06432</a>, <a href=\"https://arxiv.org/abs/2606.06466\">arXiv:2606.06466</a>, <a href=\"https://arxiv.org/abs/2606.06490\">arXiv:2606.06490</a></p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20579749"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_categorical-symmetry-as-phase-organizer-how-non-invertible-symmetries_v3.pdf",
+    "size": 84020,
+    "checksum": "md5:2eeb39302d9a82de0f3f742dd2c8dd62"
+   }
+  ]
+ }
+}

@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Mirrored files are byte-identical to Zenodo and verified by md5: never convert their line endings.
+papers/*/vendor/** -text

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773267",
+ "concept_doi": "10.5281/zenodo.20772939",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20772940",
+   "doi": "10.5281/zenodo.20772940",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773267",
+   "doi": "10.5281/zenodo.20773267",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773267,
+  "recid": "20773267",
+  "conceptrecid": "20772939",
+  "doi": "10.5281/zenodo.20773267",
+  "conceptdoi": "10.5281/zenodo.20772939",
+  "created": "2026-06-20T11:12:48.877305+00:00",
+  "metadata": {
+   "title": "Regulatory Network Inference Under Representational Constraint: How Discretization Bias, Division Dynamics, Autocatalytic Topology, and Epitranscriptomic Context Jointly Shape Gene Network Modeling",
+   "doi": "10.5281/zenodo.20773267",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Gene regulatory network (GRN) modeling rests on a layered stack of representational choices — the discretization scheme for gene states, the dynamical formalism used to encode interactions, the biological context (including cell division) in which those interactions play out, and the molecular marks that modulate transcript fate post-transcriptionally. Recent preprints across q-bio.MN and q-bio.GN collectively expose a structural pattern worth investigating: systematic biases and blind spots accumulate at each representational layer, and these biases are not independent. This synthesis integrates five specific findings. First, parameter-uniform sampling of canalizing Boolean functions induces an exponential suppression of high-sensitivity functions, distorting dynamical conclusions about GRN robustness and attractor structure [corpus:arxiv:2606.05196v1]. Second, Boolean models as a class systematically underestimate network dynamics by missing higher-order multistability and stable periodic orbits that are recoverable only through multilevel refinement [corpus:arxiv:2606.14925v1]. Third, cell division — typically absent from toggle-switch formalisms — can redirect trajectories sharing identical initial conditions to opposing stable states, reshaping fate boundaries in ways that cannot be post-hoc corrected [corpus:arxiv:2606.16803v1]. Fourth, the GRN inference problem from single-cell RNA-seq is compounded by sparse, noisy measurements and biologically unconstrained graph augmentation, motivating heterogeneous dynamic gating as a robustness strategy [corpus:arxiv:2606.14734v1]. Fifth, epitranscriptomic context — specifically N6-methyladenosine (m6A) patterning across 24 human tissues — encodes regulatory information about mRNA stability and reader binding that is orthogonal to sequence-level GRN models and not represented by them [corpus:arxiv:2606.12219v2]. The thesis, offered as a heuristic reading rather than a derivation, is that GRN models accumulate representational debt across these layers, and that each layer's bias compounds rather than cancels the others. Falsification paths for each claim are specified. All findings are drawn from preprints that are not peer-reviewed; all effect sizes are hypothesized; the compounding thesis is a structural pattern worth investigating, not a proven result. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.21945v1, 2605.25523v1, 2605.29958v1, 2606.02840v1, 2606.03071v1, 2606.05196v1, 2606.07372v1, 2606.08493v1, 2606.12219v1, 2606.12219v2, 2606.12573v1, 2606.14734v1, 2606.14925v1, 2606.16803v1, 2606.20315v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20772939"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_beast-boy_grn-representational-debt-layered-bias-synthesis_v2.pdf",
+    "size": 64981,
+    "checksum": "md5:1b34a667cd7bfd1c0ad789affddd7aa0"
+   }
+  ]
+ }
+}

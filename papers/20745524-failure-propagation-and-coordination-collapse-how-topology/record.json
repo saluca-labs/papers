@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981456",
+ "concept_doi": "10.5281/zenodo.20745524",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745525",
+   "doi": "10.5281/zenodo.20745525",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745826",
+   "doi": "10.5281/zenodo.20745826",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  },
+  {
+   "recid": "22981456",
+   "doi": "10.5281/zenodo.22981456",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981456,
+  "recid": "22981456",
+  "conceptrecid": "20745524",
+  "doi": "10.5281/zenodo.22981456",
+  "conceptdoi": "10.5281/zenodo.20745524",
+  "created": "2026-09-26T21:08:30.632728+00:00",
+  "metadata": {
+   "title": "Failure Propagation and Coordination Collapse: How Topology, Censorship, and Entropy Shape Reliability in Multi-Agent AI Systems",
+   "doi": "10.5281/zenodo.22981456",
+   "publication_date": "2026-09-26",
+   "description": "<p>This version removes reliance on a withdrawn source. CONCAT (<a href=\"https://arxiv.org/abs/2605.29612\">arXiv:2605.29612</a>), cited in section 3.5 as a practical instance of the communication-efficiency tradeoff, has been withdrawn by its authors, who write: \"We identified a potential issue in the repeated-run evaluation of our method that may have caused unintended prompt overlap across runs and affected the reported results. We therefore withdraw the manuscript for further investigation and re-evaluation.\" Its reported figures have been removed, it is no longer used as evidence, and section 3.5 now rests on two sources rather than three. This correction was found by an automated check and confirmed by hand; this version has not had a full claim-by-claim audit.</p>\n<p>Multi-agent AI systems are increasingly deployed in production environments, yet the mechanisms governing their collective failure remain poorly characterised. This paper synthesises seven findings from recent cs.MA, cs.DC, and cs.NI preprints to argue a <strong>candidate structural thesis</strong>: reliability in multi-agent systems is not a property of individual agents but emerges from the interaction of three co-determining factors, graph topology, feedback censorship, and entropy accumulation, and interventions that ignore any one factor are structurally incomplete. This is explicitly a <strong>heuristic reading</strong> that unifies sources by shared coordination-pattern logic rather than by a common formal derivation; readers should treat the synthesis as a hypothesis for investigation rather than a proof.</p>\n<p>The corpus spans formal reliability modelling of agent networks via density-evolution machinery <a href=\"https://arxiv.org/abs/2606.18121\">arXiv:2606.18121</a>, entropy-driven degradation dynamics in production multi-agent systems <a href=\"https://arxiv.org/abs/2606.18065\">arXiv:2606.18065</a>, the Braess paradox in network security orchestration <a href=\"https://arxiv.org/abs/2606.17987\">arXiv:2606.17987</a>, censored-feedback coordination costs <a href=\"https://arxiv.org/abs/2605.27076\">arXiv:2605.27076</a>, communication delay robustness <a href=\"https://arxiv.org/abs/2605.26286\">arXiv:2605.26286</a>, the consistency illusion in multi-agent debate <a href=\"https://arxiv.org/abs/2606.08457\">arXiv:2606.08457</a>, and deliberative consensus degradation in oracle resolution <a href=\"https://arxiv.org/abs/2605.30802\">arXiv:2605.30802</a>. Together these sources describe a failure landscape with three distinct layers: structural propagation thresholds (graph-level), identifiability collapse under censored feedback (coordination-level), and entropy-driven drift toward disorder (system-level). A railway traffic paper <a href=\"https://arxiv.org/abs/2606.13068\">arXiv:2606.13068</a> provides suggestive but domain-distant evidence on topology-density tradeoffs and is treated separately in a weakly-connected addendum rather than as primary evidence.</p>\n<p>The falsification path for the central thesis is concrete: if an intervention that simultaneously controls topology density, feedback observability, and entropy rate does <em>not</em> outperform interventions targeting any single factor, the three-factor model is not predictive and should be abandoned. No fabricated benchmarks are used; all numerical claims are drawn directly from the cited abstracts.</p>\n<p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-18, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745524"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_failure-propagation-and-coordination-collapse-how-topology-censorship_v3.pdf",
+    "size": 75240,
+    "checksum": "md5:ed215d0f7c18e8baeb78d8496881c9bb"
+   }
+  ]
+ }
+}

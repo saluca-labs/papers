@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981341",
+ "concept_doi": "10.5281/zenodo.20592389",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20592390",
+   "doi": "10.5281/zenodo.20592390",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 0
+  },
+  {
+   "recid": "20592878",
+   "doi": "10.5281/zenodo.20592878",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 1
+  },
+  {
+   "recid": "22981341",
+   "doi": "10.5281/zenodo.22981341",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981341,
+  "recid": "22981341",
+  "conceptrecid": "20592389",
+  "doi": "10.5281/zenodo.22981341",
+  "conceptdoi": "10.5281/zenodo.20592389",
+  "created": "2026-09-26T20:56:52.552979+00:00",
+  "metadata": {
+   "title": "Structural Provenance Under Pressure: How Type-Enforced Ownership, Trace-Guided Repair, and Lifecycle Governance Converge on a Single Software Integrity Problem",
+   "doi": "10.5281/zenodo.22981341",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>Version 3 (2026-09-26).</strong> Version 3 corrects points found by an independent audit of version 2 and by a second review of the corrected draft, plus one further point found while re-checking sources. (1) Affine types permit use at most once, not \"exactly once\". (2) The token-budget paper (<a href=\"https://arxiv.org/abs/2606.04056\">arXiv:2606.04056</a>) reports that three disciplined alternatives also stay under the cap, 0/30. Its claim is non-bypassability under operator error, not that affine ownership is the only fix, and Section 3.1 now says so. (3) Delegated credentials and retry counters are labelled as this synthesis's extrapolation beyond the token-budget catalog. (4) Task-level monitoring before structural monitoring is described with the source's own words, \"may be infeasible\", on a synthetic testbed (<a href=\"https://arxiv.org/abs/2606.02494\">arXiv:2606.02494</a>). The headline sentence no longer says provenance must come \"before reliability can be measured at all\". (5) The outdated HarnessFix note is replaced: the current arXiv version of <a href=\"https://arxiv.org/abs/2606.06324\">arXiv:2606.06324</a> reports improvements of 6.3% to 18.4%. (6) The claim that SBOM ambiguity makes downstream provenance claims \"structurally unsound\" is now labelled as this synthesis's own argument, not a finding of <a href=\"https://arxiv.org/abs/2606.02442\">arXiv:2606.02442</a>. (7) HarnessMutation (<a href=\"https://arxiv.org/abs/2605.27328\">arXiv:2605.27328</a>) has a reference implementation but no empirical evaluation, and the text now says so. (8) All five primary sources are cs.SE, the SBOM study evaluates five tools, and a misread phrase in the topology addendum is corrected. An internal reference to earlier team syntheses was removed, and the file has a neutral name. The thesis is unchanged. The full list of corrections is at the top of the PDF.</p><p>Version 2 was revised in response to an external structural review and an automated critique pass; its change log is kept as the \"Response to Review\" appendix in the PDF.</p><p>Modern software systems (whether agentic pipelines, compiled language runtimes, or supply-chain artifacts) share a structural problem that is rarely named as such: <em>provenance</em>, the ability to trace every live capability, cost-bearing token, or deployed component back to a validated origin, and to invalidate it when that origin is no longer trustworthy. This paper synthesises five findings from recent cs.SE and cs.PL preprints into the thesis that provenance enforcement is not a policy concern layered on top of working systems, but a <em>structural property</em> that must be encoded at the type, trace, or governance layer. One source suggests why this comes early: while structural defects dominate, task-level error detection \"may be infeasible\" <a href=\"https://arxiv.org/abs/2606.02494\">arXiv:2606.02494</a>. The argument is a <strong>heuristic reading, not a derivation</strong>: the five papers address distinct mechanisms, but each identifies a failure mode that can be characterised as a live capability whose origin has been lost or whose validity has not been checked, and each proposes a remedy that pushes provenance enforcement earlier in the stack. Whether the provenance framing is the correct organising concept is an empirical question; the synthesis is offered as a candidate reading, not a settled conclusion.</p><p>Specifically: affine type ownership makes budget delegation non-bypassable at compile time <a href=\"https://arxiv.org/abs/2606.04056\">arXiv:2606.04056</a>; a trace intermediate representation localises harness failures to the layer that caused them rather than the task output that revealed them <a href=\"https://arxiv.org/abs/2606.06324\">arXiv:2606.06324</a>; a hypernetwork adapter architecture encodes repository state as a versioned, updatable artifact rather than a context-length side-channel <a href=\"https://arxiv.org/abs/2606.06492\">arXiv:2606.06492</a>; a governed mutation framework proposes (at a conceptual level, without reported empirical evaluation) that artifact lifecycle be formalised so that runtime adaptation is bounded, auditable, and rollback-capable <a href=\"https://arxiv.org/abs/2605.27328\">arXiv:2605.27328</a>; and SBOM tooling analysis shows that component identity itself is underspecified <a href=\"https://arxiv.org/abs/2606.02442\">arXiv:2606.02442</a>. This synthesis argues, as its own construction rather than a finding of that paper, that this ambiguity undermines any downstream provenance claim built on component identity.</p><p>The falsification path is concrete: for each claim, a regression suite or benchmark already exists (RepoPeftBench, SWE-Bench Verified, Terminal-Bench 2.0) or can be constructed from the described failure taxonomy; provenance-unaware baselines should exhibit the failure modes predicted by the taxonomy at measurable rates.</p><p>Primary category: cs.SE for all five primary sources; one of them <a href=\"https://arxiv.org/abs/2606.04056\">arXiv:2606.04056</a> is cross-listed in cs.PL. Corpus size considered: 14 papers; five retained as primary sources, one retained as supporting evidence, one placed in a weakly-connected addendum; reasons for all decisions stated in the Selection Process subsection.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-08, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>Cited arXiv preprints:</strong> <a href=\"https://arxiv.org/abs/2605.21337\">arXiv:2605.21337</a>, <a href=\"https://arxiv.org/abs/2605.27328\">arXiv:2605.27328</a>, <a href=\"https://arxiv.org/abs/2605.27332\">arXiv:2605.27332</a>, <a href=\"https://arxiv.org/abs/2605.29490\">arXiv:2605.29490</a>, <a href=\"https://arxiv.org/abs/2605.31004\">arXiv:2605.31004</a>, <a href=\"https://arxiv.org/abs/2605.31389\">arXiv:2605.31389</a>, <a href=\"https://arxiv.org/abs/2605.31520\">arXiv:2605.31520</a>, <a href=\"https://arxiv.org/abs/2606.01490\">arXiv:2606.01490</a>, <a href=\"https://arxiv.org/abs/2606.02442\">arXiv:2606.02442</a>, <a href=\"https://arxiv.org/abs/2606.02494\">arXiv:2606.02494</a>, <a href=\"https://arxiv.org/abs/2606.02854\">arXiv:2606.02854</a>, <a href=\"https://arxiv.org/abs/2606.04056\">arXiv:2606.04056</a>, <a href=\"https://arxiv.org/abs/2606.06324\">arXiv:2606.06324</a>, <a href=\"https://arxiv.org/abs/2606.06492\">arXiv:2606.06492</a></p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20592389"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "saluca-structural-provenance-v3.pdf",
+    "size": 82884,
+    "checksum": "md5:2ee062e06169a95bed565ef10e49134b"
+   }
+  ]
+ }
+}

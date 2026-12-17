@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20642319",
+ "concept_doi": "10.5281/zenodo.20641820",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20641821",
+   "doi": "10.5281/zenodo.20641821",
+   "version": null,
+   "publication_date": "2026-06-11",
+   "index": 0
+  },
+  {
+   "recid": "20642319",
+   "doi": "10.5281/zenodo.20642319",
+   "version": null,
+   "publication_date": "2026-06-11",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20642319,
+  "recid": "20642319",
+  "conceptrecid": "20641820",
+  "doi": "10.5281/zenodo.20642319",
+  "conceptdoi": "10.5281/zenodo.20641820",
+  "created": "2026-06-11T11:10:34.498404+00:00",
+  "metadata": {
+   "title": "Gravitational-Wave Backgrounds as Multi-Messenger Cosmological Probes: How Inflationary Tensor Modes, Primordial Black Hole Evaporation, Scalar-Induced Signals, and Compact Binary Populations Jointly Constrain the Early and Late Universe",
+   "doi": "10.5281/zenodo.20642319",
+   "publication_date": "2026-06-11",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A convergent pattern is emerging across recent observational and theoretical work in gravitational-wave (GW) cosmology: multiple physically distinct GW production mechanisms — inflationary tensor modes, primordial black hole (PBH) evaporation, scalar-induced gravitational waves (SIGWs) from non-Gaussian curvature perturbations, topological defect networks, and compact binary mergers — are becoming simultaneously constrained by overlapping detector networks and cosmological datasets. This paper synthesizes seven specific findings from the recent arXiv corpus (primarily astro-ph.CO and astro-ph.HE) into a **candidate structural pattern** (explicitly a heuristic reading, not a formal derivation): the stochastic GW background (SGWB) is not a single-source observable but a multi-component superposition whose spectral decomposition encodes both early-Universe microphysics and late-Universe expansion history. We argue that cross-channel consistency requirements (CMB, BBN, LIGO-Virgo-KAGRA, pulsar timing arrays, and future LISA/Einstein Telescope) function as a joint filter that progressively narrows viable parameter spaces for each source class. Key findings synthesized include: (1) the EPTA DR2 signal admits inflationary interpretation only within tightly bounded reheating temperatures [corpus:arxiv:2606.09810]; (2) PBH mass distributions imprint a universal late-time power-law suppression on induced GW spectra, within the class of scenarios featuring an early matter-dominated era [corpus:arxiv:2606.09804]; (3) non-Gaussian SIGWs can be computed efficiently via GPU-accelerated lattice methods in a radiation-dominated background, enabling rapid parameter-space exploration [corpus:arxiv:2605.27231]; (4) hybrid topological defects from flavor-symmetry breaking produce distinctive infrared spectral slopes detectable by LISA, ET, and SKA [corpus:arxiv:2605.31600]; (5) GWTC-5.0 compact binary populations constrain H₀ and GW propagation modifications simultaneously [corpus:arxiv:2605.27227]; (6) GW standard sirens from future LISA/ET mock catalogs suggest that derivative-sensitive diagnostics at specific redshift windows may discriminate cosmological models [corpus:arxiv:2605.27357]; and (7) the effective phantom dark energy inferred from DESI+CMB+SNe may be mimicked by modified GW propagation without fundamental pathologies [corpus:arxiv:2605.27301]. The primary falsification path is spectral: if next-generation detectors resolve a SGWB with a single power-law slope across the nHz–kHz band, the multi-component interpretation is falsified. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.26749, 2605.27217, 2605.27226, 2605.27227, 2605.27231, 2605.27301, 2605.27357, 2605.28005, 2605.29069, 2605.30259, 2605.31600, 2606.05479, 2606.06134, 2606.06410, 2606.09427, 2606.09491, 2606.09650, 2606.09690, 2606.09804, 2606.09810</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20641820"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260611_power-girl_gravitational-wave-backgrounds-multi-messenger-cosmological-probes_v2.pdf",
+    "size": 79602,
+    "checksum": "md5:6a389c933dd58a7ee0f7a3e48e4d27df"
+   }
+  ]
+ }
+}

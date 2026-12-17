@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760920",
+ "concept_doi": "10.5281/zenodo.20760918",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20760919",
+   "doi": "10.5281/zenodo.20760919",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20760920",
+   "doi": "10.5281/zenodo.20760920",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20760920,
+  "recid": "20760920",
+  "conceptrecid": "20760918",
+  "doi": "10.5281/zenodo.20760920",
+  "conceptdoi": "10.5281/zenodo.20760918",
+  "created": "2026-06-19T11:04:45.915473+00:00",
+  "metadata": {
+   "title": "Reconstruction Theorems and Descent Conditions: A Structural Pattern Across Spectral Geometry, Vertex Algebra Theory, and Topos-Theoretic Logic",
+   "doi": "10.5281/zenodo.20760920",
+   "publication_date": "2026-06-19",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>This paper identifies and examines a structural pattern—explicitly offered as a *candidate reading*, not a derivation—that recurs across three distinct mathematical domains represented in recent arXiv preprints: categorified spectral geometry (math.CT), vertex operator algebra theory (math.QA), and topos-theoretic logic (math.LO). In each domain, a central technical achievement takes the form of a **reconstruction theorem**: given a collection of local or commutative data, one recovers a global algebraic or geometric object under descent or completeness conditions. We synthesize five specific findings: (1) the construction of a spectral stack for operator systems satisfying a Yoneda-style universal property and a reconstruction theorem under semantic generation and descent completeness [corpus:arxiv:2606.16949]; (2) the proof that for classically free vertex operator algebras, the C₂-algebra is naturally isomorphic to the associated graded of Zhu's algebra, with the corollary that non-trivial holomorphic VOAs of CFT type are *not* classically free [corpus:arxiv:2606.14407]; (3) a geometric construction of the derived Zhu algebra via integration over nodal curves, recovering Zhu's associative algebra as a zeroth homology [corpus:arxiv:2606.13986]; (4) the extension of Freyd's Boolean construction to étale-finite Heyting algebras, with a precise characterization of which Heyting algebras appear as truth-value lattices of finitely propositional toposes [corpus:arxiv:2606.03861]; and (5) the proof that derivations of simple rational VOAs of CFT type are inner [corpus:arxiv:2606.05854], treated as a weakly-connected rigidity result in the addendum. The shared formal structure is: *local data (commutative contexts, twisted sectors, finitary subalgebras) assemble into a global object (spectrum, Zhu algebra, topos) when a completeness or descent condition is satisfied; and the reconstruction is faithful precisely when an appropriate rigidity condition holds*. Falsification paths for each claim are stated. The primary methodological limitation is that this synthesis rests on abstract-only readings of preprint-stage work; necessity claims (as opposed to sufficiency claims) are hedged throughout, as the abstracts establish the conditions as sufficient but do not uniformly establish them as necessary. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.03861, 2606.05854, 2606.09398, 2606.10553, 2606.13986, 2606.14407, 2606.16582, 2606.16949</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20760918"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_mister-terrific_reconstruction-theorems-descent-completeness-spectral-voa-topos_v2.pdf",
+    "size": 68501,
+    "checksum": "md5:55147c236dc790587c9f70b7c04a684d"
+   }
+  ]
+ }
+}

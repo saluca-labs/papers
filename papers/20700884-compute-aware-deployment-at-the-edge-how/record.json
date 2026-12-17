@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981452",
+ "concept_doi": "10.5281/zenodo.20700884",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20700885",
+   "doi": "10.5281/zenodo.20700885",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 0
+  },
+  {
+   "recid": "20701356",
+   "doi": "10.5281/zenodo.20701356",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 1
+  },
+  {
+   "recid": "22981452",
+   "doi": "10.5281/zenodo.22981452",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981452,
+  "recid": "22981452",
+  "conceptrecid": "20700884",
+  "doi": "10.5281/zenodo.22981452",
+  "conceptdoi": "10.5281/zenodo.20700884",
+  "created": "2026-09-26T21:07:59.596355+00:00",
+  "metadata": {
+   "title": "Compute-Aware Deployment at the Edge: How Test-Time Routing, Temporal Asymmetry, Inference Efficiency, Force-Sensor Surrogates, and Safety Certification Jointly Constrain Real-Time Robot Policy Execution",
+   "doi": "10.5281/zenodo.22981452",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>This version corrects two citation errors found by an automated check and confirmed by hand. In the Selection Process, HANDOFF was cited as arXiv:2606.06491 (TempoVLA) and now cites arXiv:2606.06493, and RoboNaldo was cited as arXiv:2606.11091 (QUIET, a network-neuroscience paper) and now cites arXiv:2606.11092. A reference to an earlier internal synthesis and labels pointing to an internal review rubric are removed, and typographic dashes are removed. This version has not had a full claim-by-claim audit. The correction note is at the top of the PDF.</strong></p><p>Deploying learned robot policies on physical hardware imposes constraints that laboratory benchmarks routinely ignore: bounded computational budgets, closed-loop latency requirements, the absence of expensive sensing modalities, and the need for certifiable safety under uncertainty. This paper synthesises five recent findings from the cs.RO and eess.SY arXiv corpus to argue that <strong>real-time robot policy execution is jointly constrained by a cluster of deployment-time engineering decisions</strong>, decisions about when to spend compute, how to schedule temporal streams, how to meet inference-speed targets on edge silicon, how to recover missing sensing modalities cheaply, and how to certify safety without compromising task efficiency. This is a heuristic reading, not a formal derivation: the five findings do not share a common mathematical framework, but they converge on a shared structural problem, the gap between what a policy can do at training time and what it can do within the hard real-time envelope of physical deployment. We draw on DIRECT's test-time compute routing (<a href=\"https://arxiv.org/abs/2606.12402\">arXiv:2606.12402</a>), AHA-WAM's asynchronous temporal decoupling (<a href=\"https://arxiv.org/abs/2606.09811\">arXiv:2606.09811</a>), RhinoVLA's edge-codesign methodology (<a href=\"https://arxiv.org/abs/2606.07383\">arXiv:2606.07383</a>), FACTR 2's sensor-surrogate approach (<a href=\"https://arxiv.org/abs/2606.12406\">arXiv:2606.12406</a>), and the belief-space safety filter certification of (<a href=\"https://arxiv.org/abs/2606.02562\">arXiv:2606.02562</a>). Together, these sources suggest that the deployment gap is not primarily a model-capacity problem but a <strong>resource allocation problem</strong>: latency, token count, sensor cost, and safety conservatism are all currencies that can be traded against one another if the right architectural interfaces are in place. Falsification paths are identified for each claim. The abstract-only reading methodology is disclosed as a limitation throughout. The BeliefSF result (<a href=\"https://arxiv.org/abs/2606.02562\">arXiv:2606.02562</a>) connects to the deployment-efficiency thesis through conservatism reduction rather than through a shared mechanism with the other four papers; it is treated as a weakly connected but plausible component and should be read accordingly.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-15, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20700884"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_compute-aware-deployment-at-the-edge-how-test-time-routing-temporal_v3.pdf",
+    "size": 76392,
+    "checksum": "md5:362f3960cf3f180746b9163a48336311"
+   }
+  ]
+ }
+}

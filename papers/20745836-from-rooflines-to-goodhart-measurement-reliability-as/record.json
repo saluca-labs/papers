@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745837",
+ "concept_doi": "10.5281/zenodo.20745836",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745837",
+   "doi": "10.5281/zenodo.20745837",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20745837,
+  "recid": "20745837",
+  "conceptrecid": "20745836",
+  "doi": "10.5281/zenodo.20745837",
+  "conceptdoi": "10.5281/zenodo.20745836",
+  "created": "2026-06-18T11:02:12.900212+00:00",
+  "metadata": {
+   "title": "From Rooflines to Goodhart: Measurement Reliability as a Shared Structural Problem Across Hardware Benchmarking and LLM Evaluation",
+   "doi": "10.5281/zenodo.20745837",
+   "publication_date": "2026-06-18",
+   "description": "<p>Benchmarking is the primary mechanism by which computing systems and machine learning models are evaluated, yet the reliability of benchmarks faces structurally analogous threats across domains that are rarely examined together. This paper offers a heuristic cross-domain reading connecting three bodies of work: the Roofline model for hardware performance analysis, formal mathematical treatments of Goodhart's Law, and empirical studies of LLM benchmark contamination and logical-reasoning evaluation. We identify a shared structural requirement—that the measuring instrument must remain independent of the system being optimized—and observe how violations of this requirement manifest differently but analogously across hardware and software evaluation contexts. The Roofline model bounds attainable kernel performance via physical hardware ceilings, making the measurement resistant to optimization pressure by construction. In contrast, LLM benchmarks are documented to suffer from Goodhart's Law dynamics and benchmark contamination, causing reported metrics to diverge from true capability. El-Mhamdi and Hoang's formal model (preprint; not peer-reviewed) establishes that the severity of such divergence depends critically on the tail distribution of the proxy-target discrepancy, though that paper does not itself analyse LLM benchmarking. We further note that decomposed metrics—as illustrated by consistency-rate and definite-precision analysis in LLM logical reasoning—can expose capability distinctions that aggregate scores obscure. These connections are offered explicitly as a heuristic reading and structural analogy, not as formally proven equivalences, and point toward testable design principles for more reliable benchmarks. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2405.04048v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745836"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_from-rooflines-to-goodhart-measurement-reliability-as-a-shar_v2.pdf",
+    "size": 68716,
+    "checksum": "md5:5534ce89bce56062c3257a9f46f4a283"
+   }
+  ]
+ }
+}

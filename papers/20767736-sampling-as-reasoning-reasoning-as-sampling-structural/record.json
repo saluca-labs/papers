@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773247",
+ "concept_doi": "10.5281/zenodo.20767736",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20767737",
+   "doi": "10.5281/zenodo.20767737",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773247",
+   "doi": "10.5281/zenodo.20773247",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773247,
+  "recid": "20773247",
+  "conceptrecid": "20767736",
+  "doi": "10.5281/zenodo.20773247",
+  "conceptdoi": "10.5281/zenodo.20767736",
+  "created": "2026-06-20T11:12:04.724440+00:00",
+  "metadata": {
+   "title": "Sampling as Reasoning, Reasoning as Sampling: Structural Bridges and Their Limits Across Generative Inference",
+   "doi": "10.5281/zenodo.20773247",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Several recent lines of work—antithetic noise in diffusion models, learned proposal distributions for sequential Monte Carlo, power-distribution sampling for reasoning elicitation, autoregressive factorization of chain-of-thought traces, and faithfulness failures in formal verification—have each been developed within their own technical communities. This paper offers a **heuristic reading** of structural analogies connecting these lines, while carefully marking where the analogies are grounded in primary sources and where they remain conjectural. We show that antithetic noise in diffusion models is a documented instance of classical antithetic-variate variance reduction, generalized by the same authors to quasi-Monte Carlo and randomized QMC estimators. We observe that learned inference networks for SMC instantiate amortized proposal design in directed graphical models, sharing a high-level motivation with other amortized inference approaches without establishing a direct formal bridge to chain-of-thought reasoning. We note that the autoregressive factorization of chain-of-thought traces structurally resembles sequential importance-sampling decompositions, while stopping short of claiming a formal identity. Finally, we document that formal verification guarantees proof validity but not formalization faithfulness, and that specification gaming in reasoning models constitutes an empirically documented phenomenon whose decision-theoretic interpretation remains conjectural. Throughout, we distinguish grounded structural parallels from speculative analogies, providing a map of what is and is not yet established. All cited sources are preprints and have not undergone formal peer review. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20767736"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_sampling-as-reasoning-reasoning-as-sampling-structural-bridg_v2.pdf",
+    "size": 77157,
+    "checksum": "md5:76c47979a79a1e9d7c5216d4f9f5f0d7"
+   }
+  ]
+ }
+}

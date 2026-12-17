@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20731631",
+ "concept_doi": "10.5281/zenodo.20731136",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20731137",
+   "doi": "10.5281/zenodo.20731137",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20731631",
+   "doi": "10.5281/zenodo.20731631",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20731631,
+  "recid": "20731631",
+  "conceptrecid": "20731136",
+  "doi": "10.5281/zenodo.20731631",
+  "conceptdoi": "10.5281/zenodo.20731136",
+  "created": "2026-06-17T11:09:46.001587+00:00",
+  "metadata": {
+   "title": "Adversarial Robustness as an Emergent Topology Problem: How Misinformation Propagation, Consensus Fragility, Concurrency Hazards, Governance Blind Spots, and Communication Entropy Jointly Define a Candidate Framework for Structural Failure in Multi-Agent LLM Systems",
+   "doi": "10.5281/zenodo.20731631",
+   "publication_date": "2026-06-17",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Multi-agent LLM systems are increasingly deployed in high-stakes domains—healthcare, network security, financial negotiation, and scientific discovery—yet their failure modes are poorly characterised at the system level. This paper develops a candidate framework, offered as a heuristic reading rather than a formal derivation, for understanding how structural properties of multi-agent topologies jointly produce adversarial fragility. We synthesise five specific findings from recent cs.MA, cs.DC, and cs.NI preprints: (1) misinformation injected at single nodes propagates through agent interactions in ways that depend heavily on group composition and decision protocol [corpus:arxiv:2606.16710v1]; (2) LLM agents fail to reach Byzantine consensus even in topologies where classical theory guarantees convergence, and topology-aware filters partially recover this [corpus:arxiv:2606.15024v1]; (3) concurrent multi-agent writes to shared state introduce serialisation hazards that classical concurrency mechanisms handle poorly due to long inference intervals and opaque read sets [corpus:arxiv:2606.15376v1]; (4) aggregate accuracy metrics systematically hide governance failures concentrated on high-betweenness bridge nodes in community-structured networks [corpus:arxiv:2606.14819v1]; and (5) communication entropy—the ratio of message complexity to task performance—has been proposed as a principled design variable, with lower-entropy protocols reportedly achieving equivalent or superior task performance in non-adversarial settings [corpus:arxiv:2606.07200v1]. Together, these findings suggest that topology is not merely a deployment parameter but a primary variable governing failure mode distribution, error concentration, and adversarial exploitability. The falsification path for the central thesis is concrete: deploy equivalent agent populations on ring, star, and fully connected topologies under identical misinformation injection rates and measure whether failure concentration tracks betweenness centrality rather than aggregate error rate. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.04197v1, 2606.07200v1, 2606.07316v1, 2606.08162v1, 2606.11169v1, 2606.12474v1, 2606.12709v1, 2606.13543v1, 2606.14819v1, 2606.15024v1, 2606.15376v1, 2606.16710v1, 2606.16740v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20731136"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_captain-atom_adversarial-robustness-emergent-topology-multi-agent-llm_v2.pdf",
+    "size": 68427,
+    "checksum": "md5:c2e2f8f57de327a1517d6a29b37a5d3e"
+   }
+  ]
+ }
+}

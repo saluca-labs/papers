@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773155",
+ "concept_doi": "10.5281/zenodo.20773154",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20773155",
+   "doi": "10.5281/zenodo.20773155",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20773155,
+  "recid": "20773155",
+  "conceptrecid": "20773154",
+  "doi": "10.5281/zenodo.20773155",
+  "conceptdoi": "10.5281/zenodo.20773154",
+  "created": "2026-06-20T11:02:44.030572+00:00",
+  "metadata": {
+   "title": "From Cache Eviction to Compute Offload: Memory Hierarchy Principles in LLM Inference Efficiency",
+   "doi": "10.5281/zenodo.20773155",
+   "publication_date": "2026-06-20",
+   "description": "<p>The memory bottleneck in long-context large language model (LLM) inference has driven a convergence of optimization strategies that bear a structural resemblance to classical memory hierarchy principles from operating systems and computer architecture. This paper offers a **heuristic reading** — not a formal derivation — of findings from several recent preprints, identifying three cross-domain parallels of varying strength. First, KV cache growth from approximately 5 GB to 40 GB as sequence length scales from 1K to 8K tokens in LLaMA-3.1-8B makes GPU memory — not compute — the dominant inference bottleneck, mirroring the RAM-overflow problem that motivated virtual memory systems. Second, NVMe-direct KV cache offloading (Dual-Blade) instantiates a two-level GPU DRAM/SSD hierarchy that directly parallels the DRAM/disk hierarchy in classical virtual memory, achieving up to 33.1%/42.4% prefill/decode latency reductions (as reported in a preprint; not peer-reviewed). Third, layer-nonuniform KV cache budget allocation — as implemented in SqueezeAttention and LAVa — treats the cache as a structured two-dimensional resource rather than a flat sequence buffer, bearing a surface-level resemblance to non-uniform memory quota assignment in OS schedulers, though the primary sources establish no formal equivalence and do not invoke OS memory management theory. We are careful to distinguish architecturally grounded parallels from speculative analogies, and we explicitly scope claims about composability, content-addressable retrieval, and hallucination that the primary evidence does not support. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2404.04793v2, 2412.05896v1, 2503.21676v2, 2509.09754v1, 2604.10539v1, 2604.14214v1, 2604.26557v1, 2605.11733v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20773154"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_from-cache-eviction-to-compute-offload-memory-hierarchy-prin_v2.pdf",
+    "size": 69366,
+    "checksum": "md5:64c24dd9aeed2cc8f1876ae8616b2f3c"
+   }
+  ]
+ }
+}

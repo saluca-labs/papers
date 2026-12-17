@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745828",
+ "concept_doi": "10.5281/zenodo.20745429",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745430",
+   "doi": "10.5281/zenodo.20745430",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745828",
+   "doi": "10.5281/zenodo.20745828",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745828,
+  "recid": "20745828",
+  "conceptrecid": "20745429",
+  "doi": "10.5281/zenodo.20745828",
+  "conceptdoi": "10.5281/zenodo.20745429",
+  "created": "2026-06-18T11:02:03.637480+00:00",
+  "metadata": {
+   "title": "Quantum Resource Conversion Under Noise: How Coherence-to-Entanglement Transduction, Bath Memory, Degeneracy Reinterpretation, Lindbladian Learning, and Metrological Optimization Jointly Constrain Practical Quantum Advantage",
+   "doi": "10.5281/zenodo.20745828",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural question in quantum information science is whether quantum resources — coherence, entanglement, squeezing, bath correlations — can be reliably converted, preserved, and exploited under the realistic constraints of noise, finite energy, and incomplete system knowledge. This paper presents a heuristic reading (not a derivation) of six recent results from the quant-ph and cond-mat.stat-mech arXiv corpus that, taken together, suggest a candidate framework for understanding practical quantum advantage as a problem of *resource conversion fidelity under noise*. The six findings are: (1) an exact analytical correspondence between local coherence and bipartite entanglement generation in a two-qubit protocol, with qualitatively distinct degradation patterns under phase damping versus depolarizing noise [corpus:arxiv:2606.16916]; (2) a high-dimensional generalization of this coherence-to-entanglement transduction with dimension-dependent sudden-death thresholds [corpus:arxiv:2606.16695]; (3) a demonstration that structured bath memory can simultaneously minimize current noise and maximize thermodynamic precision in noninteracting mesoscopic transport, beyond Markovian limits [corpus:arxiv:2606.17026]; (4) the first ansatz-free algorithm for learning arbitrary sparse Lindbladians, with quantum error correction serving as a learning primitive rather than merely a protection mechanism [corpus:arxiv:2606.18188]; (5) a proof that two-mode squeezed vacuum is the optimal probe state for a family of incoherent stochastic signal sensing problems under finite-energy and dead-time constraints [corpus:arxiv:2606.18133]; and (6) a reinterpretation of quantum code degeneracy as classical code-shortening at the decoder, enabling a decoding scheme that the abstract reports outperforms belief propagation with ordered statistics decoding on the benchmarked code families [corpus:arxiv:2606.18240]. The unifying thread — offered as a vocabulary-level heuristic rather than a mechanistic proof — is that quantum advantage is not a property of a resource in isolation but of a *conversion pathway*: the chain from resource preparation through channel traversal to measurement extraction. The falsification path for this reading is explicit: if any two of these conversion pathways were shown to be informationally independent — meaning no shared capacity bound is violated and no common noise sensitivity is exhibited under a single noise model — the proposed unification would dissolve into coincidence. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.16548, 2606.16660, 2606.16695, 2606.16854, 2606.16916, 2606.17026, 2606.17771, 2606.17898, 2606.17907, 2606.17956, 2606.18133, 2606.18188, 2606.18240</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745429"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_doctor-manhattan_quantum-resource-conversion-noise-practical-advantage_v2.pdf",
+    "size": 70696,
+    "checksum": "md5:ceda1efd390cf0311191d001e89e6bf4"
+   }
+  ]
+ }
+}

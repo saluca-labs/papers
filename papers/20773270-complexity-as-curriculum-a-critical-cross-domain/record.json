@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773271",
+ "concept_doi": "10.5281/zenodo.20773270",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20773271",
+   "doi": "10.5281/zenodo.20773271",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20773271,
+  "recid": "20773271",
+  "conceptrecid": "20773270",
+  "doi": "10.5281/zenodo.20773271",
+  "conceptdoi": "10.5281/zenodo.20773270",
+  "created": "2026-06-20T11:13:01.478324+00:00",
+  "metadata": {
+   "title": "Complexity as Curriculum: A Critical Cross-Domain Survey of Ordering Signals in Metaheuristic Optimization, Algorithmic Information Theory, and Distributed Learning",
+   "doi": "10.5281/zenodo.20773271",
+   "publication_date": "2026-06-20",
+   "description": "<p>Three active research areas—metaheuristic optimization, algorithmic information theory applied to networks, and distributed machine learning—each grapple with a structurally related but domain-specific problem: how should a search or learning process order or prioritise its engagement with the solution space over time? This paper offers a *heuristic reading* of findings from these domains, identifying candidate points of contact while rigorously marking the boundaries of what the primary sources actually support. We establish that metaheuristic algorithms exhibit a well-documented trajectory from diversification to intensification that is not equivalent to curriculum learning's easy-to-hard sequencing, though both involve time-varying engagement with the search space. We show that Standish's (2011) information-theoretic complexity measure for networks correlates with structural properties such as link count and real-world versus random network distinctions, making it a candidate—though empirically unvalidated—ordering signal for graph-structured learning tasks; the measure is defined for the specific prefix-free representation language used in that work and its properties under alternative encodings are not established by the cited sources. We document that gradient compression in distributed SGD achieves communication efficiency through magnitude-based prioritisation, a mechanism distinct from curriculum design; the cited source addresses Byzantine-resilient SGD in a specific heterogeneous-data setting and its findings should not be generalised beyond that scope without further evidence. We note that quantum curriculum learning (Tran et al., arXiv:2407.02419v4) foregrounds resource efficiency as a learning dimension. Finally, we survey the meta-mathematical research programme on bounded arithmetic as a self-contained contribution without overreaching into AI analogies unsupported by the sources. Throughout, we flag which cross-domain analogies are tempting but ungrounded, and we label the overall synthesis explicitly as a heuristic reading rather than a formal derivation. All cited sources are arXiv preprints and should be treated as unreviewed unless independently corroborated.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 0911.3482v5, 1003.1599v2, 2005.07866v1, 2407.02419v4, 2503.12687v1, 2504.04416v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20773270"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_complexity-as-curriculum-a-critical-cross-domain-survey-of-o_v2.pdf",
+    "size": 76138,
+    "checksum": "md5:f78f5ede65c252efd89f2cabfb9f5ae9"
+   }
+  ]
+ }
+}

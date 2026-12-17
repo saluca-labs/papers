@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20688791",
+ "concept_doi": "10.5281/zenodo.20688519",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20688520",
+   "doi": "10.5281/zenodo.20688520",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 0
+  },
+  {
+   "recid": "20688791",
+   "doi": "10.5281/zenodo.20688791",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20688791,
+  "recid": "20688791",
+  "conceptrecid": "20688519",
+  "doi": "10.5281/zenodo.20688791",
+  "conceptdoi": "10.5281/zenodo.20688519",
+  "created": "2026-06-14T11:09:45.640732+00:00",
+  "metadata": {
+   "title": "Governance Without Ground Truth: How Reputation Collapse, Coverage Failures, Monoculture Lock-In, Originality Penalties, and Noise-Induced Consensus Jointly Define a Candidate Framework for Algorithmic Accountability Gaps",
+   "doi": "10.5281/zenodo.20688791",
+   "publication_date": "2026-06-14",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Algorithmic systems are increasingly deployed as mediators of consequential social decisions—who gets hired, what content gets moderated, whose voices shape collective deliberation, and whose creative work feeds AI training. A recurring assumption underpinning governance proposals for these systems is that accountability can be achieved through transparency, reputation mechanisms, or market competition among algorithm vendors. This paper synthesises five recent arXiv preprints spanning economics, computational social science, and sociotechnical systems research to argue that this assumption is structurally undermined by a cluster of interacting mechanisms: (1) language model agents lack the identity continuity required for reputation mechanisms to function as corrective feedback [corpus:arxiv:2605.30169]; (2) algorithmic hiring monoculture concentrates rejection outcomes across racial groups in ways that individual applicants may not be able to escape by applying more broadly [corpus:arxiv:2605.27371]; (3) AI content markets appear to penalise the most innovative creators and generate feedback loops that may degrade model quality over time [corpus:arxiv:2606.12260]; (4) deliberative information systems face an NP-hard coverage problem that may leave adversarial or homogeneous reason-spaces underexplored even under well-designed recommendation mechanisms—though this source's connection to the accountability thesis is the most indirect of the five [corpus:arxiv:2606.11692]; and (5) production noise in collective information acquisition creates persistent wrong consensus that cannot be corrected by increasing individual peer-following accuracy [corpus:arxiv:2605.30522]. This is a heuristic reading, not a derivation: the five mechanisms share a structural pattern—accountability interventions that assume individual-level correctability fail when the error is encoded at the population or system level—but they do not share a common formalism. The primary falsification path is a cross-domain empirical test: do accountability interventions that operate at the individual level (disclosure labels, reputation scores, applicant re-application) produce measurably different outcomes from interventions that operate at the system level (vendor concentration caps, data intermediaries, noise-type regulation)? Sources span econ.TH, cs.CY, and physics.soc-ph preprints from May–June 2026; none are peer-reviewed. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.21129, 2605.25192, 2605.26703, 2605.27371, 2605.29621, 2605.29749, 2605.30169, 2605.30522, 2605.31072, 2606.02348, 2606.02411, 2606.05954, 2606.07584, 2606.09083, 2606.10631, 2606.11116, 2606.11692, 2606.12260, 2606.12564</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20688519"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260614_question_algorithmic-accountability-gaps-systemic-error-encoding_v2.pdf",
+    "size": 72301,
+    "checksum": "md5:7d275904019ee4445ce3a0f0e54e3ab2"
+   }
+  ]
+ }
+}

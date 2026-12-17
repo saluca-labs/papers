@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20579998",
+ "concept_doi": "10.5281/zenodo.20579727",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20579728",
+   "doi": "10.5281/zenodo.20579728",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 0
+  },
+  {
+   "recid": "20579998",
+   "doi": "10.5281/zenodo.20579998",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20579998,
+  "recid": "20579998",
+  "conceptrecid": "20579727",
+  "doi": "10.5281/zenodo.20579998",
+  "conceptdoi": "10.5281/zenodo.20579727",
+  "created": "2026-06-07T11:15:23.183401+00:00",
+  "metadata": {
+   "title": "Syntax from Statistics, Structure from Prediction: How Distributional Temporal Horizons, Population Geometry, and Behavioral Regime Jointly Organize Linguistic and Neural Representations",
+   "doi": "10.5281/zenodo.20579998",
+   "publication_date": "2026-06-07",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A candidate structural pattern runs through several recent preprints spanning computational neuroscience and computational linguistics: the *temporal depth* at which a predictive system integrates information—whether measured in tokens, timesteps, or behavioral epochs—may co-determine the *geometric organization* of its internal representations. **This is a heuristic reading, not a derivation from a shared formalism, and should be treated accordingly throughout.** We synthesize six to seven specific findings to argue that (1) syntactic structure in language models emerges preferentially at short predictive horizons while semantic content accumulates at longer ones [corpus:arxiv:2605.24585]; (2) exploratory behavioral regimes produce more spatially organized, transition-preserving representations than exploitative regimes in predictive-coding agents [corpus:arxiv:2605.27929]; (3) cortical object representations are geometrically reorganized by moment-to-moment contextual role, with action-affordance geometry dominating when objects are behavioral targets [corpus:arxiv:2605.23111]; (4) sparse-autoencoder decomposition of LLM layers reveals that semantic features dominate brain-alignment and recapitulate cortical topography, while the optimal encoding layer shifts with tokenization fertility [corpus:arxiv:2605.23035]; (5) the dimensionality of neural population activity is consistent with random-network predictions once finite measurement time and behavioral context variability are controlled [corpus:arxiv:2605.26551]; and (6) efficient coding under resource constraints theoretically drives neural populations toward criticality and sloppiness, providing a normative account of why predictive systems develop soft modes [corpus:arxiv:2605.22598]. A weakly-connected addendum considers the metastable-mind synthesis as analogical background only [corpus:arxiv:2605.31473]. The core falsification path: if predictive horizon is causally irrelevant to syntactic/semantic geometry separation, training a successor-representation network with a *fixed* long horizon should produce equally strong POS clustering as the short-horizon condition reported in [corpus:arxiv:2605.24585]. The papers are preprints; none are peer-reviewed; all findings should be treated as provisional; all quantitative figures are taken from abstracts and must be verified against full texts before further citation. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.22598, 2605.23032, 2605.23035, 2605.23111, 2605.23122, 2605.24585, 2605.25607, 2605.26551, 2605.27929, 2605.28693, 2605.28740, 2605.30295, 2605.31473, 2606.02443, 2606.02544, 2606.06467, 2606.06481</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20579727"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260607_martian-manhunter_temporal-depth-geometry-predictive-representations-language-neural_v2.pdf",
+    "size": 67060,
+    "checksum": "md5:9a9fc37a577c13238f5c919142e2b0d0"
+   }
+  ]
+ }
+}

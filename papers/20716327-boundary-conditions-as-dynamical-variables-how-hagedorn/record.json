@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20716764",
+ "concept_doi": "10.5281/zenodo.20716327",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20716328",
+   "doi": "10.5281/zenodo.20716328",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 0
+  },
+  {
+   "recid": "20716764",
+   "doi": "10.5281/zenodo.20716764",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20716764,
+  "recid": "20716764",
+  "conceptrecid": "20716327",
+  "doi": "10.5281/zenodo.20716764",
+  "conceptdoi": "10.5281/zenodo.20716327",
+  "created": "2026-06-16T11:08:58.344170+00:00",
+  "metadata": {
+   "title": "Boundary Conditions as Dynamical Variables: How Hagedorn Transitions, Quantum Post-Selection, Stochastic Inflation, Phantom Scalar Cosmology, and Gravitational Superfluorescence Jointly Suggest a Candidate Framework for Boundary-Induced Phase Reorganization in Gravitational Systems",
+   "doi": "10.5281/zenodo.20716764",
+   "publication_date": "2026-06-16",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural motif appears across several recent preprints in hep-th and gr-qc: systems whose macroscopic behavior is reorganized not by bulk dynamics alone, but by the imposition or modification of a *boundary condition* — whether temporal, thermodynamic, quantum-informational, or geometric. This paper offers a **heuristic reading, not a derivation**, of five specific findings as instances of a single candidate pattern: boundary conditions functioning as dynamical variables that select among qualitatively distinct macroscopic phases. The structural analogy is identified by qualitative comparison of roles, not by mathematical equivalence; no formal reduction of one system to another has been performed. The five sources span distinct physical regimes. The Hagedorn transition study [corpus:arxiv:2606.13611v1] (hep-th) identifies the thermal scalar's boundary status — specifically whether the Euclidean order parameter is analytically continued to Lorentzian time — as the locus where the quadratic effective theory breaks down and phase transitions become inaccessible within that framework. The quantum post-selection cosmology paper [corpus:arxiv:2606.12297v1] (gr-qc) treats post-selection — a boundary condition on final states — as the mechanism generating late-time cosmic acceleration without dark energy. The open-quantum-system formulation of stochastic inflation [corpus:arxiv:2606.12636v1] (hep-th) shows, for a free test field in de Sitter, that the boundary between coarse-grained \"bulk\" and traced-out modes produces GKLS (Lindblad) dynamics, with diffusion and Hubble friction emerging from a single quantum channel defined at that boundary. The phantom scalar cosmology [corpus:arxiv:2606.11062v1] (gr-qc) demonstrates that a sign-switching boundary in the dark-energy density — an AdS-to-dS transition — is induced by a potential-defined turning point rather than by exotic matter. Finally, the gravitational superfluorescence paper [corpus:arxiv:2606.10776v1] (gr-qc) shows that a cooperative emission avalanche in superradiant axion clouds is seeded by the boundary between stimulated and spontaneous gravitational-wave emission regimes. The falsification path common to all five claims is: if the macroscopic phenomenology in each case can be reproduced by a model with no boundary-condition modification — using only bulk initial data and local equations of motion — the proposed pattern dissolves. Specific model-comparison tests for each subsystem are identified below. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.10680v1, 2606.10776v1, 2606.11062v1, 2606.11413v1, 2606.11453v1, 2606.12297v1, 2606.12636v1, 2606.13611v1, 2606.13636v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20716327"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260616_adam-strange_boundary-conditions-dynamical-variables-gravitational-phase-reorganization_v2.pdf",
+    "size": 78237,
+    "checksum": "md5:92ad3c8c617436cef673206cef546045"
+   }
+  ]
+ }
+}

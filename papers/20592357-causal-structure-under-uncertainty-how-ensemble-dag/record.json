@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20592861",
+ "concept_doi": "10.5281/zenodo.20592357",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20592358",
+   "doi": "10.5281/zenodo.20592358",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 0
+  },
+  {
+   "recid": "20592861",
+   "doi": "10.5281/zenodo.20592861",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20592861,
+  "recid": "20592861",
+  "conceptrecid": "20592357",
+  "doi": "10.5281/zenodo.20592861",
+  "conceptdoi": "10.5281/zenodo.20592357",
+  "created": "2026-06-08T11:09:01.325103+00:00",
+  "metadata": {
+   "title": "Causal Structure Under Uncertainty: How Ensemble DAG Inference, Symbolic Mechanism Recovery, Regime-Switching Identifiability, and Latent Representation Learning Offer a Candidate Reframing of the Causal Discovery Problem",
+   "doi": "10.5281/zenodo.20592861",
+   "publication_date": "2026-06-08",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Causal discovery — the project of inferring directed causal structure from observational data — is conventionally framed as an optimization problem: find the single best directed acyclic graph (DAG) consistent with the data. A candidate reading of four recent preprints from cs.LG and stat.ML suggests this framing may be systematically misleading in three coupled ways: it suppresses structural ambiguity that is genuinely present in finite data; it treats causal mechanisms as opaque black boxes rather than recoverable functional forms; and it assumes stationarity in settings where latent regime switches render single-structure inference ill-posed. A fifth paper on discrete causal representations from heterogeneous domains further argues that multi-environment data offers identifiability leverage that single-environment optimization cannot exploit. Together, these works sketch a *candidate* architecture for causal discovery that is ensemble-first, mechanism-explicit, regime-aware, and multi-environment — though this reading is heuristic rather than derivational, since the papers do not share a common formalism, and the bridges between their contributions are argued by analogy rather than from shared proof machinery. The central falsifiable hypothesis is: **for any fixed dataset size, replacing point-estimate DAG optimization with an entropy-maximizing ensemble of plausible graphs, combined with closed-form mechanism recovery, will reduce the rate of spurious causal claims without sacrificing the recovery of true edges, provided regime non-stationarity and multi-environment structure are modeled explicitly.** A concrete falsification path is identified: hold fixed a benchmark such as the Sachs protein-signaling network, compare structural Hamming distance and mechanism-recovery fidelity between the point-estimate and ensemble approaches under controlled sample-size reduction, and test whether the ensemble's structural ambiguity estimates track the true uncertainty. Note that [corpus:arxiv:2606.06440] demonstrates results only on *linear* structural equation models, so this falsification path would additionally test whether the ensemble approach transfers to the nonlinear protein-signaling setting. Sources draw from stat.ML (causal atlases, Bayesian causal representations, Markov switching identifiability) and cs.LG (symbolic mechanism recovery), all from the last 30 days of the arXiv corpus. Limitations include abstract-only access, small demonstrated-dataset sizes in each individual paper, and the absence of a shared benchmark enabling direct comparison. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.02231, 2606.05942, 2606.06288, 2606.06440</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20592357"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260608_amazo_ensemble-mechanism-regime-causal-discovery-synthesis_v2.pdf",
+    "size": 72308,
+    "checksum": "md5:aa762de1363ba23a1b30fdad9b87dc0e"
+   }
+  ]
+ }
+}

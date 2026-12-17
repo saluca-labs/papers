@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773177",
+ "concept_doi": "10.5281/zenodo.20773176",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20773177",
+   "doi": "10.5281/zenodo.20773177",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20773177,
+  "recid": "20773177",
+  "conceptrecid": "20773176",
+  "doi": "10.5281/zenodo.20773177",
+  "conceptdoi": "10.5281/zenodo.20773176",
+  "created": "2026-06-20T11:03:22.250114+00:00",
+  "metadata": {
+   "title": "Proxy Ceilings and Measurement Floors: Roofline Benchmarking Rigor as a Structural Template for Statistical Evaluation Reliability",
+   "doi": "10.5281/zenodo.20773177",
+   "publication_date": "2026-06-20",
+   "description": "<p>Rigorous performance benchmarking in high-performance computing (HPC) and rigorous evaluation of large language model (LLM) judges face structurally analogous methodological challenges: both must characterize the upper bounds of achievable performance, guard against confounds that suppress or inflate measured results, and decompose aggregate scores into diagnostically meaningful components. This paper draws a cross-domain comparison—hedged explicitly as a *heuristic reading* rather than a formally derived equivalence—between the Cache-Aware Roofline Model (CARM) framework and emerging LLM judge evaluation benchmarks such as C2-Faith. We identify three candidate structural parallels: (1) the Roofline ceiling P = min(π, I·β) provides a deterministic, hardware-derived performance bound, while C2-Faith's controlled perturbation design empirically characterises an upper-bound detection performance—the two share a ceiling-bounding logic but differ fundamentally in derivation; (2) compiler dead-code elimination as a benchmarking confound in systems microbenchmarking is structurally analogous to benchmark contamination and shortcut exploitation in LLM judge evaluation; and (3) CARM's hierarchical decomposition of performance bounds across memory levels parallels, in motivation if not in formal grounding, proposals to decompose LLM faithfulness evaluation across output, step, and causal levels. We further ground the analysis in a formal treatment of Goodhart's Law, which demonstrates that proxy-measure failure severity depends critically on the tail distribution of the discrepancy between proxy and true goal—though the applicability of that formal result to LLM evaluation contexts is itself an open empirical question. All sources are preprints; claims are scoped accordingly. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2009.11224v1, 2406.09757v2, 2410.09638v1, 2603.05167v2, 2605.29740v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20773176"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_proxy-ceilings-and-measurement-floors-roofline-benchmarking-_v2.pdf",
+    "size": 74423,
+    "checksum": "md5:97e734c16482da922506091b4d954ca9"
+   }
+  ]
+ }
+}

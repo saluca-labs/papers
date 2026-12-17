@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20701370",
+ "concept_doi": "10.5281/zenodo.20700902",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20700903",
+   "doi": "10.5281/zenodo.20700903",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 0
+  },
+  {
+   "recid": "20701370",
+   "doi": "10.5281/zenodo.20701370",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20701370,
+  "recid": "20701370",
+  "conceptrecid": "20700902",
+  "doi": "10.5281/zenodo.20701370",
+  "conceptdoi": "10.5281/zenodo.20700902",
+  "created": "2026-06-15T11:10:14.227380+00:00",
+  "metadata": {
+   "title": "Threshold Dynamics in Social Systems: How Bistability, Re-entrant Phases, Monoculture Lock-In, Noise Correlation, and Coalition Catalysis Jointly Suggest a Candidate Framework for Tipping-Point Governance",
+   "doi": "10.5281/zenodo.20701370",
+   "publication_date": "2026-06-15",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Many consequential social systems — from adolescent substance use in schools, to hate-content propagation online, to algorithmic hiring, to collective estimation tasks — share a structural feature that is underappreciated in policy discourse: they are not monotonically responsive to intervention. Instead, they exhibit threshold dynamics, including bistability, re-entrant phase transitions, and lock-in equilibria, where the same parameter value can sustain radically different long-run outcomes depending on history, initial conditions, or the correlation structure of shared signals. This paper offers a heuristic reading, not a derivation, of five specific findings from recent arXiv preprints spanning physics.soc-ph, econ.TH, and cs.CY as a candidate structural pattern worth investigating. The five findings are: (1) the SCAR model of adolescent substance use demonstrates bistability between substance-free and high-use equilibria, with initiation and escalation governed by distinct thresholds [corpus:arxiv:2606.12564]; (2) online hate content exhibits re-entrant spreading phases as a function of hate-community density, meaning moderation can temporarily suppress but not eliminate systemic spread [corpus:arxiv:2605.21129]; (3) algorithmic monoculture in hiring produces correlated rejection outcomes across applicants at rates exceeding chance, a form of social lock-in [corpus:arxiv:2605.27371]; (4) production noise in collective estimation tasks creates persistent wrong consensus by amplifying correlated errors rather than increasing peer-following rates [corpus:arxiv:2605.30522]; and (5) coalition formation acts as a catalyst that allows systems trapped in suboptimal Nash equilibria to escape toward globally efficient configurations [corpus:arxiv:2606.07584]. The cross-domain analogy is conjectured to rest on a proposed shared mechanism: correlated inputs, whether social, algorithmic, or communicative, may shift effective thresholds and can trap systems in suboptimal attractors. This is a heuristic conjecture, not a demonstrated formal equivalence. The primary falsification path is to test whether interventions that decorrelate inputs (rather than reduce their magnitude) produce larger escapes from bad equilibria than magnitude-reduction interventions alone, across at least two of these domains in controlled or quasi-experimental settings. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.21129, 2605.25192, 2605.26703, 2605.27371, 2605.29621, 2605.29749, 2605.30522, 2605.31072, 2606.02348, 2606.05954, 2606.07584, 2606.09083, 2606.10631, 2606.11116, 2606.11692, 2606.12260, 2606.12564</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20700902"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260615_question_threshold-dynamics-social-systems-tipping-point-governance_v2.pdf",
+    "size": 68120,
+    "checksum": "md5:d82daa737bda4e620dc2586c5243f9d2"
+   }
+  ]
+ }
+}

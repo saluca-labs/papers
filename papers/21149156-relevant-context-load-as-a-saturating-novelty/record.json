@@ -1,0 +1,194 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21619046",
+ "concept_doi": "10.5281/zenodo.21149156",
+ "mirror": {
+  "status": "corrected",
+  "mode": "partial",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21149157",
+   "doi": "10.5281/zenodo.21149157",
+   "version": "1",
+   "publication_date": "2026-07-03",
+   "index": 0
+  },
+  {
+   "recid": "21619046",
+   "doi": "10.5281/zenodo.21619046",
+   "version": "v2",
+   "publication_date": "2026-07-27",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 21619046,
+  "recid": "21619046",
+  "conceptrecid": "21149156",
+  "doi": "10.5281/zenodo.21619046",
+  "conceptdoi": "10.5281/zenodo.21149156",
+  "created": "2026-07-28T14:35:42.104383+00:00",
+  "metadata": {
+   "title": "Relevant Context-Load as a Saturating Novelty Knob in Language Models: A Cross-Family Study",
+   "doi": "10.5281/zenodo.21619046",
+   "publication_date": "2026-07-27",
+   "description": "<p>Does the amount of relevant context in a language model's window act as a knob on the novelty of its output, and is there an optimal input-to-window ratio? Using a controlled ideation task with embedding-based novelty and multi-judge groundedness metrics across four models (gemma2:9b through a frontier model), we find: (1) relevant context injected as neutral reference &mdash; with no instruction to be original &mdash; reliably moves ideation off the mainstream answer, replicating across every family (+49% to +147%), with an isolation design ruling out the implicit-instruction confound; (2) the effect is a <em>saturating switch, not a tunable dial</em> &mdash; there is no optimal ratio, novelty saturating within a few hundred tokens of relevant context; and (3) this absolute threshold is scale-invariant, if anything earlier on the stronger model (~300 vs ~800 tokens).</p><p>A three-judge groundedness protocol (fast LLM, strong LLM, then a blinded human tiebreaker) finds groundedness flat across load (no coherence cost) and, as a second contribution, that automated LLM groundedness judges correlate near zero with a human rater and systematically over-rate on speculative ideation &mdash; manufacturing a spurious high-load 'erosion' that only the human pass caught. A cautionary result for LLM-as-judge evaluation.</p><p><strong>Scope:</strong> all evaluation rests on automated proxies plus a single generalist human rater; authoritative judgment of the ideas' quality, originality, and field-specific soundness would require domain experts in each area (a sleep scientist; product and business practitioners), flagged as the essential next step. Our metrics establish the load-response shape, not expert-graded creative value.</p><p><strong>Authorship:</strong> Cristian Ruvalcaba and the Saluca Agentic AI Research Team (Saluca LLC). Code and data: https://github.com/saluca-labs/context-load-novelty . Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction, and is credited as a contributor. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author, because authorship entails accountability that a model cannot hold.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": null
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC",
+     "type": "Other"
+    }
+   ],
+   "keywords": [
+    "large language models",
+    "in-context learning",
+    "context window",
+    "creativity",
+    "novelty",
+    "ideation",
+    "LLM-as-judge",
+    "prompt engineering",
+    "empirical evaluation"
+   ],
+   "version": "v2",
+   "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21149156"
+      }
+     }
+    ]
+   },
+   "notes": "v2 (2026-07-27). All three headline findings survive; the saturation result is additionally confirmed wrapper-free from a genuine 56-token baseline. Corrected: the saturation threshold is an upper bound (&lt;=441 measured tokens, not '~300'); the load axis was a chars/4 estimate running 19-47% low; the frontier model's context window is 1M not 200K, so saturation is ~0.04% of the window and the scale gap is 250x not 50x; temperature 0.7 applied only to the local model, the parameter being rejected on three of four models; model aliases were unpinned. Retracted: the within-family claim that stronger models show lower baseline drift (wrapper-free, the lowest belongs to the weakest model tested); the Claude-vs-local gap holds and strengthens. New: the vendor harness contributed ~26,565 tokens of unmeasured context to every v1 Claude generation, an intermediate wrapper maximises baseline variance, and in one domain the wrapper determined whether the model answered at all. See ERRATUM-v2.md."
+  },
+  "files": [
+   {
+    "filename": "ideas_slimharness_claude-fable-5_isolation.jsonl",
+    "size": 51198,
+    "checksum": "md5:ca517554a24376b9d0f3645e5317a4ed"
+   },
+   {
+    "filename": "paper_v2.pdf",
+    "size": 447641,
+    "checksum": "md5:0bec2cec9d750e2fcf6b863ff05372fc"
+   },
+   {
+    "filename": "ideas_wrapperfree_frontier_claude-fable-5.jsonl",
+    "size": 141345,
+    "checksum": "md5:723de8c6801bde977d280f9fee35a3d6"
+   },
+   {
+    "filename": "ideas_wrapperfree_isolation_claude-haiku-4-5.jsonl",
+    "size": 53494,
+    "checksum": "md5:06ff94fff0fb326de15369221c6918c1"
+   },
+   {
+    "filename": "ideas_wrapperfree_frontier_claude-opus-5.jsonl",
+    "size": 194447,
+    "checksum": "md5:fc60e48a65f65cd0b6cc22d3c0a04ccf"
+   },
+   {
+    "filename": "paper.md",
+    "size": 25861,
+    "checksum": "md5:969b70db351c00466dc92f63eee1cd56"
+   },
+   {
+    "filename": "ERRATUM-v2.md",
+    "size": 11449,
+    "checksum": "md5:e59defee6cdd0d7e34052cdbb94acffc"
+   },
+   {
+    "filename": "fig1_v2_three_way.png",
+    "size": 49052,
+    "checksum": "md5:768bf712ceef2fbe4bf39f8a4dbf8eae"
+   },
+   {
+    "filename": "fig3_v2_frontier.png",
+    "size": 121022,
+    "checksum": "md5:4d7851c53ddf27024614f370b3f15711"
+   },
+   {
+    "filename": "ideas_wrapperfree_isolation_claude-fable-5.jsonl",
+    "size": 46058,
+    "checksum": "md5:7faa9d725783d15cd817d24ba2b21182"
+   },
+   {
+    "filename": "rerun_erratum.py",
+    "size": 8067,
+    "checksum": "md5:c43573f5becf2e822921db340443ec6b"
+   },
+   {
+    "filename": "make_figures_v2.py",
+    "size": 8384,
+    "checksum": "md5:94e822d3b72bfdbd5f930e8561dea254"
+   },
+   {
+    "filename": "compare_three_way.py",
+    "size": 7440,
+    "checksum": "md5:21dd0dda6f798becbb2b089ebf39ccd5"
+   },
+   {
+    "filename": "compare_harness_erratum.py",
+    "size": 6111,
+    "checksum": "md5:7308e39768b95125be508c72d2e781da"
+   },
+   {
+    "filename": "ideas_wrapperfree_isolation_claude-opus-4-8.jsonl",
+    "size": 54808,
+    "checksum": "md5:5f672199da624019aa76b9b150ea8fce"
+   },
+   {
+    "filename": "ideas_wrapperfree_isolation_claude-opus-5.jsonl",
+    "size": 65110,
+    "checksum": "md5:ef05469152ffd00982ae563cd5a0071f"
+   },
+   {
+    "filename": "ideas_slimharness_claude-haiku-4-5_isolation.jsonl",
+    "size": 43055,
+    "checksum": "md5:26edcbbcb97564814bc78d92a21e62d6"
+   },
+   {
+    "filename": "ideas_slimharness_claude-opus-4-8_isolation.jsonl",
+    "size": 44546,
+    "checksum": "md5:f57e78635508f630c1ce7fae09178a01"
+   },
+   {
+    "filename": "ideas_slimharness_claude-opus-5_isolation.jsonl",
+    "size": 49850,
+    "checksum": "md5:bc384e705a044f3de91653562652c833"
+   },
+   {
+    "filename": "arm_c_wrapperfree.py",
+    "size": 11712,
+    "checksum": "md5:d1ea553919fe8d691fa513ef533a32ff"
+   }
+  ]
+ }
+}

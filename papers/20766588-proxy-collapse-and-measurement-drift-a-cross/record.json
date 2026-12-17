@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773237",
+ "concept_doi": "10.5281/zenodo.20766588",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20766589",
+   "doi": "10.5281/zenodo.20766589",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20773237",
+   "doi": "10.5281/zenodo.20773237",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773237,
+  "recid": "20773237",
+  "conceptrecid": "20766588",
+  "doi": "10.5281/zenodo.20773237",
+  "conceptdoi": "10.5281/zenodo.20766588",
+  "created": "2026-06-20T11:11:44.683923+00:00",
+  "metadata": {
+   "title": "Proxy Collapse and Measurement Drift: A Cross-Domain Synthesis of Benchmarking Pathologies Across ML Evaluation, Formal Verification, and HPC Performance Modeling",
+   "doi": "10.5281/zenodo.20773237",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Benchmarks are proxies: they stand in for constructs we cannot measure directly. Across machine learning evaluation, formal verification, and high-performance computing (HPC) performance modeling, independent research communities have documented a structurally similar problem—the proxy measure diverges from the target construct under optimization pressure or instrument contamination, degrading the benchmark's validity. This paper offers a *heuristic reading* of four preprint sources to identify a shared pathology we call proxy collapse: the decoupling of a measurable score from the underlying capability or performance it was designed to track. We ground the reading in three distinct mechanisms documented across these domains: (1) Goodhart's Law dynamics, formalized by El-Mhamdi and Hoang (2024) as a tail-distribution-dependent decoupling of proxy M from goal G; (2) instrument contamination, where the measurement apparatus itself distorts the quantity being measured—instantiated as compiler dead-code elimination in HPC benchmarking and as benchmark contamination in LLM evaluation; and (3) construct-validity limitations, where a proxy mechanically satisfies formal criteria while failing to capture user intent, documented in verification-aware language benchmarking and LLM judge evaluation. We explicitly scope the analogies, note where primary sources do not establish cross-domain connections, and identify one shared design response—isolation of the measurement apparatus from the system under test—that appears independently in at least two domains. The El-Mhamdi and Hoang preprint is a preprint that has not undergone formal peer review; the Czaja et al. roofline preprint is similarly unreviewed and addresses a 1D roofline formulation only.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2009.11224v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20766588"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_proxy-collapse-and-measurement-drift-a-cross-domain-synthesi_v2.pdf",
+    "size": 72679,
+    "checksum": "md5:4a14e036fa8553623a58798e577e92a4"
+   }
+  ]
+ }
+}

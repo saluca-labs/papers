@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20701362",
+ "concept_doi": "10.5281/zenodo.20700897",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20700898",
+   "doi": "10.5281/zenodo.20700898",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 0
+  },
+  {
+   "recid": "20701362",
+   "doi": "10.5281/zenodo.20701362",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20701362,
+  "recid": "20701362",
+  "conceptrecid": "20700897",
+  "doi": "10.5281/zenodo.20701362",
+  "conceptdoi": "10.5281/zenodo.20700897",
+  "created": "2026-06-15T11:10:04.345495+00:00",
+  "metadata": {
+   "title": "Deformation, Rigidity, and Canonical Structure: How Twist Deformations, Quiver Classification, Canonical Bases, Derivation Internality, and Cocompletion Jointly Constrain the Architecture of Quantum Algebraic Structures",
+   "doi": "10.5281/zenodo.20701362",
+   "publication_date": "2026-06-15",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>This paper proposes a candidate structural reading of five recent results in quantum algebra and related categorical frameworks, arguing that they jointly illuminate a single organizing tension: the interplay between *deformation flexibility* and *rigidity constraints* in the architecture of quantum algebraic structures. The five primary sources, drawn from arXiv categories math.QA and math.CT (last 30 days), are: (1) a theory of twist deformations for Hopf coquasigroups [corpus:arxiv:2606.13212v1]; (2) a quiver classification of coquasi-Hopf algebras with the Chevalley property, including applications to tensor categories [corpus:arxiv:2606.10946v1]; (3) a quantum current algebra with canonical bases and a rigidity theorem for module restriction [corpus:arxiv:2606.08937v1]; (4) a proof that every derivation of a simple rational vertex operator algebra of CFT type is inner [corpus:arxiv:2606.05854v2]; and (5) a cocompletion theorem for non-abelian vertex tensor categories [corpus:arxiv:2606.07987v1]. We argue — as a *heuristic reading*, not a derivation from a shared formalism — that these results collectively probe the boundary between what can be deformed and what is structurally locked in quantum algebraic settings: deformation procedures produce genuinely new non-commutative, non-cocommutative objects, while rigidity theorems (canonical bases, derivation internality, module restriction) constrain how far deformation can propagate before structure is forced. A sixth result on the strong identity condition for vertex operator algebras [corpus:arxiv:2606.05965v1] is included as a weakly-connected addendum. The primary falsification path for the overall thesis is the construction of a simple rational VOA admitting an outer derivation, or a Hopf coquasigroup twist that destroys all canonical basis properties — either would sever the proposed deformation-rigidity duality. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.02269v2, 2606.05524v1, 2606.05854v2, 2606.05965v1, 2606.07987v1, 2606.08937v1, 2606.09467v1, 2606.10946v1, 2606.13212v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20700897"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260615_mister-terrific_deformation-rigidity-quantum-algebraic-structures_v2.pdf",
+    "size": 74414,
+    "checksum": "md5:b31c0f9a2f3c68faa38b61706e4700c6"
+   }
+  ]
+ }
+}

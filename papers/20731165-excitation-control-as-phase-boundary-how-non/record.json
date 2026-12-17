@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20731649",
+ "concept_doi": "10.5281/zenodo.20731165",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20731166",
+   "doi": "10.5281/zenodo.20731166",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20731649",
+   "doi": "10.5281/zenodo.20731649",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20731649,
+  "recid": "20731649",
+  "conceptrecid": "20731165",
+  "doi": "10.5281/zenodo.20731649",
+  "conceptdoi": "10.5281/zenodo.20731165",
+  "created": "2026-06-17T11:10:42.809252+00:00",
+  "metadata": {
+   "title": "Excitation Control as Phase Boundary: How Non-Hermitian Criticality, Topological Defect Production, Categorical Symmetry Breaking, Rydberg Quantum Simulation, and Strain-Tunable Transport Jointly Constrain a Candidate Framework for Microscopic Phase Boundary Identification",
+   "doi": "10.5281/zenodo.20731649",
+   "publication_date": "2026-06-17",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring obstacle in quantum many-body physics is the identification of phase boundaries from microscopic, experimentally accessible quantities rather than from effective field-theoretic arguments applied post hoc. This synthesis examines five specific findings from recent cond-mat.str-el, cond-mat.dis-nn, cond-mat.mes-hall, and physics.atom-ph preprints and argues — as a heuristic reading, not a derivation — that they converge on a possible shared structural pattern: phase boundaries may be more sharply located when excitation production, spectral topology, or symmetry-defect statistics can be directly controlled or measured at the microscopic level. The sources span (i) non-Hermitian delocalization realizing random Dirac criticality in 1D under periodic boundary conditions via spectral winding [corpus:arxiv:2606.12089], (ii) protocol-dependent SPT order emergence governed by Kibble-Zurek defect suppression in an exactly solvable integrable model [corpus:arxiv:2606.11303], (iii) categorical symmetry structure encoding deconfined quantum critical points beyond the Landau paradigm [corpus:arxiv:2606.05856], (iv) a constrained Rydberg spin chain whose phase diagram is fully resolved by DMRG and exact factorization lines [corpus:arxiv:2605.27166], and (v) strain-tunable bandgap and doping in carbon nanotube quantum dots as a direct mechanical handle on transport phase boundaries — the most weakly connected of the five primary sources, retained as a concrete experimental illustration rather than a mechanistic parallel [corpus:arxiv:2606.12180]. Two additional sources serve supporting roles: the non-Hermitian interacting SSH model demonstrating that exceptional-point proximity amplifies charge-density-wave instabilities under open boundary conditions [corpus:arxiv:2606.06466], and the Localization Landscape Theory analysis on the Bethe lattice distinguishing percolation from Anderson-transition criticality [corpus:arxiv:2605.29745]. The central falsification path is concrete: if SPT order can be produced by sudden quench protocols in systems where excitation density is independently controlled (e.g., via post-selection or feedback cooling), the excitation-suppression mechanism claimed in [corpus:arxiv:2606.11303] would require revision. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27166, 2605.29745, 2606.04958, 2606.05856, 2606.06343, 2606.06432, 2606.06466, 2606.09759, 2606.11048, 2606.11060, 2606.11303, 2606.12089, 2606.12180</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20731165"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_the-atom_excitation-control-phase-boundary-microscopic-diagnostics_v2.pdf",
+    "size": 71237,
+    "checksum": "md5:8e98a29d21350c13a9d5593bd61a8bd3"
+   }
+  ]
+ }
+}

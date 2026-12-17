@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783696",
+ "concept_doi": "10.5281/zenodo.20782691",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20782692",
+   "doi": "10.5281/zenodo.20782692",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  },
+  {
+   "recid": "20783696",
+   "doi": "10.5281/zenodo.20783696",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20783696,
+  "recid": "20783696",
+  "conceptrecid": "20782691",
+  "doi": "10.5281/zenodo.20783696",
+  "conceptdoi": "10.5281/zenodo.20782691",
+  "created": "2026-06-21T11:02:35.988982+00:00",
+  "metadata": {
+   "title": "Variance Reduction Principles Across Generative Inference: Antithetic Sampling, Amortized Proposals, and Diffusion-Augmented Reasoning Chains",
+   "doi": "10.5281/zenodo.20783696",
+   "publication_date": "2026-06-21",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Several recent preprints, spanning diffusion generative models, sequential Monte Carlo (SMC) inference, chain-of-thought (CoT) reasoning in large language models (LLMs), and continual learning, independently engage with a shared structural problem: how to obtain lower-variance, higher-quality samples from complex distributions without proportionally increasing computational cost. This paper offers a **heuristic reading**—not a formal derivation—of these lines of work through the lens of classical variance-reduction principles from Monte Carlo statistics: antithetic variates, amortized proposal learning, and structured noise. We examine: (1) antithetic noise in diffusion models, where pairing Gaussian noise $z$ with $-z$ yields strongly negatively correlated samples across architectures and schedules, with the authors conjecturing (not proving) an approximate affine antisymmetry in score functions; (2) learned SMC proposals via inference networks that amortize the cost of constructing good importance distributions for directed graphical models; (3) diffusion-augmented CoT generation (DiffCoT), which uses a sliding window with causal noise masks to enable revision of earlier reasoning steps; and (4) power-distribution sampling for base LLMs. We identify structural analogies among these approaches while carefully delimiting where the analogy is grounded in cited evidence and where extension to new domains remains speculative. All cited sources are preprints; none of the cross-domain analogies developed here constitutes a proven equivalence. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20782691"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260621_variance-reduction-principles-across-generative-inference-an_v2.pdf",
+    "size": 75651,
+    "checksum": "md5:411b1e67876a72a5ac56d2e3ca8ec89b"
+   }
+  ]
+ }
+}

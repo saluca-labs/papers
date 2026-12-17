@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20642334",
+ "concept_doi": "10.5281/zenodo.20641834",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20641835",
+   "doi": "10.5281/zenodo.20641835",
+   "version": null,
+   "publication_date": "2026-06-11",
+   "index": 0
+  },
+  {
+   "recid": "20642334",
+   "doi": "10.5281/zenodo.20642334",
+   "version": null,
+   "publication_date": "2026-06-11",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20642334,
+  "recid": "20642334",
+  "conceptrecid": "20641834",
+  "doi": "10.5281/zenodo.20642334",
+  "conceptdoi": "10.5281/zenodo.20641834",
+  "created": "2026-06-11T11:11:01.240333+00:00",
+  "metadata": {
+   "title": "Phase-Reduction Hierarchy Meets Structural Heterogeneity: How Higher-Order Coupling Selection Rules, Dead Zones, Adaptive Delays, and Hypergraph Topology Jointly Determine Collective Oscillator Behavior Beyond the Standard Kuramoto Paradigm",
+   "doi": "10.5281/zenodo.20642334",
+   "publication_date": "2026-06-11",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>The Kuramoto model and its pairwise mean-field descendants have dominated the theoretical treatment of coupled oscillators for decades. Yet a cluster of recent preprints from nlin.AO and math.DS collectively identifies at least four distinct structural mechanisms that push collective behavior outside the regime where standard Kuramoto analysis applies: (1) symmetry-based selection rules that constrain which higher-order phase couplings are physically admissible [corpus:arxiv:2606.04904]; (2) dead-zone gating that modulates phase-response sensitivity and can destabilize otherwise-stable synchronous states [corpus:arxiv:2605.29167]; (3) adaptive axonal delays that are reported to drive frequency-selective attractor formation [corpus:arxiv:2605.23520]; and (4) hypergraph topology in which finite-size eigenvector–triadic correlations shift the critical coupling for bistability away from mean-field predictions [corpus:arxiv:2605.24701]. Two further results sharpen the picture: second-order phase reduction applied to Stuart-Landau oscillators with two-group structure reveals dynamical states—bistability between synchronous modes and three-cluster solutions—that are strictly invisible to first-order theory [corpus:arxiv:2606.04668], and adversarial kick analysis shows that perturbation sensitivity near the critical coupling is finite and coupling-independent (in the thermodynamic limit with Lorentzian frequency distributions), exposing an asymmetry between synchronization enhancement and suppression [corpus:arxiv:2605.14492]. **This is a heuristic reading, not a derivation:** the six papers share vocabulary and phase-space geometry but do not share a single unified formalism. Our thesis is that these findings collectively identify *phase-reduction order*, *response gating*, *delay plasticity*, and *interaction topology* as four semi-independent design axes that jointly determine which collective states are accessible and which bifurcations are observable. The primary falsification path is concrete: a numerical sweep of the second-order phase-reduced model on a hypergraph with dead zones and adaptive delays should produce qualitatively richer bifurcation diagrams than any single-axis variant; if the diagrams collapse to first-order Kuramoto predictions, the proposed multi-axis interaction is not operative. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.14492, 2605.21806, 2605.23520, 2605.24701, 2605.29167, 2606.00149, 2606.04668, 2606.04904, 2606.06796, 2606.10957</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20641834"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260611_vibe_phase-reduction-hierarchy-oscillator-collective-states_v2.pdf",
+    "size": 68381,
+    "checksum": "md5:a0daa3f71b5e596f545c3a881f736356"
+   }
+  ]
+ }
+}

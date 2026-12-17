@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20541077",
+ "concept_doi": "10.5281/zenodo.20540638",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20540639",
+   "doi": "10.5281/zenodo.20540639",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 0
+  },
+  {
+   "recid": "20541077",
+   "doi": "10.5281/zenodo.20541077",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20541077,
+  "recid": "20541077",
+  "conceptrecid": "20540638",
+  "doi": "10.5281/zenodo.20541077",
+  "conceptdoi": "10.5281/zenodo.20540638",
+  "created": "2026-06-04T11:09:36.033566+00:00",
+  "metadata": {
+   "title": "Stoichiometric Constraints, Topological Signatures, and Slow Dynamical Coordinates: How Elemental, Network, and Epigenetic Constraints Jointly Filter Biological State Space",
+   "doi": "10.5281/zenodo.20541077",
+   "publication_date": "2026-06-04",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A candidate reading of recent preprints in molecular network biology, population ecology, and genomics reveals a structural pattern worth investigating: biological systems across scales appear to operate under layered constraint hierarchies in which elemental stoichiometry, network topology, and slow epigenetic dynamics each independently filter the accessible regions of biological state space, and their combined action may explain the characteristic sparseness, modularity, and bistability observed in living systems. This is a heuristic reading, not a formal derivation from a shared mathematical framework. The synthesis draws on seven primary sources spanning q-bio.MN, q-bio.PE, q-bio.GN, and q-bio.BM. From q-bio.BM, elemental stoichiometry is proposed as an ecological biosignature because life occupies a statistically narrow, heteroatom-enriched region of an estimated 10⁶⁰-compound chemical space [corpus:arxiv:2605.19252]; the abstract notes that realising this as a discriminatory tool requires standardised methods for data collection not yet fully developed. From q-bio.MN, metabolic networks in marine microbiomes show modularity excess over null models of approximately ΔQ ~ 0.15–0.40, consistent with cost-minimization principles [corpus:arxiv:2605.05254]; autocatalytic network formalisms (RAF sets and stoichiometric autocatalysis) are shown to be mathematically less disparate than previously assumed, with the proof establishing that any RAF is stoichiometrically autocatalytic but not necessarily the converse [corpus:arxiv:2605.25523]; and DNA methylation is recast as a slow dynamical coordinate that autonomously reshapes expression landscapes rather than merely stabilizing them, based on minimal ODE and stochastic simulation models whose genome-scale generality is open [corpus:arxiv:2605.14562]. From q-bio.GN, renormalization-group-inspired extraction of transcription-factor binding sites reveals condition-dependent regulatory architectures [corpus:arxiv:2605.19071]. From q-bio.PE, interaction strengths in ecological communities follow a skewed-weak, Pareto-tailed-strong (SWAPS) distribution whose emergence accompanies increases in diversity and complexity [corpus:arxiv:2605.17220]. From q-bio.MN, topological data analysis of cancer protein networks identifies structurally relevant driver genes through persistent homology [corpus:arxiv:2605.11450]. The central falsifiable claim is that the three constraint layers—elemental composition, network modularity excess, and slow epigenetic dynamics—are not independent: elemental constraints on catalytic chemistry should predict the boundary conditions within which modularity excess and methylation-mediated landscape reshaping are physically achievable. A concrete falsification path is named in each synthesis subsection. The ecological-scale SWAPS bridge is treated as a weakly-connected addendum rather than a main synthesis finding. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.05254, 2605.07433, 2605.11450, 2605.14562, 2605.16781, 2605.17220, 2605.19071, 2605.19252, 2605.21945, 2605.25523, 2605.29958</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20540638"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260604_beast-boy_elemental-network-epigenetic-constraint-hierarchy-biological-state-space_v2.pdf",
+    "size": 77215,
+    "checksum": "md5:f5a5535a2d18048ae34e3cb1ad3386d0"
+   }
+  ]
+ }
+}

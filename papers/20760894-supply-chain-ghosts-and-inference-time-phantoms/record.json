@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760896",
+ "concept_doi": "10.5281/zenodo.20760894",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20760895",
+   "doi": "10.5281/zenodo.20760895",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20760896",
+   "doi": "10.5281/zenodo.20760896",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20760896,
+  "recid": "20760896",
+  "conceptrecid": "20760894",
+  "doi": "10.5281/zenodo.20760896",
+  "conceptdoi": "10.5281/zenodo.20760894",
+  "created": "2026-06-19T11:03:54.091612+00:00",
+  "metadata": {
+   "title": "Supply-Chain Ghosts and Inference-Time Phantoms: How Attacker-Controlled Artifacts Exploit the Trust Boundary Between AI Systems and Their Inputs",
+   "doi": "10.5281/zenodo.20760896",
+   "publication_date": "2026-06-19",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Modern AI-augmented systems — coding agents, LLM-based applications, multimodal inference pipelines, and agentic skill ecosystems — share a structural vulnerability that has received insufficient unified treatment: they consume attacker-reachable artifacts (code, skills, prompts, embeddings, memory entries, model weights, tool contracts) and act on them with varying degrees of trust. This paper synthesises seven recent arXiv findings from cs.CR to argue — as a **heuristic reading, not a formal derivation** — that a coherent **artifact-trust boundary** is the common failure surface, and that attacks succeed by corrupting artifacts *before* or *at* the point where the consuming system assigns trust, not necessarily by defeating the system's internal reasoning. The attacker model throughout is a **supply-chain or retrieval-path adversary**: an entity who can place or modify an artifact that a downstream AI system will consume without adequate provenance verification. We trace this pattern across: malicious skill injection via auxiliary resources [corpus:arxiv:2606.19191v1]; indirect prompt injection in code contexts [corpus:arxiv:2606.19235v1]; multimodal hidden instructions in agent skill scanners [corpus:arxiv:2606.18198v1]; dynamic malicious skills embedded in documentation [corpus:arxiv:2606.16287v1]; multi-session memory poisoning in RAG agents [corpus:arxiv:2606.12703v1] and [corpus:arxiv:2606.12655v1]; and tool-contract integrity as the load-bearing assumption in causal-gating defences [corpus:arxiv:2606.18550v1]. We define the **artifact-trust gap** as the interval between artifact creation and the system's decision to act on its contents, during which provenance is unverified. We propose three concrete falsification paths. The thesis does not imply that any single defence closes all instances of this gap; it implies that defences scoped to a single artifact modality will be bypassed by adversaries who pivot to an adjacent modality. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.12655v1, 2606.12703v1, 2606.13563v1, 2606.15899v1, 2606.16287v1, 2606.16349v1, 2606.16372v1, 2606.16473v1, 2606.16646v1, 2606.16852v1, 2606.17358v1, 2606.17467v1, 2606.18198v1, 2606.18530v1, 2606.18550v1, 2606.18599v1, 2606.18996v1, 2606.19191v1, 2606.19235v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20760894"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_black-lightning_artifact-trust-gap-ai-supply-chain-attacks_v2.pdf",
+    "size": 69156,
+    "checksum": "md5:8ba41bef7c515909f943fb78a6851597"
+   }
+  ]
+ }
+}

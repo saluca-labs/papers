@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520082",
+ "concept_doi": "10.5281/zenodo.20519735",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519736",
+   "doi": "10.5281/zenodo.20519736",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520082",
+   "doi": "10.5281/zenodo.20520082",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520082,
+  "recid": "20520082",
+  "conceptrecid": "20519735",
+  "doi": "10.5281/zenodo.20520082",
+  "conceptdoi": "10.5281/zenodo.20519735",
+  "created": "2026-06-03T04:06:57.051398+00:00",
+  "metadata": {
+   "title": "Mechanism Before Metric: How Process-Outcome Decoupling Exposes the Hidden Failure Modes of Agentic AI Evaluation",
+   "doi": "10.5281/zenodo.20520082",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural problem haunts the evaluation of agentic AI systems: the metrics used to declare success measure outcomes while remaining largely blind to the processes that produce them. This paper offers a **heuristic reading**—not a formal derivation—of findings from six recent preprints spanning clinical decision-making agents, long-horizon data analysis, multi-hop retrieval, continual learning, behavioral trajectory tracking, and multimodal oncology modeling. The reading argues that **process-outcome decoupling**—the systematic divergence between what an agent achieves and how it achieves it—is not a measurement inconvenience but a signal worth attending to, because it is consistent with the presence of failure modes that only become visible when the acquisition and reasoning process is observed directly. We draw on specific empirical findings: the strongest clinical agent in ClinEnv achieves 0.31 decision F1 while exhibiting a 3:1 ratio between diagnosis recovery and management action quality [corpus:arxiv:2606.02568]; the best long-horizon data analysis agent reaches only 48.45% average accuracy with performance dropping 47 points from early to late turns, and the authors report that additional agent steps do not improve this [corpus:arxiv:2605.30434]; multimodal oncology models can achieve accurate predictions while DECAT's rule-based diagnostic procedure suggests they may be learning confounders rather than shared biology across modalities, with the caveat that the diagnostic procedure itself may have failure modes [corpus:arxiv:2605.31504]; and behavioral configuration files can be tracked for trait drift with 91.2% sign classification accuracy on a small evaluation set of 68 labeled skill diff pairs for a single trait dimension, making previously invisible behavioral evolution measurable within that narrow scope [corpus:arxiv:2606.02536]. The falsification path for our central thesis is direct: if process-aware metrics and outcome metrics were found to be highly correlated across a large, diverse set of agentic tasks, the added cost of process evaluation would be unjustified. Current evidence is consistent with the opposite, though it is drawn from a small and potentially unrepresentative corpus. We also draw on findings from continual learning evaluation [corpus:arxiv:2606.02461] to characterize structural conditions under which decoupling may be most severe; a related benchmark on CAPTCHA-boundary agent testing [corpus:arxiv:2606.02449] is discussed separately in an addendum as a more loosely connected case. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30434, 2605.31504, 2606.02449, 2606.02461, 2606.02536, 2606.02568</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519735"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260602_amazo_process-outcome-decoupling-agentic-ai-evaluation_v2.pdf",
+    "size": 72710,
+    "checksum": "md5:2ae0f65df663d1f3e8ccd971746cf95d"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20678597",
+ "concept_doi": "10.5281/zenodo.20678259",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20678260",
+   "doi": "10.5281/zenodo.20678260",
+   "version": null,
+   "publication_date": "2026-06-13",
+   "index": 0
+  },
+  {
+   "recid": "20678597",
+   "doi": "10.5281/zenodo.20678597",
+   "version": null,
+   "publication_date": "2026-06-13",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20678597,
+  "recid": "20678597",
+  "conceptrecid": "20678259",
+  "doi": "10.5281/zenodo.20678597",
+  "conceptdoi": "10.5281/zenodo.20678259",
+  "created": "2026-06-13T11:09:55.358825+00:00",
+  "metadata": {
+   "title": "Single-Pass Intelligence: How Amortized Optimization, Resolution-Agnostic Encoding, Morphology-Aware Conditioning, Generative Augmentation, and Dimensionality Reduction Jointly Define a Candidate Framework for Inference Efficiency in Medical Signal and Image Analysis",
+   "doi": "10.5281/zenodo.20678597",
+   "publication_date": "2026-06-13",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A structural pattern is emerging across recent signal and image processing literature: the computational bottleneck in medical analysis pipelines is not primarily the forward-pass inference cost, but rather the *iterative overhead* introduced by preprocessing standardization, black-box optimization loops, and brute-force dimensionality traversal. This paper synthesizes five findings from the eess.SP and eess.IV arXiv corpus (May–June 2026) into a candidate framework we term **single-pass intelligence** — a heuristic reading, not a formal derivation, of how amortized computation, native-space encoding, subject-conditioned representation, generative data synthesis, and conjugate-gradient channel construction collectively address the same structural bottleneck from complementary directions. Specifically, we draw on: (1) amortized neural optimization for signal integrity design space exploration that eliminates iterative black-box search via differentiable surrogates [corpus:arxiv:2606.07463]; (2) resolution-agnostic voxel-level fMRI encoding that bypasses destructive spatial standardization [corpus:arxiv:2606.11500]; (3) morphology-enhanced, demographically conditioned PPG-to-blood-pressure estimation that reduces estimation error by up to 50% compared with prior baselines [corpus:arxiv:2606.11125]; (4) synthetic lesional MRI augmentation for low-data focal cortical dysplasia detection that improves model confidence at true lesion sites [corpus:arxiv:2606.07381]; and (5) conjugate-gradient channel construction for ideal observer approximation in high-dimensional medical imaging tasks [corpus:arxiv:2605.29415]. A sixth source on multi-channel speech separation [corpus:arxiv:2606.09677] is discussed as a weakly connected addendum. The central falsifiable claim is: *pipelines that replace iterative standardization or search with amortized, geometry-preserving single-pass mappings will exhibit lower preprocessing cost and competitive or superior downstream task accuracy relative to iterative baselines, measurable by ablating the amortized component and re-running benchmarks on the same datasets.* Each subsection closes with a specific falsification experiment. This synthesis is a candidate structural reading, not an established result. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29415, 2606.07381, 2606.07463, 2606.09677, 2606.11107, 2606.11125, 2606.11500</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20678259"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260613_static-shock_single-pass-intelligence-medical-signal-image-analysis_v2.pdf",
+    "size": 72578,
+    "checksum": "md5:acf391ce745f50cfb0160cea5ffda60a"
+   }
+  ]
+ }
+}

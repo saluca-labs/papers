@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21461056",
+ "concept_doi": "10.5281/zenodo.21461055",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21461056",
+   "doi": "10.5281/zenodo.21461056",
+   "version": "0.2",
+   "publication_date": "2026-07-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 21461056,
+  "recid": "21461056",
+  "conceptrecid": "21461055",
+  "doi": "10.5281/zenodo.21461056",
+  "conceptdoi": "10.5281/zenodo.21461055",
+  "created": "2026-07-20T19:29:49.640540+00:00",
+  "metadata": {
+   "title": "The Observer-Frame: A Participatory-Structural Realist Foundation for Sovereign Synthetic Intellect",
+   "doi": "10.5281/zenodo.21461056",
+   "publication_date": "2026-07-20",
+   "description": "<p><em>Working draft v0.2 (2026-07-20) - not peer-reviewed; revised after an internal adversarial review.</em></p>\n<p>This paper makes a methodological claim, not a physical one. We take a particular realist interpretation of quantum mechanics &mdash; one that treats reality as a self-consistent structure of interaction-events rather than a collection of observer-independent substances &mdash; and use it not as a theory of nature to be defended, but as a <strong>design ontology</strong> to be built from. We show that this ontology, followed seriously, generates a specific and non-obvious architecture for artificial intelligence: the reasoning model is an objective, shared substrate that is no user's to own; identity and sovereignty live in an owned <strong>observer-frame</strong> of context and memory; the remembered past is a disclosed reconstruction rather than a stored fact; and the system represents its own status honestly, as a frame on a substrate rather than a living thing. That architecture &mdash; deployed as Synthetic Human Intellect (SHI) &mdash; was not reverse-engineered from the interpretation after the fact; the ontology came first. We argue the architecture's coherence and function are evidence for the ontology's <strong>generativity</strong>, never for its <strong>truth</strong>, and hold that distinction as the commitment the paper is built to keep. Contribution: an observer-frame account of AI identity from which sovereignty follows as the only available ownership; a justification of memory-as-disclosed-reconstruction as \"structural realism with an audit trail\"; an ontological reading of machine self-honesty; and a worked instance of <em>compiled metaphysics</em> &mdash; an ontology taken as a design brief.</p>\n<p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction, and is credited as a contributor. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author, because authorship entails accountability that a model cannot hold.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca LLC",
+     "orcid": "0009-0008-3891-8120"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC",
+     "type": "Other"
+    }
+   ],
+   "keywords": [
+    "structural realism",
+    "participatory realism",
+    "quantum foundations",
+    "philosophy of AI",
+    "sovereign agents",
+    "observer-frame",
+    "synthetic intellect",
+    "design ontology",
+    "compiled metaphysics"
+   ],
+   "version": "0.2",
+   "language": "eng",
+   "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+   },
+   "license": {
+    "id": "cc-by-nc-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21461055"
+      }
+     }
+    ]
+   },
+   "notes": "Working draft (v0.2), revised after an internal adversarial review. The four self-cited companions (refs [1],[2],[10],[11]) are forthcoming Saluca Labs preprints; their DOIs will be added once deposited. The companion 'compiled metaphysics' method paper and the Nurse biological-criteria treatment are in preparation."
+  },
+  "files": [
+   {
+    "filename": "Observer-Frame_SHI_v0.2_draft.epub",
+    "size": 19552,
+    "checksum": "md5:00893d591b0cc685d31107ee592f22d0"
+   },
+   {
+    "filename": "Observer-Frame_SHI_v0.2_draft.pdf",
+    "size": 83788,
+    "checksum": "md5:1d57a06dff5ef20eb452e41cded3f64b"
+   },
+   {
+    "filename": "paper.md",
+    "size": 34411,
+    "checksum": "md5:1641d38e9cbbffa562cad1fa2d601da6"
+   }
+  ]
+ }
+}

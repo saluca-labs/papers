@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981437",
+ "concept_doi": "10.5281/zenodo.20525498",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525499",
+   "doi": "10.5281/zenodo.20525499",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20525998",
+   "doi": "10.5281/zenodo.20525998",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  },
+  {
+   "recid": "22981437",
+   "doi": "10.5281/zenodo.22981437",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981437,
+  "recid": "22981437",
+  "conceptrecid": "20525498",
+  "doi": "10.5281/zenodo.22981437",
+  "conceptdoi": "10.5281/zenodo.20525498",
+  "created": "2026-09-26T20:57:39.995094+00:00",
+  "metadata": {
+   "title": "Deliberate Topology Selection as a First-Class Design Variable: How Multi-Agent Systems Learn When to Reconfigure, Prune, and Restructure Communication Graphs",
+   "doi": "10.5281/zenodo.22981437",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>This version corrects the synthesis after one of its sources was withdrawn. arXiv:2605.29612 (CONCAT) was withdrawn by its authors on 2026-09-22 because a potential issue in its repeated-run evaluation \"may have caused unintended prompt overlap across runs and affected the reported results\". The previous version used that preprint's efficiency and latency results as the evidence for its section on confidence-weighted pruning. Those results are removed, that section is now marked as an untested hypothesis, and the Abstract, Conclusion and Limitations note the withdrawal. The other findings are unchanged. This version corrects specific citation errors found by an automated check and confirmed by hand; it has not had a full claim-by-claim audit. The full list of corrections is at the top of the PDF.</strong></p><p>Multi-agent systems (MAS) built on large language models (LLMs) have converged on a common assumption: that the communication topology connecting agents is either fixed at design time or left entirely to unconstrained dynamic negotiation. This paper argues, through a heuristic reading of seven recent arXiv preprints spanning cs.MA, cs.DC, and cs.NI, that this binary is a false dichotomy, and that the most effective systems in the corpus share a structural pattern we call <em>deliberate topology selection</em>: the explicit, policy-guided choice of which edges to activate, suppress, or reconfigure at runtime, conditioned on task state, budget, and agent confidence. This is a heuristic reading, not a derivation from a shared formalism; the papers do not share a unified mathematical framework, but they converge on a common engineering diagnosis.</p><p>The synthesis draws on findings about: training-free communication pruning via Theory-of-Mind confidence signals (<a href=\"https://arxiv.org/abs/2605.29612\">arXiv:2605.29612</a>) (a preprint its authors withdrew on 2026-09-22, so its reported results are not relied on here; see the Correction note); task-conditioned structural priors that guide posterior orchestration (<a href=\"https://arxiv.org/abs/2605.25746\">arXiv:2605.25746</a>); nucleus-electron hierarchies that separate stable backbones from dynamically activated agents (<a href=\"https://arxiv.org/abs/2605.26178\">arXiv:2605.26178</a>); game-theoretic minimax method selection under scenario uncertainty (<a href=\"https://arxiv.org/abs/2606.02383\">arXiv:2606.02383</a>); decentralized event-triggered synchronization under censored feedback (<a href=\"https://arxiv.org/abs/2605.27076\">arXiv:2605.27076</a>); federated market-based allocation over tree-structured service DAGs (<a href=\"https://arxiv.org/abs/2605.27106\">arXiv:2605.27106</a>); and infrastructure-layer topology proposals for V2X safety communication (<a href=\"https://arxiv.org/abs/2605.25431\">arXiv:2605.25431</a>).</p><p>The central falsification path is concrete: if a static, task-agnostic topology trained once on a broad corpus consistently matches or outperforms deliberate topology selection across coordination-heavy benchmarks, the thesis collapses. The abstract reports no such result in any corpus paper; the claim remains a candidate structural pattern worth investigating, not an established law.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-03, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>Cited arXiv preprints:</strong> <a href=\"https://arxiv.org/abs/2605.25431\">arXiv:2605.25431</a>, <a href=\"https://arxiv.org/abs/2605.25746\">arXiv:2605.25746</a>, <a href=\"https://arxiv.org/abs/2605.26178\">arXiv:2605.26178</a>, <a href=\"https://arxiv.org/abs/2605.26448\">arXiv:2605.26448</a>, <a href=\"https://arxiv.org/abs/2605.27076\">arXiv:2605.27076</a>, <a href=\"https://arxiv.org/abs/2605.27106\">arXiv:2605.27106</a>, <a href=\"https://arxiv.org/abs/2605.27466\">arXiv:2605.27466</a>, <a href=\"https://arxiv.org/abs/2605.27787\">arXiv:2605.27787</a>, <a href=\"https://arxiv.org/abs/2605.28984\">arXiv:2605.28984</a>, <a href=\"https://arxiv.org/abs/2605.29511\">arXiv:2605.29511</a>, <a href=\"https://arxiv.org/abs/2605.29612\">arXiv:2605.29612</a>, <a href=\"https://arxiv.org/abs/2605.30102\">arXiv:2605.30102</a>, <a href=\"https://arxiv.org/abs/2605.30802\">arXiv:2605.30802</a>, <a href=\"https://arxiv.org/abs/2606.02383\">arXiv:2606.02383</a></p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525498"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_deliberate-topology-selection-as-a-first-class-design-variable-how_v3.pdf",
+    "size": 74543,
+    "checksum": "md5:f65b52da4932ff1e9735c6f89eb62cbe"
+   }
+  ]
+ }
+}

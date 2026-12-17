@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760876",
+ "concept_doi": "10.5281/zenodo.20760875",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20760876",
+   "doi": "10.5281/zenodo.20760876",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20760876,
+  "recid": "20760876",
+  "conceptrecid": "20760875",
+  "doi": "10.5281/zenodo.20760876",
+  "conceptdoi": "10.5281/zenodo.20760875",
+  "created": "2026-06-19T11:02:53.672665+00:00",
+  "metadata": {
+   "title": "From Rooflines to Goodhart: Methodological Parallels in Measurement Rigor Across Computing Systems and AI Benchmarking",
+   "doi": "10.5281/zenodo.20760876",
+   "publication_date": "2026-06-19",
+   "description": "<p>Benchmark validity is under pressure across computing systems and AI evaluation, yet the two communities have developed largely independent methodological vocabularies. This paper identifies three cross-domain methodological parallels, presented as heuristic structural readings rather than formal derivations, grounded in primary sources from both domains. First, the Roofline model's use of hardware-derived theoretical ceilings to bound optimization targets is structurally analogous—as a bounding function—to formal verification specifications that declaratively constrain what an AI benchmark legitimately measures; both approaches reduce but do not eliminate proxy–goal divergence, and both rely on partial rather than exhaustive characterizations. Second, runtime-generated benchmark code in systems performance testing—used to prevent compiler dead-code elimination and isolate peak throughput—shares a methodological parallel with matched-condition testing in AI cognitive evaluation: both practices aim to control confounding optimization pathways that would otherwise inflate measured performance, though the confounds addressed are domain-specific and the parallel is structural rather than mechanistic. Third, the formal statistical analysis of Goodhart's Law shows that proxy–goal divergence under optimization pressure depends critically on the tail distribution of the discrepancy between measure and goal; this result is structurally consistent with, though not demonstrated to predict, the benchmark contamination and SOTA-chasing failures documented in LLM evaluation literature. All three parallels are heuristic readings of structural similarity; they do not constitute a unified formal framework, and the sources do not establish mechanistic identity across domains. Together, these parallels suggest that measurement rigor problems in both domains share identifiable structural features, motivating cross-domain dialogue on benchmark design.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2009.11224v1, 2405.04048v1, 2406.09757v2, 2410.09638v1, 2501.00655v1, 2604.19459v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20760875"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_from-rooflines-to-goodhart-methodological-parallels-in-measu_v2.pdf",
+    "size": 77847,
+    "checksum": "md5:20e215a25f856ed15631951c7f0fa812"
+   }
+  ]
+ }
+}

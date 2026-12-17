@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21361406",
+ "concept_doi": "10.5281/zenodo.21361405",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21361406",
+   "doi": "10.5281/zenodo.21361406",
+   "version": null,
+   "publication_date": "2026-07-14",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 21361406,
+  "recid": "21361406",
+  "conceptrecid": "21361405",
+  "doi": "10.5281/zenodo.21361406",
+  "conceptdoi": "10.5281/zenodo.21361405",
+  "created": "2026-07-14T22:38:02.037017+00:00",
+  "metadata": {
+   "title": "A Ghost-Free, Unitary, Starobinsky-Class Realization of Gravity from Entropy",
+   "doi": "10.5281/zenodo.21361406",
+   "publication_date": "2026-07-14",
+   "description": "<p>Bianconi's <i>Gravity from Entropy</i> (GfE) derives modified gravitational field equations from a geometric quantum relative entropy between the spacetime metric and a metric induced by matter and curvature. This work constructs an explicit scalar-field (Fisher-metric) realization of the GfE program &mdash; a conformal&ndash;disformal dressing of the physical metric by an informational scalar &Psi; &mdash; and resolves three questions left open by the parent theory.</p><p><b>Results.</b> (i) The realization is <b>ghost-free</b>, shown three independent ways (an eigenvalue-degeneracy lemma, an f_RR&gt;0 scalaron reduction, and the covariant field equations); it lands on Starobinsky R&sup2; gravity plus a healthy scalar-tensor sector. (ii) It is <b>unitary</b> as a local field theory (positive-definite kinetic metric det G = 3&beta;c/8 &gt; 0) and, at the operator level, as an emergent theory: unitarity is equivalent to modular invariance of the &Psi;-subalgebra (Takesaki's theorem), verified against Bianconi's explicit operators. The non-perturbative KMS-versus-dissipative-bath question is settled in favour of unitarity by four independent facts (intrinsic geometric temperature, Petz-sufficient grading reduction, coarse-grained cosmological entropy, conservative dynamics), and the residual graviton-radiation sub-question is settled via modular (KMS) temperature plus unitary Bogoliubov production bounded by the maximal-curvature cap. (iii) It is <b>observationally viable</b>: Starobinsky inflation (n_s&asymp;0.965, r&asymp;0.004) and a thawing dynamical dark energy (w_0&asymp;&minus;0.994).</p><p><b>Interacting continuum limit.</b> The fork's f(R) sits, ghost-free and with a UV-benign matter sector, as a predictive one-parameter ray inside the asymptotic-safety critical surface; solving the exact Dietz&ndash;Morris fixed-point equation reproduces the non-Gaussian fixed point at the universal g*&lambda;* &asymp; 0.1. The <i>exact</i> critical spectrum and trajectory are reported as a <b>well-posed but open</b> computation: four principled numerical attempts each failed for a well-understood reason (small-propagator-denominator instability; singular boundary-value problem), and a verified search found no turn-key public code for the f(R) fixed-point spectrum. Nothing was fabricated to close it.</p><p><b>Methodology and transparency.</b> The work was produced by a human-directed agentic large-language-model research system (the Saluca Agentic AI Research Team): symbolic and numerical computation (SymPy, NumPy, SciPy, Cadabra2, hi_class), an adversarial verification apparatus that cross-checked claims and primary sources, and drafting &mdash; all under continuous human direction and validation, with a human author solely accountable for every claim. During the study the apparatus repeatedly caught and retracted its own overreach (including hallucinated arXiv identifiers and incorrect critical exponents) before it could stand; the archived code deliberately includes the attempts that failed. All computation scripts and the LaTeX source are provided so the work is checkable.</p><p>This record is a preprint. No claim should be treated as established solely because an AI produced it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "keywords": [
+    "gravity from entropy",
+    "asymptotic safety",
+    "f(R) gravity",
+    "quantum gravity",
+    "ghost-free gravity",
+    "unitarity",
+    "Tomita-Takesaki modular theory",
+    "Petz sufficiency",
+    "Starobinsky inflation",
+    "dark energy",
+    "functional renormalization group",
+    "geometric quantum relative entropy",
+    "Bianconi",
+    "agentic AI",
+    "AI-augmented research",
+    "research integrity",
+    "reproducibility"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "https://github.com/saluca-labs/gfe-unitary-fork",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "url"
+    }
+   ],
+   "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21361405"
+      }
+     }
+    ]
+   },
+   "notes": "AI transparency: a human-directed agentic LLM system (Saluca Labs) performed symbolic/numerical computation, adversarial verification, literature retrieval, and drafting; the human author validated and is solely accountable for all claims. The archived code includes the numerical attempts that failed, by design. No claim should be treated as established solely because an AI produced it."
+  },
+  "files": [
+   {
+    "filename": "gfe_unitary_fork.pdf",
+    "size": 130812,
+    "checksum": "md5:1680d856c8c640005c7d1341e17e2725"
+   },
+   {
+    "filename": "gfe_unitary_fork.tex",
+    "size": 45651,
+    "checksum": "md5:cb0b233d6819c597a132f6779b5e2020"
+   },
+   {
+    "filename": "gfe-fork-computations.zip",
+    "size": 21140,
+    "checksum": "md5:1b5544fe666f78b8f059bff1af4daf61"
+   }
+  ]
+ }
+}

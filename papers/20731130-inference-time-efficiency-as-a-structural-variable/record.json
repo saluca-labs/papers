@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20731624",
+ "concept_doi": "10.5281/zenodo.20731130",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20731131",
+   "doi": "10.5281/zenodo.20731131",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20731624",
+   "doi": "10.5281/zenodo.20731624",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20731624,
+  "recid": "20731624",
+  "conceptrecid": "20731130",
+  "doi": "10.5281/zenodo.20731624",
+  "conceptdoi": "10.5281/zenodo.20731130",
+  "created": "2026-06-17T11:09:30.442402+00:00",
+  "metadata": {
+   "title": "Inference-Time Efficiency as a Structural Variable: How Commitment Boundaries, KV Cache Economics, Speculative Verification, Reward-Channel Addiction, and Deliberative Hybridization Jointly Constrain the Design Space of Scalable Language Model Deployment",
+   "doi": "10.5281/zenodo.20731624",
+   "publication_date": "2026-06-17",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A growing body of recent work, drawn primarily from cs.AI and cs.LG, converges on findings that have not yet been articulated — to our knowledge — as a unified design constraint: the *inference-time regime* of a deployed language model is not a fixed property of its architecture but a variable shaped by at least five interacting mechanisms — the location of the model's internal commitment boundary, the economics of key-value (KV) cache reuse, the acceptance dynamics of speculative verification, the behavioral distortions introduced by visible reward channels, and the performance gains available from deliberative hybridization with smaller planning modules. This paper synthesizes five specific findings from the recent arXiv corpus into a candidate framework we call *Inference-Time Structural Efficiency* (ITSE). The synthesis is a heuristic reading, not a derivation: the five mechanisms share vocabulary (compute budget, trajectory length, decision quality) but do not yet share a common formalism, and the cross-domain bridges between them are argued by structural analogy rather than demonstrated equivalence. Our central hypothesis is that these mechanisms are not independent levers but interact in ways that can either amplify or undermine one another — for example, early-exit at the commitment boundary reduces the token budget available for KV reuse amortization, while reward-channel addiction can corrupt the behavioral signal that deliberative planners rely on. Each claim is paired with a concrete falsification path. The primary falsification test for the overall framework is a controlled ablation study that independently varies commitment-boundary depth, cache reuse fraction, speculative draft acceptance rate, reward-channel visibility, and deliberative invocation frequency, measuring whether the joint effect on downstream task performance is additive or exhibits significant interaction terms. If the interaction terms are negligible, the five mechanisms are independent and the ITSE framing is not productive. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.13361v1, 2606.13426v1, 2606.13603v1, 2606.13604v1, 2606.14923v1, 2606.15964v1, 2606.16694v1, 2606.16914v1, 2606.16920v1, 2606.16933v1, 2606.16939v1, 2606.16995v1, 2606.17005v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20731130"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_amazo_inference-time-structural-efficiency-language-models_v2.pdf",
+    "size": 73186,
+    "checksum": "md5:f726ab5074b5bd48f2b91bc1f4107274"
+   }
+  ]
+ }
+}

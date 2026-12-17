@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20731632",
+ "concept_doi": "10.5281/zenodo.20731138",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20731139",
+   "doi": "10.5281/zenodo.20731139",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20731632",
+   "doi": "10.5281/zenodo.20731632",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20731632,
+  "recid": "20731632",
+  "conceptrecid": "20731138",
+  "doi": "10.5281/zenodo.20731632",
+  "conceptdoi": "10.5281/zenodo.20731138",
+  "created": "2026-06-17T11:09:50.798312+00:00",
+  "metadata": {
+   "title": "Embodied Deployment Constraints as a Design Variable: How Edge Inference Budgets, Tactile Representation, Temporal Decoupling, Credit Assignment, and Safety Certification Jointly Constrain Real-World Robot Policy Deployment",
+   "doi": "10.5281/zenodo.20731632",
+   "publication_date": "2026-06-17",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A persistent gap separates robot policies that perform well in simulation or on large-server inference from those that function reliably when deployed on physical hardware under real-world constraints. This paper proposes a heuristic reading — explicitly not a derivation — of a structural pattern across five to seven recent arXiv preprints spanning cs.RO and eess.SY: that deployment-time constraints (edge compute budgets, physical sensing gaps, temporal resolution mismatches, credit assignment errors, and safety certification requirements) are not incidental engineering obstacles but constitute a primary design variable that shapes what policies can be learned, how they must be structured, and whether they can be certified for real-world use. We synthesize findings from papers on edge-optimized VLA inference [corpus:arxiv:2606.07383], physics-grounded tactile representation for sim-to-real transfer [corpus:arxiv:2605.28812], asynchronous world-action temporal decoupling [corpus:arxiv:2606.09811], hierarchical credit assignment under sparse human interventions [corpus:arxiv:2606.17043], architecture-matched failure monitoring [corpus:arxiv:2605.28726], conformal safety certification under belief-space uncertainty [corpus:arxiv:2606.02562], and test-time compute routing for embodied planners [corpus:arxiv:2606.12402]. Across these sources, a consistent structural pattern emerges: policies trained without explicit modeling of deployment constraints systematically fail to transfer, while methods that treat deployment constraints as first-class design inputs achieve measurable gains in real-hardware success rates, latency, or safety. The falsification path for this thesis is straightforward: if a policy architecture that ignores deployment constraints achieves equivalent or superior real-hardware performance to one that explicitly models them — under matched training data and compute — the thesis is undermined. We identify the weakest link in this synthesis and quarantine it accordingly. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.28726, 2605.28812, 2606.01970, 2606.02562, 2606.06491, 2606.06493, 2606.07383, 2606.08102, 2606.09749, 2606.09811, 2606.11249, 2606.12352, 2606.12402, 2606.12406, 2606.16935, 2606.17011, 2606.17043, 2606.17046</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20731138"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_cyborg_embodied-deployment-constraints-as-design-variable_v2.pdf",
+    "size": 73379,
+    "checksum": "md5:48abe8553c82954306a13e64d8ff503e"
+   }
+  ]
+ }
+}

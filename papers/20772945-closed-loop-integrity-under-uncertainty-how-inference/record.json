@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773274",
+ "concept_doi": "10.5281/zenodo.20772945",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20772946",
+   "doi": "10.5281/zenodo.20772946",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773274",
+   "doi": "10.5281/zenodo.20773274",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773274,
+  "recid": "20773274",
+  "conceptrecid": "20772945",
+  "doi": "10.5281/zenodo.20773274",
+  "conceptdoi": "10.5281/zenodo.20772945",
+  "created": "2026-06-20T11:13:06.603278+00:00",
+  "metadata": {
+   "title": "Closed-Loop Integrity Under Uncertainty: How Inference-Time Verification, Credit Assignment, and Architecture-Matched Monitoring Jointly Shape Deployable Robotic Policy Learning",
+   "doi": "10.5281/zenodo.20773274",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Deploying robotic policies in the real world requires more than high benchmark accuracy — it requires that policies remain reliable under distribution shift, sparse feedback, imperfect human guidance, and hardware-imposed latency constraints. This paper synthesises seven findings from recent cs.RO, cs.HC, and eess.SY preprints around a candidate structural pattern: **closed-loop integrity depends on three coupled mechanisms — inference-time verification that filters or steers policy outputs before execution, credit assignment schemes that correctly attribute sparse episode-level outcomes to individual transitions, and architecture-matched monitoring that exploits the distinct failure signatures of different policy families.** This is a heuristic reading, not a formal derivation; the three mechanisms are unified by analogy through a shared control-loop framing rather than a common mathematical structure. The corpus spans simulation and real-hardware results across manipulation, humanoid locomotion, and multi-agent coordination. Key findings include: gradient-free visual verification at inference time can approach the data efficiency of expert demonstrations without human intervention [corpus:arxiv:2606.18247]; hierarchical advantage weighting separates viability and efficiency credit signals to avoid conflating binary episode outcomes [corpus:arxiv:2606.17043]; architecture-specific failure signatures (direction reversal, jerk, velocity) require matched monitors rather than universal heuristics [corpus:arxiv:2605.28726]; imperfect human interventions can be filtered through optimistic value estimation rather than treated as expert supervision [corpus:arxiv:2606.17011]; language-sequence steering of frozen VLAs can be conformalized to reduce the risk of harmful interventions [corpus:arxiv:2606.12299]; test-time compute routing improves the success-cost Pareto frontier over fixed model selection [corpus:arxiv:2606.12402]; and force-signal re-sampling during behaviour cloning improves contact-rich policy learning without dedicated hardware [corpus:arxiv:2606.12406]. **Falsification path (summary):** The coupling claim — that all three mechanisms are necessary and jointly sufficient for closed-loop integrity — is falsified if any single mechanism achieves comparable deployment reliability in isolation, measurable as task success rate and intervention frequency on a standardised contact-rich manipulation benchmark with moving obstacles and sparse rewards. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.28726, 2605.28812, 2605.30280, 2606.01597, 2606.07375, 2606.09749, 2606.09811, 2606.11249, 2606.12299, 2606.12352, 2606.12402, 2606.12406, 2606.17011, 2606.17043, 2606.17046, 2606.17739, 2606.18247, 2606.19632</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20772945"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_cyborg_closed-loop-integrity-verification-credit-monitoring-robot-policy_v2.pdf",
+    "size": 67252,
+    "checksum": "md5:8439d8c911cb4e539059b4e8a222a346"
+   }
+  ]
+ }
+}

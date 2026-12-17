@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20541103",
+ "concept_doi": "10.5281/zenodo.20540671",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20540672",
+   "doi": "10.5281/zenodo.20540672",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 0
+  },
+  {
+   "recid": "20541103",
+   "doi": "10.5281/zenodo.20541103",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20541103,
+  "recid": "20541103",
+  "conceptrecid": "20540671",
+  "doi": "10.5281/zenodo.20541103",
+  "conceptdoi": "10.5281/zenodo.20540671",
+  "created": "2026-06-04T11:10:37.895706+00:00",
+  "metadata": {
+   "title": "Dimensionality, Channels, and Observer Optimality: Conjugate Gradient Methods as a Signal-Processing Bridge in Task-Based Medical Image Quality Assessment",
+   "doi": "10.5281/zenodo.20541103",
+   "publication_date": "2026-06-04",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Task-based image quality assessment (IQA) in medical imaging demands objective figures of merit (FOMs) that faithfully reflect diagnostic utility rather than perceptual aesthetics. The theoretical gold standard — the Bayesian Ideal Observer (IO) and its linear approximation, the Hotelling Observer (HO) — provides exactly such FOMs, but their direct computation on high-dimensional image data is computationally intractable in nearly all clinically realistic scenarios. This paper synthesizes recent work on conjugate gradient (CG)-based channel construction [corpus:arxiv:2605.29415] into a broader signal-processing framework, situating the approach within the classical tension between observer optimality and computational tractability. Our thesis, stated explicitly as a heuristic reading of the abstract rather than a derivation from a shared formal structure, is that the CG method functions as a structured dimensionality-reduction operator whose iterative geometry — Krylov subspace expansion — is naturally aligned with the covariance structure of the signal detection task, making it a principled rather than heuristic compression step. We argue that this alignment is the conjectured mechanism distinguishing CG channels from generic basis projections, and we identify three testable falsification paths: (1) comparing CG-channel HO performance against matched-dimension PCA channels on a fixed detection task, (2) measuring how CG convergence rate scales with the condition number of the background covariance matrix, and (3) verifying that CG-derived channels yield monotonically non-decreasing AUC estimates as the channel count increases. The paper also places the approach in context relative to prior channel families (Laguerre-Gauss, PCA, etc.), discusses the methodological limits imposed by abstract-only reading, and flags where extrapolation beyond the reported abstract is required. This synthesis is intended to assist practitioners designing or optimising medical imaging pipelines where ideal-observer analysis is desired but computationally constrained. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29415</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20540671"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260604_static-shock_cg-channels-ideal-observer-medical-image-quality_v2.pdf",
+    "size": 71258,
+    "checksum": "md5:52cfe9f07f5fc8af922289dea292ec15"
+   }
+  ]
+ }
+}

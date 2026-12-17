@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20751191",
+ "concept_doi": "10.5281/zenodo.20751190",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20751191",
+   "doi": "10.5281/zenodo.20751191",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20751191,
+  "recid": "20751191",
+  "conceptrecid": "20751190",
+  "doi": "10.5281/zenodo.20751191",
+  "conceptdoi": "10.5281/zenodo.20751190",
+  "created": "2026-06-18T17:17:41.574654+00:00",
+  "metadata": {
+   "title": "From Cache to Cognition: Structural Parallels Between KV-Cache Memory Management and Working Memory Theory in LLM Inference",
+   "doi": "10.5281/zenodo.20751191",
+   "publication_date": "2026-06-18",
+   "description": "<p>Modern large language model (LLM) inference systems face a fundamental tension between memory capacity and computational fidelity, a tension that bears structural resemblance to capacity-limited selective retention in human working memory. This paper synthesizes recent engineering advances in KV-cache management—including layer-wise eviction with dynamic budget allocation (LAVa, XKV), importance-scoring heuristics (IceCache), global learned retention scoring (LAVa-style token ranking), and latent reasoning via memory blocks (RiM)—and examines where these computational mechanisms exhibit structural parallels to working memory constructs, and where such parallels break down or remain speculative. We identify four defensible structural analogies: (1) learned retention scoring under a global budget constraint is structurally isomorphic to capacity-limited priority-based retention, though the engineering systems are not designed with cognitive models in mind; (2) per-layer heterogeneous budget allocation reflects empirically observed layer-level variation in information utility, though any analogy to distinct working memory subsystems is unsupported by the primary sources; (3) the RiM framework's explicit decoupling of internal computation from token generation mirrors the working memory principle of internal manipulation without externalization, an analogy the RiM authors themselves draw; and (4) LLM fact-learning dynamics show frequency-dependent memorization consistent with, but not demonstrating, working-memory-inspired cache-warming hypotheses. We carefully distinguish grounded structural parallels from speculative cross-domain inferences, and identify concrete experiments that could falsify or support each claim.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30343v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20751190"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_from-cache-to-cognition-structural-parallels-between-kv-cach.pdf",
+    "size": 63243,
+    "checksum": "md5:0e83ea81ea4ab772378025f22507a95f"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20701354",
+ "concept_doi": "10.5281/zenodo.20700882",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20700883",
+   "doi": "10.5281/zenodo.20700883",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 0
+  },
+  {
+   "recid": "20701354",
+   "doi": "10.5281/zenodo.20701354",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20701354,
+  "recid": "20701354",
+  "conceptrecid": "20700882",
+  "doi": "10.5281/zenodo.20701354",
+  "conceptdoi": "10.5281/zenodo.20700882",
+  "created": "2026-06-15T11:09:41.372853+00:00",
+  "metadata": {
+   "title": "Entropy, Topology, and the Execution Boundary: How Silent Failure, Communication Topology, Security Permeability, Governance Gaps, and Distributed Consensus Jointly Define a Candidate Framework for Multi-Agent System Reliability",
+   "doi": "10.5281/zenodo.20701354",
+   "publication_date": "2026-06-15",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Large Language Model (LLM)-based multi-agent systems (MAS) are rapidly being deployed in operational environments—cloud networks, robotic control, radio access networks, clinical decision support, and autonomous software engineering—where failures produce consequences beyond mere accuracy loss. Yet the reliability engineering of these systems remains fragmented: security researchers, coordination theorists, and distributed-systems practitioners each diagnose different failure modes without a shared vocabulary. This paper proposes a candidate heuristic framework (explicitly not a derivation) that reads five converging findings as aspects of a single structural problem: **the execution boundary between language generation and physical or irreversible action is systematically under-governed**. The corpus spans cs.MA, cs.DC, and cs.NI preprints from May–June 2026. Five specific findings anchor the synthesis: (1) silent entropy accumulation in LLM agent lifecycles grows monotonically with interaction rounds [corpus:arxiv:2606.08162]; (2) communication topology and memory depth interact non-additively to determine whether consensus or fragmentation emerges [corpus:arxiv:2606.04197]; (3) architectural channel isolation silently prevents cross-agent memory delivery in production orchestration systems [corpus:arxiv:2606.04896]; (4) governance layers inserted at the execution boundary reduce unsafe action rates from 88% to near-zero without modifying the underlying generator [corpus:arxiv:2606.04306]; and (5) deliberative consensus in multi-agent oracle systems degrades accuracy below single-model baselines when confidently wrong agents flip correct ones [corpus:arxiv:2605.30802]. Two supporting findings address topology-conditioned security propagation [corpus:arxiv:2606.12474] and the cost structure of censored-feedback coordination [corpus:arxiv:2605.27076]; the latter is connected to the thesis by structural analogy rather than shared mechanism and is treated accordingly in a weakly-connected addendum. The falsification path is concrete: deploy a controlled MAS in which topology, memory depth, and governance layer presence are independently varied across otherwise identical task environments; measure entropy accumulation rate (α in the S(t) = S₀·e^(αt) formalism), unsafe execution rate, and consensus accuracy jointly. If the three metrics decouple under independent manipulation, the heuristic unification is falsified. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.25653, 2605.27076, 2605.30802, 2606.03543, 2606.04197, 2606.04306, 2606.04896, 2606.06910, 2606.07316, 2606.07948, 2606.08162, 2606.08457, 2606.11169, 2606.12474, 2606.13543, 2606.13639</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20700882"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260615_captain-atom_execution-boundary-governance-multi-agent-reliability_v2.pdf",
+    "size": 76899,
+    "checksum": "md5:45ba7cb3970bf42efce1e18a9ab41aeb"
+   }
+  ]
+ }
+}

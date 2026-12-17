@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22980348",
+ "concept_doi": "10.5281/zenodo.20525520",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525521",
+   "doi": "10.5281/zenodo.20525521",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20526017",
+   "doi": "10.5281/zenodo.20526017",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  },
+  {
+   "recid": "22980348",
+   "doi": "10.5281/zenodo.22980348",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22980348,
+  "recid": "22980348",
+  "conceptrecid": "20525520",
+  "doi": "10.5281/zenodo.22980348",
+  "conceptdoi": "10.5281/zenodo.20525520",
+  "created": "2026-09-26T20:56:31.390292+00:00",
+  "metadata": {
+   "title": "Generalized Symmetry as a Diagnostic Lens: How Non-Invertible Symmetries, Condensable Algebras, and Order-Parameter Structure Reorganize the Classification of Gapped Phases and Phase Transitions",
+   "doi": "10.5281/zenodo.22980348",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>Version 3 (2026-09-26) corrects errors found by an independent audit of version 2 and by re-checking every cited arXiv abstract. Rep(H_8) is now correctly identified as the representation category of the Kac-Paljutkin Hopf algebra (version 2 wrongly called it the representation category of the dihedral group of order 8). The paper now reports that the abstract of arXiv:2605.28794 states that all NI-SETOs can be realized in either of its models (version 2 said it was silent on this). The claim that no local observable can distinguish twin phases, which is not in the source abstract, is removed along with related wording about twin phases being invisible to conventional diagnostics. The abstract now refers to the multiplication rule of the Lagrangian algebra, not the fusion rule of the symmetry category. The inference that all string order parameters vanish on the Rydberg factorization line is withdrawn as unsupported and physically doubtful. Smaller corrections fix the definition of a Gassmann triple, the attribution of one twin-phase statement, the arXiv categories and time window of the corpus, and the revision status of the sources. The thesis is unchanged. The full list of corrections is at the top of the PDF, and the version 2 change log remains as an appendix. A follow-up review on the same day led to further fixes: the omega in the twisted group category now renders in the PDF, \"provably beyond-Landau\" becomes the source's \"intrinsically beyond Landau\", the claim about what the Lagrangian algebra's multiplication rule determines is narrowed to what the source says, \"SET classification\" becomes \"SET framework\", physics.atom-ph and an internal reference are removed from the Selection Process, and a null numerical result is no longer called strong corroboration.</strong></p><p>A candidate reading of seven recent preprints, all with primary category cond-mat.str-el, suggests that the classical toolkit for classifying gapped phases and their transitions, built on Landau symmetry breaking, local order parameters, and invertible group symmetries, requires systematic extension at the level of microscopic algebraic structure, not merely at the phenomenological level. The emerging picture, drawn from the corpus, is that <em>generalized symmetries</em> (non-invertible, categorical, and higher-form) impose precise algebraic constraints on what constitutes a valid order parameter, what boundary conditions are permissible, and which phase transitions can occur without any form of spontaneous symmetry breaking, even after gauging. Concretely: (i) condensable algebras in 2+1d topological orders classify gapped boundaries, and twin algebras sharing identical anyon content but inequivalent algebra structure describe physically distinct phases with isomorphic ground-state degeneracy but inequivalent order parameters, according to the abstract of [arXiv:2605.31602]; (ii) these twin phases can undergo direct transitions that are stated to be intrinsically beyond Landau, with no hidden symmetry breaking even after partial gauging, in the setting of anomalous finite group symmetry in 1+1d [arXiv:2605.31601]; (iii) string order parameters in 1d systems with <em>finite</em> invertible or non-invertible symmetry organize into Lagrangian algebras in the Drinfel'd center of the symmetry category, with the multiplication rule of the Lagrangian algebra governing how the twisted-sector local operators that make up a string operator fuse [arXiv:2605.27193]; (iv) non-invertible symmetry-breaking transitions can be mapped via generalized gauging to deconfined quantum critical points (themselves conjectural in many lattice realizations), and vice versa, establishing a duality whose precise scope conditions are detailed in the full text [arXiv:2605.27672]; and (v) non-invertible symmetry enriched topological orders (NI-SETOs) can be constructed from string-net models, extending symmetry enrichment beyond the group-theoretic setting, with chiral examples realized on the boundary of a 3D Walker-Wang model [arXiv:2605.28794]. Two additional corpus entries, a Rydberg spin-chain study [arXiv:2605.27166] and a topological lattice gauge theory paper [arXiv:2605.28688], provide microscopic anchoring and structural context, respectively; the categorical interpretation of the Rydberg transitions is a conjecture of this synthesis, not a claim of that paper. The central falsification path is explicit: if a twin-phase transition can be shown to spontaneously break some hidden symmetry after gauging, the framework collapses. Concrete tensor-network (DMRG/MPS) constructions of twin-phase order parameters in 1+1d would constitute a direct test.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus; version 1 drafted 2026-06-03, version 3 revised 2026-09-26.</p><p><strong>Cited arXiv preprints:</strong> 2605.27166, 2605.27193, 2605.27672, 2605.28688, 2605.28794, 2605.29745, 2605.29875, 2605.30421, 2605.31185, 2605.31540, 2605.31601, 2605.31602</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525520"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "saluca-generalized-symmetry-diagnostic-lens-v3.pdf",
+    "size": 86801,
+    "checksum": "md5:456d8befda706776c50e28a1e2d7b112"
+   }
+  ]
+ }
+}

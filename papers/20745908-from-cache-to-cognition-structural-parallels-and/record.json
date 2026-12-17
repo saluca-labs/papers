@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760879",
+ "concept_doi": "10.5281/zenodo.20745908",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745909",
+   "doi": "10.5281/zenodo.20745909",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20760879",
+   "doi": "10.5281/zenodo.20760879",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20760879,
+  "recid": "20760879",
+  "conceptrecid": "20745908",
+  "doi": "10.5281/zenodo.20760879",
+  "conceptdoi": "10.5281/zenodo.20745908",
+  "created": "2026-06-19T11:03:01.633771+00:00",
+  "metadata": {
+   "title": "From Cache to Cognition: Structural Parallels and Disanalogies Between KV Cache Memory Management in LLM Inference and Working Memory Architectures in Human Cognition",
+   "doi": "10.5281/zenodo.20760879",
+   "publication_date": "2026-06-19",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Key-Value (KV) cache memory management has become a central engineering challenge in long-context large language model (LLM) inference, with cache consumption growing linearly with sequence length and, in documented cases, coming to dominate GPU memory over static model parameters. Recent work has addressed this through non-uniform, layer-wise budget allocation (XKV, LAVa) and globally calibrated eviction scoring (IceCache), while the RiM framework decouples internal latent computation from token generation by introducing explicit memory blocks. Separately, theoretical work has explored connections between associative memory frameworks—including Hopfield networks—and transformer attention mechanisms in the context of factual knowledge acquisition. This paper synthesises these engineering and theoretical developments to examine where structural parallels with biological working memory are defensible and where they remain mere metaphor. The cross-domain bridge presented here is offered as a **heuristic reading**—a structured interpretive framing of documented engineering choices—not as a derivation from a shared formal structure. We find that three specific features of recent KV cache systems—non-uniform layer-wise retention, utility-driven eviction under capacity constraints, and the decoupling of internal state manipulation from external output—admit cautious functional analogies to working memory phenomena. We carefully delineate what the primary sources do and do not support, explicitly flagging claims that remain speculative or ungrounded. All primary sources cited are preprints and have not been independently peer-reviewed; performance figures and architectural claims carry that caveat throughout. The contribution is the cross-domain framing itself, not new empirical results. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2405.06856v1, 2605.30343v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745908"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_from-cache-to-cognition-structural-parallels-and-disanalogie_v2.pdf",
+    "size": 79751,
+    "checksum": "md5:0ddbebb21e74a02880ee0a4141503f2e"
+   }
+  ]
+ }
+}

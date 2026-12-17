@@ -1,0 +1,5 @@
+# Merge gate settings (salucallc/ci-shared). Config may only narrow; nothing here turns a check off.
+[mutation]
+targets = ["tools/sync_zenodo.py"]
+test-command = "python -m unittest discover -s tests"
+max-mutants = 8

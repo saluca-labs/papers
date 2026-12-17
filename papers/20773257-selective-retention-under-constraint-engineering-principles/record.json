@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773258",
+ "concept_doi": "10.5281/zenodo.20773257",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20773258",
+   "doi": "10.5281/zenodo.20773258",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20773258,
+  "recid": "20773258",
+  "conceptrecid": "20773257",
+  "doi": "10.5281/zenodo.20773258",
+  "conceptdoi": "10.5281/zenodo.20773257",
+  "created": "2026-06-20T11:12:25.622315+00:00",
+  "metadata": {
+   "title": "Selective Retention Under Constraint: Engineering Principles Unifying KV-Cache Compression Across Layer, Sequence, and Storage Dimensions",
+   "doi": "10.5281/zenodo.20773258",
+   "publication_date": "2026-06-20",
+   "description": "<p>The key-value (KV) cache is the dominant memory bottleneck in transformer-based large language model (LLM) inference, scaling linearly with sequence length and threatening to dwarf model-parameter storage at long contexts. Recent systems engineering work has produced a cluster of compression strategies that, taken together, suggest a coherent set of principles: redundancy exists and is exploitable along at least two orthogonal axes (layer depth and sequence position), storage-tier routing can substitute for on-device memory at the cost of I/O latency, and learned retention scoring can preferentially preserve high-utility cache entries. This paper offers a **heuristic reading** of findings from several preprints—xKV, SqueezeAttention, XKV, IceCache, and Dual-Blade—to argue that these axes are not independent optimizations but complementary facets of a single resource-allocation problem. The three-axis framework is a conceptual synthesis, not a result derived from a shared formal structure; it is a reading of convergent engineering choices, and should be evaluated as such. We further note a speculative, unconfirmed analogy between inference-time KV eviction of factually anchoring tokens and training-time learning dynamics described in mechanistic studies of factual recall, while explicitly flagging this connection as conjecture unsupported by direct mechanistic evidence. All primary sources are preprints and have not undergone formal peer review. The synthesis contribution is the cross-domain framing; no new experiments are reported. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2503.21676v2, 2603.20586v2, 2604.14214v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20773257"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_selective-retention-under-constraint-engineering-principles-_v2.pdf",
+    "size": 72814,
+    "checksum": "md5:ad585704ffe422ea463b10aa2352ec41"
+   }
+  ]
+ }
+}

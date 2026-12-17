@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20579999",
+ "concept_doi": "10.5281/zenodo.20579731",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20579732",
+   "doi": "10.5281/zenodo.20579732",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 0
+  },
+  {
+   "recid": "20579999",
+   "doi": "10.5281/zenodo.20579999",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20579999,
+  "recid": "20579999",
+  "conceptrecid": "20579731",
+  "doi": "10.5281/zenodo.20579999",
+  "conceptdoi": "10.5281/zenodo.20579731",
+  "created": "2026-06-07T11:15:48.226574+00:00",
+  "metadata": {
+   "title": "Axion Dark Matter Across Scales: How Inflationary Couplings, Ultralight Clustering, and Tidal Stream Dynamics Jointly Constrain the Axion Parameter Space",
+   "doi": "10.5281/zenodo.20579999",
+   "publication_date": "2026-06-07",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Axions occupy a unique position in cosmology: they are simultaneously a candidate solution to the strong-CP problem, a well-motivated dark matter species, and a probe of inflationary physics. Recent preprints across astro-ph.CO and astro-ph.GA collectively tighten constraints on axion physics from three distinct observational directions—inflationary dynamics and the isocurvature problem, ultralight axion (ULA) suppression of large-scale structure, and the tidal disruption of axion miniclusters in the Milky Way halo—while also clarifying how machine-learning and physics-informed reconstruction tools can sharpen cosmological inference from gravitational-wave and baryon acoustic oscillation data. This paper synthesizes five specific findings into a **candidate heuristic reading** (not a derivation) of how the axion parameter space is being jointly compressed from above (inflationary-scale couplings), from the middle (CMB lensing constraints on ULA clustering), and from below (local halo substructure detection prospects). We draw on astro-ph.CO papers covering inflaton-gluon couplings [corpus:arxiv:2606.06484], CMB lensing constraints on ULAs [corpus:arxiv:2606.06410], quantum-well stochastic inflation and primordial tail statistics [corpus:arxiv:2605.31600], and tidal disruption of axion miniclusters [corpus:arxiv:2605.28005], supplemented by the Cosmo-PINN dark energy reconstruction framework [corpus:arxiv:2605.30139] as a methodological comparator for physics-informed inference. The central falsification path is concrete: if next-generation CMB-S4 lensing measurements confirm the 2.1σ preference for non-zero ULA density at $m_a = 10^{-24.5}$ eV, while haloscope experiments fail to detect streams with the predicted narrow linewidths ($\\Delta\\nu_\\text{stream} \\sim 10^{-7}$–$10^{-6}$ Hz), the joint parameter space for post-inflationary axion production will be significantly reduced. All claims rest on abstract-only readings of preprints; quantitative results should be verified against full texts before use. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27227, 2605.27357, 2605.28005, 2605.30139, 2605.31600, 2606.06410, 2606.06484</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20579731"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260607_power-girl_axion-dark-matter-inflationary-lensing-stream-constraints_v2.pdf",
+    "size": 81136,
+    "checksum": "md5:5e65f8f7aaaeddd5393de6905c2f86ab"
+   }
+  ]
+ }
+}

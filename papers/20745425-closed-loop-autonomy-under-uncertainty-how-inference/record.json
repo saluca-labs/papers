@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745827",
+ "concept_doi": "10.5281/zenodo.20745425",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745426",
+   "doi": "10.5281/zenodo.20745426",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745827",
+   "doi": "10.5281/zenodo.20745827",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745827,
+  "recid": "20745827",
+  "conceptrecid": "20745425",
+  "doi": "10.5281/zenodo.20745827",
+  "conceptdoi": "10.5281/zenodo.20745425",
+  "created": "2026-06-18T11:01:57.634380+00:00",
+  "metadata": {
+   "title": "Closed-Loop Autonomy Under Uncertainty: How Inference-Time Verification, Hierarchical Credit Assignment, Adaptive Compute Routing, Safety Filtering, and Human-in-the-Loop Correction Jointly Define a Candidate Framework for Deployment-Robust Robot Policy Execution",
+   "doi": "10.5281/zenodo.20745827",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A persistent gap separates robot policies that perform well in controlled evaluation from those that remain reliable across the messy, partially observable conditions of real deployment. This synthesis argues — as a heuristic reading, not a formal derivation — that five recently reported mechanisms, taken together, sketch a *candidate* architectural framework for *deployment-robust* robot policy execution: (1) visual verification at inference time to steer and self-improve generalist policies without additional human data [corpus:arxiv:2606.18247]; (2) hierarchical advantage weighting that separates viability and efficiency credit during sparse-reward online fine-tuning [corpus:arxiv:2606.17043]; (3) context-sensitive compute routing that matches test-time resource expenditure to scene difficulty rather than applying a fixed scaling strategy [corpus:arxiv:2606.12402]; (4) attention-guided safety filtering that extracts collision-relevant targets directly from VLA internals, enabling dynamic obstacle avoidance without a separate perception query [corpus:arxiv:2606.09749]; and (5) agentic autonomous intervention that detects and recovers from unproductive exploration without requiring constant human supervision [corpus:arxiv:2606.12372]. These mechanisms share a common *candidate* structural theme: each inserts a *secondary evaluation loop* around a primary policy, operating at a different temporal or computational granularity than the base policy itself. Whether this shared vocabulary reflects a genuine mechanistic unity or a useful organising analogy is an open empirical question. The corpus spans cs.RO and eess.SY preprints from May–June 2026. The primary falsification path for the overall framework is a controlled ablation study on a physical robot platform that systematically removes each secondary loop while holding the primary policy fixed, measuring task success rate, intervention frequency, and latency; if performance collapses asymmetrically across removals, the framework's modularity claim is falsified. All cited sources are unreviewed preprints; claims should be treated as hypothesised rather than established. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.28726, 2605.30326, 2605.30864, 2606.04361, 2606.09749, 2606.09758, 2606.12352, 2606.12365, 2606.12372, 2606.12402, 2606.13633, 2606.16116, 2606.17011, 2606.17043, 2606.18109, 2606.18247</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745425"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_cyborg_secondary-evaluation-loops-deployment-robust-robot-policy_v2.pdf",
+    "size": 67994,
+    "checksum": "md5:5f22d17d2b53a028b7862a461ad6099b"
+   }
+  ]
+ }
+}

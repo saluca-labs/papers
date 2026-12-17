@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21752846",
+ "concept_doi": "10.5281/zenodo.21752845",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21752846",
+   "doi": "10.5281/zenodo.21752846",
+   "version": null,
+   "publication_date": "2026-08-02",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 21752846,
+  "recid": "21752846",
+  "conceptrecid": "21752845",
+  "doi": "10.5281/zenodo.21752846",
+  "conceptdoi": "10.5281/zenodo.21752845",
+  "created": "2026-08-02T04:02:06.550450+00:00",
+  "metadata": {
+   "title": "Ambient Authority at the Controller: A Detection Engineering Analysis of the July 2026 Iranian-Affiliated Water-Sector PLC Campaign",
+   "doi": "10.5281/zenodo.21752846",
+   "publication_date": "2026-08-02",
+   "description": "<p>Between roughly 26 and 27 July 2026, an actor tracked as CyberAv3ngers, assessed by the United States intelligence community to be directed by Iran's IRGC Cyber-Electronic Command, ran a coordinated intrusion set against internet-exposed programmable logic controllers (PLCs) at United States drinking-water and wastewater utilities, affecting more than thirty municipal systems in Minnesota before spreading to Michigan and at least five further states. Unlike the group's 2023 Unitronics campaign, the 2026 activity manipulated controller program logic, Add-On Instructions, and alarm parameters to disable safety-shutdown behavior, producing loss of monitoring and control and, in some cases, pressure loss and localized flooding. The benign safety outcome was contingent on human operators noticing the tamper and reverting, not on the control system refusing an unsafe command.</p><p>This report converts the CISA/FBI/EPA joint advisory AA26-097A and the public forensic picture into detection-engineering guidance. It contributes a 22-entry detection catalog and a 21-item control checklist, each mapped to MITRE ATT&amp;CK for ICS, ranked by evasion resistance and proximity to physical impact, with Sigma, Suricata/Snort, and Zeek logic included. It argues that the root enabler is a general anti-pattern, fused ambient authority: the co-location of standing reachability and standing capability on a single asset, with no per-action policy mediating writes and no tamper-evident record of them, and that the same anti-pattern and the same governing controls (deny-by-default per-action policy, cryptographic identity, tamper-evident logging) apply to autonomous AI agents holding ambient authority over connected tools. The report contains only defensive material and no exploitation guidance.</p><p><strong>AI disclosure.</strong> Prepared by the Saluca Agentic AI Research Team with Cristian Ruvalcaba as human author and editor, consistent with prior Saluca Labs publications.</p><p><em>This analysis is independent and is not endorsed by CISA, the FBI, the EPA, Rockwell Automation, Schneider Electric, Siemens, or any party named in it. Attribution to Iran is a United States intelligence-community assessment, not an adjudicated fact, and the incident is still developing.</em></p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "keywords": [
+    "detection engineering",
+    "security operations",
+    "incident response",
+    "operational technology security",
+    "ICS security",
+    "programmable logic controllers",
+    "MITRE ATT&CK for ICS",
+    "water sector",
+    "critical infrastructure",
+    "threat detection",
+    "alert triage",
+    "CyberAv3ngers",
+    "ambient authority",
+    "CISA AA26-097A"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "10.5281/zenodo.21686547",
+     "relation": "references",
+     "resource_type": "publication-report",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a",
+     "relation": "references",
+     "resource_type": "publication-report",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://attack.mitre.org/groups/G1027/",
+     "relation": "references",
+     "scheme": "url"
+    }
+   ],
+   "language": "eng",
+   "resource_type": {
+    "title": "Report",
+    "type": "publication",
+    "subtype": "report"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21752845"
+      }
+     }
+    ]
+   },
+   "notes": "Companion to the Saluca Labs report 'Machine-Speed Intrusion' (Zenodo, DOI 10.5281/zenodo.21686547). Defensive material only; no exploitation guidance. Incident analysis current to 2026-08-01. The deposit file is a single combined whitepaper (Markdown and PDF)."
+  },
+  "files": [
+   {
+    "filename": "ambient-authority-at-the-controller-v1.0.pdf",
+    "size": 75677,
+    "checksum": "md5:f0dab332127b8931743ab20ba3b87fed"
+   },
+   {
+    "filename": "ambient-authority-at-the-controller-v1.0.md",
+    "size": 28144,
+    "checksum": "md5:5877d98b1ff8dd27f3f59c3e82e494a7"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745803",
+ "concept_doi": "10.5281/zenodo.20737932",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20737933",
+   "doi": "10.5281/zenodo.20737933",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20745803",
+   "doi": "10.5281/zenodo.20745803",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745803,
+  "recid": "20745803",
+  "conceptrecid": "20737932",
+  "doi": "10.5281/zenodo.20745803",
+  "conceptdoi": "10.5281/zenodo.20737932",
+  "created": "2026-06-18T11:01:10.514222+00:00",
+  "metadata": {
+   "title": "From Cache to Cognition: Functional Parallels Between KV Cache Memory Management and Cognitive Memory Systems in LLM Inference",
+   "doi": "10.5281/zenodo.20745803",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>The key-value (KV) cache is a central bottleneck in long-context large language model (LLM) inference: memory consumption grows proportionally with sequence length and can come to dominate GPU memory relative to fixed model parameters. Recent engineering work has responded with selective eviction policies that score and rank cached tokens by utility, dynamic layer-wise budget allocation driven by cross-modal attention entropy, and architectural decoupling of internal computation from token generation. Separately, cognitive science and associative memory theory offer frameworks—working memory, selective attention, content-addressable retrieval—that describe how biological and connectionist systems manage limited representational capacity. This paper draws explicit functional parallels between these two bodies of work, grounding each analogy strictly in the cited primary sources and clearly marking where the analogy is partial or unsubstantiated. We argue that: (1) learned-utility-score eviction is functionally analogous to selective retention in working memory, though the analogy is a heuristic structural reading rather than a mechanistic derivation; (2) layer-wise heterogeneity in KV cache importance is consistent with—but not yet linked to—hierarchical encoding in cortical memory systems, and this parallel is offered as a conjecture only; and (3) RiM's explicit decoupling of latent reasoning from token generation is the most directly source-supported parallel to working memory's internal manipulation function. We flag several popularly cited analogies—phase transitions, catastrophic forgetting bridges, and cognitive speed-accuracy trade-offs—as unsupported by the available evidence. All cited sources are preprints and have not undergone formal peer review.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2503.21676v2, 2605.30343v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20737932"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_from-cache-to-cognition-functional-parallels-between-kv-cach_v2.pdf",
+    "size": 73100,
+    "checksum": "md5:140ec6cb4e394b3ab817f3b16c6b9fc3"
+   }
+  ]
+ }
+}

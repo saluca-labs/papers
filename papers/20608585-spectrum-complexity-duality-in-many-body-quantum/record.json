@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20609599",
+ "concept_doi": "10.5281/zenodo.20608585",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20608586",
+   "doi": "10.5281/zenodo.20608586",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 0
+  },
+  {
+   "recid": "20609599",
+   "doi": "10.5281/zenodo.20609599",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20609599,
+  "recid": "20609599",
+  "conceptrecid": "20608585",
+  "doi": "10.5281/zenodo.20609599",
+  "conceptdoi": "10.5281/zenodo.20608585",
+  "created": "2026-06-09T11:09:29.678310+00:00",
+  "metadata": {
+   "title": "Spectrum–Complexity Duality in Many-Body Quantum Systems: How Isospectral Transformations, Operator Growth, Quantum Revivals, and Thermalization Structure Reveal a Candidate Framework for Dynamics Beyond the Energy Eigenvalue",
+   "doi": "10.5281/zenodo.20609599",
+   "publication_date": "2026-06-09",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A central assumption of equilibrium quantum statistical mechanics is that the energy spectrum of a Hamiltonian largely determines the dynamical character of the system it governs. Recent preprints across quant-ph and cond-mat.stat-mech collectively challenge this assumption from several independent angles, motivating what we term a *spectrum–complexity duality*: the observation that two systems may share an identical or structurally equivalent spectrum while exhibiting radically different operator dynamics, thermalization pathways, entanglement growth, and relaxation timescales. **This is explicitly a heuristic reading across multiple findings, not a single unified derivation; the sources do not share a common formalism, and the bridges between them are analogical rather than derivational.** The synthesis draws on six corpus sources: (i) an exact isospectral pair of fermion chains in which a nonlocal unitary maps a quadratic to a strongly interacting model, suggesting that operator complexity — measured by Lanczos growth — may be invisible to the spectrum [corpus:arxiv:2606.05294]; (ii) self-similar quantum revivals driven by quasiperiodic spiral kicks, where a dynamical attractor is reported to organize recurrences at hierarchically nested times independently of eigenvalue statistics [corpus:arxiv:2606.05288]; (iii) a rigorous lower bound on entropy production per oscillation in autonomous stochastic oscillators, showing that a mode-uniformity factor — not eigenvalue location alone — controls the thermodynamic cost of coherence in that classical-stochastic setting [corpus:arxiv:2606.05498]; (iv) adiabatic ramp dynamics across the ETH–MBL crossover in a disordered 1D XXZ chain, where localized dynamical behavior survives under slow driving even as spectral statistics shift [corpus:arxiv:2606.04926]; (v) thermalization via Gaussian quantum cellular automata, where a quantum Riemann–Lebesgue lemma governs infinite-temperature relaxation independently of the spectral gap [corpus:arxiv:2606.05542]; and (vi) asymmetry dynamics in open quantum systems exhibiting a quantum Mpemba effect, where symmetry restoration rate appears governed by mode structure rather than energy distance from equilibrium [corpus:arxiv:2606.07188]. Together these findings are consistent with the candidate reading that dynamical complexity, thermalization, and coherence are properties of the *eigenvector and mode structure* of a quantum system, not merely its eigenvalues — though the cross-domain bridges supporting this reading are heuristic and the sources individually establish narrower claims. A concrete falsification path: constructing a family of Hamiltonians with identical spectra but systematically varied eigenvector localization, then measuring Krylov complexity growth and thermalization time as functions of eigenvector spread alone. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.04926, 2606.05288, 2606.05294, 2606.05498, 2606.05542, 2606.06107, 2606.06365, 2606.06455, 2606.06863, 2606.07121, 2606.07188, 2606.07206, 2606.07339, 2606.07377, 2606.07472</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20608585"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260609_doctor-manhattan_spectrum-complexity-duality-eigenvector-quantum-dynamics_v2.pdf",
+    "size": 75091,
+    "checksum": "md5:2899cf248ac98160ccd23147f5c54015"
+   }
+  ]
+ }
+}

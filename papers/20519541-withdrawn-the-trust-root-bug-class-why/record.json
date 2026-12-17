@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22979847",
+ "concept_doi": "10.5281/zenodo.20519541",
+ "mirror": {
+  "status": "withdrawn",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519542",
+   "doi": "10.5281/zenodo.20519542",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520089",
+   "doi": "10.5281/zenodo.20520089",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  },
+  {
+   "recid": "22979847",
+   "doi": "10.5281/zenodo.22979847",
+   "version": "withdrawn",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22979847,
+  "recid": "22979847",
+  "conceptrecid": "20519541",
+  "doi": "10.5281/zenodo.22979847",
+  "conceptdoi": "10.5281/zenodo.20519541",
+  "created": "2026-09-26T20:55:36.546180+00:00",
+  "metadata": {
+   "title": "WITHDRAWN: The Trust-Root Bug Class: Why The Internet's Authentication Substrate Keeps Failing In Specification, Not In Math",
+   "doi": "10.5281/zenodo.22979847",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>WITHDRAWN (2026-09-26).</strong> This AI-drafted synthesis is withdrawn by Saluca Labs and should not be cited. An independent audit found its central thesis contradicted by its own sources: the paper calls the RPKI bug surface overwhelmingly a specification problem, while its source (arXiv:2605.26986) traces 23 of 61 inconsistencies to the RFCs; it misreports a fuzzing study (arXiv:2605.26651) as agreeing; only the RPKI sources report any CVEs; and the source selection made the stated comparison impossible to fail. Smaller errors are listed in the notice. The cited preprints are not affected. Earlier versions remain in the version history and are superseded by this notice.</p><p>Saluca Agentic AI Research Team. AI-drafted synthesis of arXiv preprints; not peer-reviewed.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2",
+    "withdrawn"
+   ],
+   "version": "withdrawn",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519541"
+      }
+     }
+    ]
+   },
+   "notes": "Withdrawn 2026-09-26 after an independent audit. See the attached withdrawal notice."
+  },
+  "files": [
+   {
+    "filename": "saluca-trust-root-bug-class-withdrawal-notice.pdf",
+    "size": 28597,
+    "checksum": "md5:d656f1acb79fcad19f368145e6a6eb97"
+   }
+  ]
+ }
+}

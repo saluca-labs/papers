@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20541108",
+ "concept_doi": "10.5281/zenodo.20540675",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20540676",
+   "doi": "10.5281/zenodo.20540676",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 0
+  },
+  {
+   "recid": "20541108",
+   "doi": "10.5281/zenodo.20541108",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20541108,
+  "recid": "20541108",
+  "conceptrecid": "20540675",
+  "doi": "10.5281/zenodo.20541108",
+  "conceptdoi": "10.5281/zenodo.20540675",
+  "created": "2026-06-04T11:10:55.758059+00:00",
+  "metadata": {
+   "title": "Noise-Mediated Coherence and Bifurcation-Structured Synchronization: How Stochastic Forcing, Phase-Response Architecture, and Higher-Order Coupling Jointly Organize Collective Oscillator Dynamics",
+   "doi": "10.5281/zenodo.20541108",
+   "publication_date": "2026-06-04",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A central question in the dynamics of coupled oscillators is how collective coherence emerges, persists, and transitions between qualitatively distinct regimes. Classical Kuramoto theory treats pairwise coupling, homogeneous phase response, and additive noise as the default setting. Recent preprints from the nlin.AO and math.DS categories challenge each of these defaults in complementary ways, and together they sketch a richer organizational logic for synchronization phenomena. This paper synthesizes five findings in the main body and treats a sixth as a weakly-connected addendum: (1) common noise alone can induce group-level synchronization between otherwise uncoupled oscillator populations [corpus:arxiv:2605.29529]; (2) phase-response dead zones reshape the bifurcation diagram of phase-locked states and can destabilize synchrony through a qualitatively new mechanism [corpus:arxiv:2605.29167]; (3) higher-order (triadic) interactions on hypergraphs shift critical coupling thresholds in a way that depends on eigenvector correlations between dyadic and triadic structure [corpus:arxiv:2605.24701]; (4) adversarial perturbations of oscillator phases produce coupling-independent, finite increments of the order parameter, with a fundamental enhancement–suppression asymmetry [corpus:arxiv:2605.14492]; (5) adaptive axonal delays enable frequency selection and explosive relaxation oscillations through delay plasticity [corpus:arxiv:2605.23520]; and (6, addendum) pink-noise spectra in complex flow systems are reinterpreted as signatures of slowly modulated collective coherence via a stochastic Kuramoto mechanism [corpus:arxiv:2605.17490], though the cross-domain universality of this claim is not mechanistically validated in the abstract beyond the economic case. This is a heuristic reading, not a derivation: the findings do not share a common formalism, but each perturbs a different structural assumption of standard synchronization theory, and the pattern of perturbations is coherent enough to constitute a candidate framework worth investigating. The falsification path is concrete: a unified bifurcation diagram for the Kuramoto model that simultaneously incorporates dead zones, triadic coupling, and common noise should exhibit qualitatively new codimension-two bifurcations absent from any pairwise model; failure to find them would undermine the synthesis. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.07360, 2605.11713, 2605.14492, 2605.15628, 2605.16705, 2605.17490, 2605.21174, 2605.21806, 2605.23520, 2605.24701, 2605.29167, 2605.29529</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20540675"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260604_vibe_noise-phase-response-higher-order-synchronization-bifurcations_v2.pdf",
+    "size": 73322,
+    "checksum": "md5:e79b0104b88921e3450c5a9529c72e44"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760907",
+ "concept_doi": "10.5281/zenodo.20760905",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20760906",
+   "doi": "10.5281/zenodo.20760906",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20760907",
+   "doi": "10.5281/zenodo.20760907",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20760907,
+  "recid": "20760907",
+  "conceptrecid": "20760905",
+  "doi": "10.5281/zenodo.20760907",
+  "conceptdoi": "10.5281/zenodo.20760905",
+  "created": "2026-06-19T11:04:18.839209+00:00",
+  "metadata": {
+   "title": "Measurement as Mechanism: How Quantum-to-Classical Transitions, Spectral Diagnostics, and Non-Hermitian Structures Jointly Constrain a Candidate Framework for Emergent Classicality",
+   "doi": "10.5281/zenodo.20760907",
+   "publication_date": "2026-06-19",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural question across quantum foundations, many-body physics, and quantum information is deceptively simple: under what conditions does quantum dynamics produce outcomes that look classical? This paper synthesizes five to seven specific findings from the recent arXiv corpus — drawn primarily from quant-ph and cond-mat.stat-mech preprints — to argue for a candidate heuristic reading (explicitly not a derivation) in which classicality emergence, spectral phase transitions, and non-Hermitian dynamics are linked by a shared pattern: the selective destruction of coherence across competing symmetry sectors. We identify three structural primitives that recur across these works — (1) symmetry-sector selection as a driver of effective classicality, (2) topological and spectral defect insertions as probes of dynamical phase structure, and (3) non-Hermitian exceptional-point physics as a boundary marker between coherent and incoherent regimes — and argue that these primitives appear, with different surface languages but heuristically analogous roles, in the random-matrix projective quantum mechanics framework [corpus:arxiv:2606.19272], the topological spectral form factor analysis [corpus:arxiv:2606.19331], the isolated-system classicality derivation [corpus:arxiv:2606.19188], the contextuality-as-thermodynamics result [corpus:arxiv:2606.19033], and the non-Hermitian phase diagram work [corpus:arxiv:2606.18916]. A weakly connected addendum discusses the quantum magic / wormhole teleportation result [corpus:arxiv:2606.19180] as an analogy rather than a mechanistic contributor. The primary falsification path for the central claim is concrete: if classicality in isolated systems can be demonstrated in systems where no symmetry sector dominates the long-time equilibrated state, the sector-selection mechanism is insufficient and the heuristic reading fails. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.16785, 2606.17771, 2606.17908, 2606.18145, 2606.18240, 2606.18635, 2606.18871, 2606.18916, 2606.19033, 2606.19180, 2606.19188, 2606.19239, 2606.19272, 2606.19273, 2606.19331</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20760905"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_doctor-manhattan_symmetry-sector-selection-emergent-classicality-spectral-transitions_v2.pdf",
+    "size": 69132,
+    "checksum": "md5:c33ed3cb87afd6aca3036f266ec4c86a"
+   }
+  ]
+ }
+}

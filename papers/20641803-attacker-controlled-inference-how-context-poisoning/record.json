@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981340",
+ "concept_doi": "10.5281/zenodo.20641803",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20641804",
+   "doi": "10.5281/zenodo.20641804",
+   "version": null,
+   "publication_date": "2026-06-11",
+   "index": 0
+  },
+  {
+   "recid": "20642300",
+   "doi": "10.5281/zenodo.20642300",
+   "version": null,
+   "publication_date": "2026-06-11",
+   "index": 1
+  },
+  {
+   "recid": "22981340",
+   "doi": "10.5281/zenodo.22981340",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981340,
+  "recid": "22981340",
+  "conceptrecid": "20641803",
+  "doi": "10.5281/zenodo.22981340",
+  "conceptdoi": "10.5281/zenodo.20641803",
+  "created": "2026-09-26T20:56:46.453447+00:00",
+  "metadata": {
+   "title": "Attacker-Controlled Inference: How Context Poisoning, Speculative Disclosure, Memory Persistence, and Privilege Hierarchy Failures Converge on a Candidate Framework for LLM Agent Runtime Exploitation",
+   "doi": "10.5281/zenodo.22981340",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>Version 3 (2026-09-26).</strong> Version 3 corrects a misattributed citation and several overstated readings, found by an independent audit of version 2 and by a second review of the corrected draft. (1) The figures for context-based adversarial attacks on code generators (10.7x, from 3.5% to 37.4%; 100% on GPT-3.5-Turbo; 60-100% cross-model transfer; 2,800 experiments) and the phrase \"systemic architectural vulnerabilities rather than model-specific flaws\" were credited to <a href=\"https://arxiv.org/abs/2606.10860\">arXiv:2606.10860</a>. They come from <a href=\"https://arxiv.org/abs/2606.10945\">arXiv:2606.10945</a> (Del Orbe, Hastings and Vaidyan), and they are now cited to it. <a href=\"https://arxiv.org/abs/2606.10860\">arXiv:2606.10860</a> is still cited, only for the instruction-hierarchy (GW-DPO) material it contains. (2) An 81% detection rate is no longer read as \"19% of attacks succeed\". (3) A deployment claim is no longer attributed to the conceptual AOS paper (<a href=\"https://arxiv.org/abs/2606.01508\">arXiv:2606.01508</a>). (4) The claim that tool responses are \"architecturally indistinguishable\" from system messages is replaced with the source's own statement (<a href=\"https://arxiv.org/abs/2606.02240\">arXiv:2606.02240</a>). (5) Membrane (<a href=\"https://arxiv.org/abs/2606.05743\">arXiv:2606.05743</a>) is described as the jailbreak guardrail it is, not as a filter for an agent's external memory. (6) The delegation-observability result (<a href=\"https://arxiv.org/abs/2606.09692\">arXiv:2606.09692</a>) is stated within its own scope. (7) The shared-mechanism bridge is narrowed to the three injection classes. Speculative tool-call disclosure is an outbound leak, not an injection, and partial counter-evidence from <a href=\"https://arxiv.org/abs/2606.10860\">arXiv:2606.10860</a> is noted. (8) An unsourced ranking of the classes by severity has been removed. The thesis is otherwise unchanged. The file has a neutral name, and the full list of corrections is at the top of the PDF.</p><p>Version 2 was revised in response to an external structural review and an automated critique pass; its change log is kept as the \"Response to Review\" appendix in the PDF.</p><p>Large language model (LLM) agents are increasingly deployed with live credentials, persistent memory, external tool access, and real-world actuation capability operating without continuous human oversight. This paper argues, as a <strong>heuristic reading, not a derivation</strong>, that four independently studied attack classes converge on a single structural property: the LLM agent's runtime context is the primary attack surface. For three of the classes, every layer of the stack that can write to that context is a potential injection point; for the fourth, speculative disclosure, the context is the source of an outbound leak rather than an injection target. The four classes are: (1) adversarial context poisoning through fabricated evidence and instruction hierarchy violations <a href=\"https://arxiv.org/abs/2606.06244\">arXiv:2606.06244</a> <a href=\"https://arxiv.org/abs/2606.10945\">arXiv:2606.10945</a> <a href=\"https://arxiv.org/abs/2606.10860\">arXiv:2606.10860</a>; (2) speculative tool-call disclosure, where intent leaks before any commit decision <a href=\"https://arxiv.org/abs/2606.02483\">arXiv:2606.02483</a>; (3) multimodal memory poisoning that achieves persistent, goal-agnostic re-execution <a href=\"https://arxiv.org/abs/2606.10742\">arXiv:2606.10742</a>; and (4) agent-skill supply-chain injection, where third-party skill packages serve as both code and instruction <a href=\"https://arxiv.org/abs/2606.07131\">arXiv:2606.07131</a> <a href=\"https://arxiv.org/abs/2606.01494\">arXiv:2606.01494</a>. A fifth finding, that evaluation methodology artifacts (padding convention, split protocol) can produce a 67-fold false-alarm-rate swing in intrusion detection benchmarks, is discussed in a weakly-connected addendum as a candidate warning, not an established parallel, for LLM agent defense evaluation <a href=\"https://arxiv.org/abs/2606.11098\">arXiv:2606.11098</a>. Taken together, these findings suggest that securing LLM agents may require treating the runtime context window as a <strong>trust boundary with first-class enforcement semantics</strong>, not as an incidental input buffer. This remains a structural hypothesis, not an empirical result. The primary falsification path is explicit: a controlled experiment deploying all four attack classes simultaneously against a single agent stack with layered defenses, measuring whether any defense composition closes all four channels without introducing unacceptable over-refusal.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-11, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>Cited arXiv preprints:</strong> <a href=\"https://arxiv.org/abs/2606.01494\">arXiv:2606.01494</a>, <a href=\"https://arxiv.org/abs/2606.01508\">arXiv:2606.01508</a>, <a href=\"https://arxiv.org/abs/2606.01567\">arXiv:2606.01567</a>, <a href=\"https://arxiv.org/abs/2606.02240\">arXiv:2606.02240</a>, <a href=\"https://arxiv.org/abs/2606.02483\">arXiv:2606.02483</a>, <a href=\"https://arxiv.org/abs/2606.05743\">arXiv:2606.05743</a>, <a href=\"https://arxiv.org/abs/2606.06244\">arXiv:2606.06244</a>, <a href=\"https://arxiv.org/abs/2606.07131\">arXiv:2606.07131</a>, <a href=\"https://arxiv.org/abs/2606.09692\">arXiv:2606.09692</a>, <a href=\"https://arxiv.org/abs/2606.10742\">arXiv:2606.10742</a>, <a href=\"https://arxiv.org/abs/2606.10749\">arXiv:2606.10749</a>, <a href=\"https://arxiv.org/abs/2606.10860\">arXiv:2606.10860</a>, <a href=\"https://arxiv.org/abs/2606.10945\">arXiv:2606.10945</a> (added in v3), <a href=\"https://arxiv.org/abs/2606.11098\">arXiv:2606.11098</a></p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20641803"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "saluca-context-exploitation-v3.pdf",
+    "size": 80281,
+    "checksum": "md5:b27100f3877dd4b5b0e9cce84b1ff09d"
+   }
+  ]
+ }
+}

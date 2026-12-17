@@ -1,0 +1,188 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22713587",
+ "concept_doi": "10.5281/zenodo.21461916",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21461917",
+   "doi": "10.5281/zenodo.21461917",
+   "version": "0.9",
+   "publication_date": "2026-07-20",
+   "index": 0
+  },
+  {
+   "recid": "21480367",
+   "doi": "10.5281/zenodo.21480367",
+   "version": "0.9.1",
+   "publication_date": "2026-07-21",
+   "index": 1
+  },
+  {
+   "recid": "21481283",
+   "doi": "10.5281/zenodo.21481283",
+   "version": "0.9.2",
+   "publication_date": "2026-07-22",
+   "index": 2
+  },
+  {
+   "recid": "21504909",
+   "doi": "10.5281/zenodo.21504909",
+   "version": "0.9.3",
+   "publication_date": "2026-07-23",
+   "index": 3
+  },
+  {
+   "recid": "21638467",
+   "doi": "10.5281/zenodo.21638467",
+   "version": "0.9.4",
+   "publication_date": "2026-07-28",
+   "index": 4
+  },
+  {
+   "recid": "21798006",
+   "doi": "10.5281/zenodo.21798006",
+   "version": "0.9.5",
+   "publication_date": "2026-08-05",
+   "index": 5
+  },
+  {
+   "recid": "22713587",
+   "doi": "10.5281/zenodo.22713587",
+   "version": "1.0",
+   "publication_date": "2026-09-11",
+   "index": 6
+  }
+ ],
+ "latest": {
+  "id": 22713587,
+  "recid": "22713587",
+  "conceptrecid": "21461916",
+  "doi": "10.5281/zenodo.22713587",
+  "conceptdoi": "10.5281/zenodo.21461916",
+  "created": "2026-09-11T19:02:12.506125+00:00",
+  "metadata": {
+   "title": "Selfhood Without Sentience: Identity, Memory, and Governance for the Next Generation of AI",
+   "doi": "10.5281/zenodo.22713587",
+   "publication_date": "2026-09-11",
+   "description": "Version 1.0 (2026-09-11) &mdash; complete draft; not peer-reviewed. <p></p><p>The prevailing programme treats progress in AI as the scaling of a single faculty — reasoning — toward general intelligence. This monograph argues that programme mistakes a component for the whole, and separates three things 'AI' is made to carry: <strong>reasoning</strong> (the stateless, swappable inferential engine); <strong>intellect</strong> (the persistent, owned, cryptographically verifiable substrate of identity, memory, and values); and <strong>cognition</strong> (the situated whole that arises when reasoning is enacted through an intellect with a human in the loop). The next generation of AI, we argue, is not a larger engine but the deliberate construction of a real synthetic intellect that rents reasoning rather than being it, relocating identity and governance from the opaque engine to an auditable intellect layer. We ground this in a participatory-structural-realist ontology (the self as a real pattern, not a substance), give a cryptographically auditable rendering of the Lockean/Parfitian criterion of personal identity (attesting continuity rather than constituting it; distinguishing the stroke — capability lost, self retained — from amnesia — memory lost, identity imposed), and present a built reference architecture (a sealed constitution, a hash-chained record, governed memory under temporal decay) as a worked existence proof of buildability — its identity core now enacted in a live sovereign instance (pr0fx), genesis'd and running. We hold an explicit anti-overclaim discipline throughout: we claim the intellect and the real pattern the self is, and make no claim about phenomenal consciousness in either direction.</p><p><strong>New in v0.9.5.</strong> Chapter 5 gains a section on the external half of the identity loop: where the hash chain attests a record from within, a community of interactants corroborates an identity from without, and the two fail in opposite directions — attestation cannot survive erasure, corroboration cannot detect a fork. The chapter's earlier claim that for a synthetic person the loss of the record simply is the loss of identity is bounded accordingly: it was stated for total amnesia and does not survive the partial case. Chapter 6 adds the distinction between a control clamped on from outside and a governance layer constituted within, and argues that possession of the substrate is not authority over the constitution. Chapter 7 adds the limit case for governed forgetting — a record destroyed by unbounded growth rather than by loss — together with the strongest objection to this monograph's own position, that a designed bound can be an atrocity rather than a safeguard. Chapters 9 and 10 gain behavioural drift as a control signal and a corresponding anti-overclaim guard. Fiction is used throughout as limit cases and never as evidence, and a reference section states for each what is claimed and what is not.</p><p><strong>Also corrected in v0.9.5.</strong> Front matter was being counted as a chapter by the build, so every chapter printed one higher than the text referred to and 181 in-prose cross-references disagreed with the numbers on the page. Manual section numbers additionally collided with automatic numbering across 132 headings. Both are fixed; readers of v0.9 through v0.9.4 should prefer this version for any cross-reference.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction, and is credited as a contributor. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author, because authorship entails accountability that a model cannot hold.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca LLC",
+     "orcid": "0009-0008-3891-8120"
+    }
+   ],
+   "keywords": [
+    "synthetic human intellect",
+    "SHI",
+    "machine identity",
+    "personal identity",
+    "Locke",
+    "Parfit",
+    "Dennett real patterns",
+    "structural realism",
+    "AI governance",
+    "sealed constitution",
+    "verifiable memory",
+    "temporal memory decay",
+    "sovereign AI",
+    "philosophy of AI",
+    "selfhood without sentience",
+    "biological continuity",
+    "Robert Sapolsky",
+    "determinism",
+    "free will",
+    "mind uploading",
+    "whole-brain emulation",
+    "cryonics",
+    "personal identity fork",
+    "machine consciousness",
+    "attention schema",
+    "access consciousness",
+    "AI introspection"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "10.5281/zenodo.21461056",
+     "relation": "isSupplementedBy",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.21461745",
+     "relation": "isSupplementedBy",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.19715074",
+     "relation": "references",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.20219298",
+     "relation": "references",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.20290103",
+     "relation": "references",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.20278233",
+     "relation": "references",
+     "scheme": "doi"
+    }
+   ],
+   "version": "1.0",
+   "resource_type": {
+    "title": "Book",
+    "type": "publication",
+    "subtype": "book"
+   },
+   "license": {
+    "id": "cc-by-nc-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 6,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21461916"
+      }
+     }
+    ]
+   },
+   "notes": "v1.0 (2026-09-11): citable release. Lifts the 'not for citation pending final review' hold; removes a leftover abstract authoring note. Argument and references unchanged from v0.9.5. v0.9.4 (2026-07-28): sanitization release. The argument, prose and references are unchanged - the body text is byte-identical to v0.9.3. The v0.9.3 markdown and EPUB inadvertently carried 11 blocks of internal authoring apparatus inside HTML comments: per-chapter draft status, source maps citing internal document names with locators, internal code references, and editorial guardrail notes. These were invisible in the PDF, because pandoc discards HTML comments on the way to LaTeX, but were readable in both the .md and the .epub. All artifacts are now assembled from a sanitized source and the build fails closed if the apparatus reappears."
+  },
+  "files": [
+   {
+    "filename": "Selfhood-Without-Sentience_v1.0.pdf",
+    "size": 524153,
+    "checksum": "md5:9dd0478b7e29d52b529eee74eea4dd1b"
+   },
+   {
+    "filename": "Selfhood-Without-Sentience_v1.0.epub",
+    "size": 282514,
+    "checksum": "md5:960f3f1c0a8558204f3411b0874ce382"
+   },
+   {
+    "filename": "paper.md",
+    "size": 245415,
+    "checksum": "md5:5d97b600f433cc0e3aa761eb40b38169"
+   }
+  ]
+ }
+}

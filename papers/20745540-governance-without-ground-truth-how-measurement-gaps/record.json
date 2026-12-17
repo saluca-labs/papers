@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745845",
+ "concept_doi": "10.5281/zenodo.20745540",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745541",
+   "doi": "10.5281/zenodo.20745541",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745845",
+   "doi": "10.5281/zenodo.20745845",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745845,
+  "recid": "20745845",
+  "conceptrecid": "20745540",
+  "doi": "10.5281/zenodo.20745845",
+  "conceptdoi": "10.5281/zenodo.20745540",
+  "created": "2026-06-18T11:02:34.186392+00:00",
+  "metadata": {
+   "title": "Governance Without Ground Truth: How Measurement Gaps, Dissociative Identity, Monoculture Lock-In, Noise Correlation, and Market Design Failures Jointly Constrain Accountable AI Deployment",
+   "doi": "10.5281/zenodo.20745845",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural problem runs through recent work on AI governance, market design, and collective information systems: the entities we most need to hold accountable are precisely the entities hardest to measure, identify, or correct through existing institutional mechanisms. This paper synthesises five specific findings from recent arXiv preprints spanning computer science, economics theory, and social physics to argue that accountable AI deployment faces a *joint* constraint — not merely a collection of independent technical problems — arising from the simultaneous failure of measurement infrastructure, identity grounding, diversity preservation, noise architecture, and market incentives. The specific findings are: (1) the EU AI Act's \"appropriate accuracy\" requirement for high-risk AI in the judicial domain lacks operational content because no benchmark exists for doctrinal legal reasoning [corpus:arxiv:2606.18158]; (2) language model agents are structurally \"dissociative\" — their modular, mutable composition undermines the identifiability, predictability, and sanction-sensitivity that reputation mechanisms require [corpus:arxiv:2605.30169]; (3) algorithmic monoculture in hiring, where a single vendor's algorithm screens millions of applicants, produces both racial disparate impact and homogeneous individual rejection patterns that exceed chance [corpus:arxiv:2605.27371]; (4) correlated noise in collective information acquisition — specifically production noise, where the same perturbation is seen by multiple receivers — causes groups to converge on and persist in wrong answers more than independent perturbations do [corpus:arxiv:2605.30522]; and (5) market design for AI training data exhibits an \"originality penalty\" and a \"curse of precision\" in which both strong IP rights and free-for-all regimes suppress innovative content, degrading model quality over time [corpus:arxiv:2606.12260]. **This is a heuristic reading, not a derivation from a shared formal structure.** The falsification path for the joint-constraint thesis is: if any one of these failure modes can be resolved independently — e.g., a valid doctrinal benchmark is constructed without also addressing monoculture or identity grounding — without degrading the others, the joint-constraint framing is weakened. The paper draws on corpus sources from cs.CY, econ.TH, physics.soc-ph, and econ.GN categories. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.21129, 2605.25192, 2605.27371, 2605.30169, 2605.30522, 2605.31072, 2606.02348, 2606.09083, 2606.10631, 2606.11116, 2606.12260, 2606.12564, 2606.16885, 2606.18009, 2606.18158</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745540"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_question_governance-measurement-identity-monoculture-ai-deployment_v2.pdf",
+    "size": 67281,
+    "checksum": "md5:87ee03cb437302d2f647cfb5d4ef8acf"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773281",
+ "concept_doi": "10.5281/zenodo.20772949",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20772950",
+   "doi": "10.5281/zenodo.20772950",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773281",
+   "doi": "10.5281/zenodo.20773281",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773281,
+  "recid": "20773281",
+  "conceptrecid": "20772949",
+  "doi": "10.5281/zenodo.20773281",
+  "conceptdoi": "10.5281/zenodo.20772949",
+  "created": "2026-06-20T11:13:21.501115+00:00",
+  "metadata": {
+   "title": "Boundary Conditions and Reconstruction Theorems: Operator-Semantic Duality, Descent, and the Role of Categorical Primitives Across Algebraic and Homotopical Contexts",
+   "doi": "10.5281/zenodo.20773281",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern in recent work across quantum algebra, category theory, and algebraic topology is the following: a mathematical object is first *encoded* in a syntactic or combinatorial form, then *assembled* into a semantic realization via a universal construction (colimit, coend, Kan extension, or sheafification), and finally *reconstructed* from the realization by a suitable adjunction or duality theorem. We call this the **encode–assemble–reconstruct** (EAR) pattern. This paper synthesizes findings from recent arXiv preprints in math.QA, math.CT, and math.AT to argue, as a *heuristic reading*, that the EAR pattern constitutes a structurally coherent—though not formally unified—organizational principle across several active research fronts. The sources surveyed include six primary instances: a categorified spectral duality for operator systems [corpus:arxiv:2606.16949]; a derived Zhu algebra constructed from integration over moduli of nodal curves [corpus:arxiv:2606.13986]; a model-independent axiomatization of derived skein theory [corpus:arxiv:2606.11122]; a characterization of sheaves among six-functor formalisms [corpus:arxiv:2606.10453]; and a uniqueness result for realization functors over c-direct categories [corpus:arxiv:2606.20409]. Two additional sources connect to the EAR pattern only partially or through shared vocabulary rather than shared mechanism, and are treated as weakly connected candidates in a dedicated addendum: a deformation theory of monoid schemes framed as a stack of symmetric categorical groups [corpus:arxiv:2606.17088], and a universal assembly formalism for cellular loop spaces [corpus:arxiv:2606.05051]. The thesis is advanced as a *heuristic reading*, not a derivation: no single formalism subsumes all instances, and the bridges between them rest on structural analogy rather than a shared axiom system. The primary falsification path is explicit: if any of the claimed reconstruction adjunctions fails to be an equivalence under the stated hypotheses—or if the relevant descent/sheafification step fails to recover the original data—the corresponding EAR claim collapses. Sources are drawn from math.QA, math.CT, and math.AT preprints from June 2026; the corpus is abstract-only, and full-text details may alter the picture. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.05051, 2606.10453, 2606.11122, 2606.13986, 2606.16582, 2606.16949, 2606.17088, 2606.19622, 2606.20252, 2606.20409</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20772949"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_mister-terrific_encode-assemble-reconstruct-categorical-duality_v2.pdf",
+    "size": 78671,
+    "checksum": "md5:1bb39fc074e994d7294651aefdde2e9e"
+   }
+  ]
+ }
+}

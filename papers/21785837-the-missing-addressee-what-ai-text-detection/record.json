@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/21785838",
+ "concept_doi": "10.5281/zenodo.21785837",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "21785838",
+   "doi": "10.5281/zenodo.21785838",
+   "version": null,
+   "publication_date": "2026-08-04",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 21785838,
+  "recid": "21785838",
+  "conceptrecid": "21785837",
+  "doi": "10.5281/zenodo.21785838",
+  "conceptdoi": "10.5281/zenodo.21785837",
+  "created": "2026-08-04T16:05:28.274263+00:00",
+  "metadata": {
+   "title": "The Missing Addressee: What AI-Text Detection Actually Measures",
+   "doi": "10.5281/zenodo.21785838",
+   "publication_date": "2026-08-04",
+   "description": "<p><em>Working paper. Saluca Labs.</em></p>\n\n<p>The StoryScope corpus study (Maryland and Google DeepMind, 2026) found that narrative structure\nseparates human from machine writing while retaining over 97 percent of classification performance\nwith every stylistic signal removed. This paper offers an interpretation of that result and an\noriginal measurement testing it across five authors.</p>\n\n<p><strong>Interpretation.</strong> The four structural markers StoryScope identifies - narrators\nwho over-explain the theme, an absence of subplots, emotion rendered as physical sensation, and\nnever addressing the reader - are not four properties. They are one property observed four ways:\nthe absence of somebody aiming something at somebody else. On this reading the classifier is not\ndetecting a machine, it is detecting that no perspective is being transmitted.</p>\n\n<p><strong>Measurement.</strong> That reading predicts the markers should track communicative\nsituation rather than authorship. Over a <strong>589,304-word, five-author, fourteen-register\ndataset</strong>, reader address follows a monotonic gradient by audience: <strong>0.6 per thousand\nwords in peer-facing specialist writing, 8.2 in general-audience writing, 15.4 in creative\nwork</strong> - a 26-fold spread holding across mathematics, complexity theory, security, fiction\nand technical practice.</p>\n\n<p><strong>The floor is absolute.</strong> Across 36,303 words of arXiv abstracts by two different\nauthors in two different fields there are <strong>exactly zero second-person references</strong>.\nA detector keyed to this marker does not flag peer-facing academic writing at some elevated\nprobability; it flags it deterministically, because the marker is absent from the register by\nconvention.</p>\n\n<p><strong>What the data refused.</strong> An earlier single-author version of this work reported a\n240-fold register effect and proposed that structural markers form two families. Extending to four\nmore writers weakened the first claim and falsified the second. A variance decomposition puts\nwithin-author variation only 36 percent above between-author variation, so register and author\ncontribute at comparable scale; and burstiness proves <em>less</em> author-stable than reader\naddress, not more. A reported 125-fold difference in em-dash frequency turned out to be a\ncharacter-encoding artefact - the measure counted only U+2014, while the same author typed dashes\nas en dashes and double hyphens elsewhere. All three corrections are reported in the paper rather\nthan quietly dropped.</p>\n\n<p><strong>Consequence.</strong> A detector keyed to the strongest marker identifies writing in\nforms where addressing the reader is proscribed, which is most academic and technical writing. This\nis the same mechanism that saw seven detectors flag 61 percent of second-language student essays;\nour measurement suggests the penalty against specialist register is categorical rather than\nstatistical, and that anyone whose difficulty lies in the expected form rather than in the thought\nis exposed twice.</p>\n\n<p>Limits are stated per-section rather than once: five authors is a small sample, registers are\nnot matched across authors, abstracts are not full papers and may overstate the floor, the measures\nare regex proxies rather than classifiers, StoryScope measured fiction, and no verdict about any\ntext is computed here. Falsification conditions are given explicitly.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction, and is credited as a contributor. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author, because authorship entails accountability that a model cannot hold.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca Labs"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC",
+     "type": "Other"
+    }
+   ],
+   "keywords": [
+    "AI text detection",
+    "authorship attribution",
+    "stylometry",
+    "narrative structure",
+    "register",
+    "writing assessment",
+    "detector bias",
+    "neurodiversity",
+    "accessibility",
+    "large language models"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "21785837"
+      }
+     }
+    ]
+   },
+   "notes": "Builds on the StoryScope corpus study, which the authors did not run and have not replicated. Revised from a single-author draft after cross-author replication: the register effect holds in weakened form, the two-families claim is withdrawn, and an em-dash result was found to be a character-encoding artefact. All markers are regex proxies, not classifiers; no detection verdict is computed."
+  },
+  "files": [
+   {
+    "filename": "THE-MISSING-ADDRESSEE.md",
+    "size": 18774,
+    "checksum": "md5:6b9f5b4f080db895de4ee53ba659c9a8"
+   },
+   {
+    "filename": "THE-MISSING-ADDRESSEE.pdf",
+    "size": 286400,
+    "checksum": "md5:05d84005ae5466aefbc8d84b3bc6f346"
+   }
+  ]
+ }
+}

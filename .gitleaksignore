@@ -1,0 +1,7 @@
+# Reviewed false positives (agent review, 2026-12-16). gitleaks generic-api-key matches the prose phrase
+# "HD key derivation, Ed25519-signed identity records" in the published SALUCA Shield whitepaper (Zenodo concept
+# 20290102): its Zenodo notes quoted in README.md and record.json, and the paper's HTML. No credential is present.
+1ea06739c90789ef954b75d29e6a90ddadfc0224:papers/20290102-saluca-shield-around-local-unprotected-computerized-agents/README.md:generic-api-key:76
+1ea06739c90789ef954b75d29e6a90ddadfc0224:papers/20290102-saluca-shield-around-local-unprotected-computerized-agents/record.json:generic-api-key:70
+1ea06739c90789ef954b75d29e6a90ddadfc0224:papers/20290102-saluca-shield-around-local-unprotected-computerized-agents/vendor/saluca-shield-whitepaper.html:generic-api-key:2663
+1ea06739c90789ef954b75d29e6a90ddadfc0224:papers/20290102-saluca-shield-around-local-unprotected-computerized-agents/vendor/saluca-shield-whitepaper.html:generic-api-key:3126

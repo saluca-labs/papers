@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20688788",
+ "concept_doi": "10.5281/zenodo.20688511",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20688512",
+   "doi": "10.5281/zenodo.20688512",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 0
+  },
+  {
+   "recid": "20688788",
+   "doi": "10.5281/zenodo.20688788",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20688788,
+  "recid": "20688788",
+  "conceptrecid": "20688511",
+  "doi": "10.5281/zenodo.20688788",
+  "conceptdoi": "10.5281/zenodo.20688511",
+  "created": "2026-06-14T11:09:31.763855+00:00",
+  "metadata": {
+   "title": "Hierarchical Temporal Segmentation as a Shared Computational Primitive: How Metastable Neural States, Event Boundaries, Chaotic Regularization, Predictive Coding, and Goal-Conditioned Dynamics Jointly Constrain Cognition-Aligned Inference",
+   "doi": "10.5281/zenodo.20688788",
+   "publication_date": "2026-06-14",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern across recent computational neuroscience and cognitive AI literature is the hypothesis that cognition—both biological and artificial—is organized around hierarchically nested temporal segments rather than uniform moment-to-moment processing. This paper synthesizes five to seven findings from recent arXiv preprints spanning q-bio.NC and cs.CL to argue for a candidate reading: that **hierarchical temporal segmentation** functions as a shared computational primitive, instantiated differently across neural circuits, cognitive theory, and language model inference, but constrained by a common set of functional pressures—stability under noise, generalization across contexts, and efficient resource allocation. This is a heuristic synthesis, not a derivation; the sources do not share a common formalism, and the bridges between them are argued by mechanism analogy rather than formal proof. Specifically, we draw on: (1) a theoretical account of metastable neural states as the fundamental units of cognition [corpus:arxiv:2605.31473]; (2) a biophysical model linking chaotic recurrent dynamics to smooth representational geometry through local roughness and global smoothness [corpus:arxiv:2606.04628]; (3) a framework extending predictive coding to exponential-family distributions, recovering nonlinear neural dynamics—with the correspondence holding up to the second cumulant of the posterior [corpus:arxiv:2605.30882]; (4) a bilinear burst-fraction coding scheme in motor cortex tying goal-selective bursts to dendritic coincidence detection [corpus:arxiv:2606.10891]; (5) a short-term synaptic plasticity model stabilizing goal-conditioned dynamics under noise in a PFC-inspired reservoir [corpus:arxiv:2606.03481]; (6) evidence that larger LLMs selectively align with human neural semantic representations across multidimensional structure rather than a single global signal [corpus:arxiv:2606.11598]; and (7) an information-theoretic metric for semantic progress in multi-turn dialogue that formally captures question-conditioned uncertainty reduction [corpus:arxiv:2606.12332]. The falsification path is concrete: if temporal segmentation is a genuinely shared primitive, then disrupting segment boundaries—either pharmacologically in neural circuits or architecturally in LLM inference pipelines—should degrade both generalization and resource efficiency in predictable, mechanism-consistent ways. We describe specific experimental and computational tests for each major claim. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30882, 2605.31473, 2606.02121, 2606.02544, 2606.03481, 2606.04628, 2606.05870, 2606.06467, 2606.10222, 2606.10889, 2606.10891, 2606.11105, 2606.11598, 2606.12332, 2606.12684, 2606.13610</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20688511"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260614_martian-manhunter_hierarchical-temporal-segmentation-neural-lm-shared-primitive_v2.pdf",
+    "size": 75953,
+    "checksum": "md5:c75cc39723ef16fbb9c313be610fe8cc"
+   }
+  ]
+ }
+}

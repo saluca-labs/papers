@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20839321",
+ "concept_doi": "10.5281/zenodo.20725882",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20725883",
+   "doi": "10.5281/zenodo.20725883",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20768714",
+   "doi": "10.5281/zenodo.20768714",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  },
+  {
+   "recid": "20816465",
+   "doi": "10.5281/zenodo.20816465",
+   "version": "2",
+   "publication_date": "2026-06-23",
+   "index": 2
+  },
+  {
+   "recid": "20839321",
+   "doi": "10.5281/zenodo.20839321",
+   "version": "3",
+   "publication_date": "2026-06-25",
+   "index": 3
+  }
+ ],
+ "latest": {
+  "id": 20839321,
+  "recid": "20839321",
+  "conceptrecid": "20725882",
+  "doi": "10.5281/zenodo.20839321",
+  "conceptdoi": "10.5281/zenodo.20725882",
+  "created": "2026-06-25T04:24:44.183821+00:00",
+  "metadata": {
+   "title": "Unitarity, Regularity, and the Informational Horizon: A Boundary Reading of Hawking Radiation",
+   "doi": "10.5281/zenodo.20839321",
+   "publication_date": "2026-06-25",
+   "description": "<p>We examine the Informational Field Theory (IFT) treatment of black holes as informational horizons and isolate the results that withstand a circularity audit, distinguishing them from content that restates standard physics in informational language. We report two results: (i) the identification of the horizon condition &Delta;I &rarr; 0 with the <em>saturation of the on-shell unitarity bound on absorption</em> (the perfect-absorber / Hartle&ndash;Hawking regularity condition), which gives a boundary postulate a precise on-shell meaning; and (ii) a <em>falsifiable prediction</em> distinguishing a geometric from a purely informational origin of the Hawking temperature, using horizons of equal radius but different near-horizon lapse gradient. These are framed by a reinterpretation, in informational language, of the standard regularity &rArr; KMS argument that fixes the thermal <em>form</em> T_H = &hbar;&kappa;/(2&pi; c k_B). We make no claim to derive general-relativistic black-hole thermodynamics from informational principles: the temperature <em>scale</em> is the surface gravity &kappa; = c<sup>4</sup>/4GM, which IFT must import from the metric.</p><p><strong>Authorship:</strong> Cristian Ruvalcaba and the Saluca Agentic AI Research Team (Saluca LLC). Standard results restated in informational language are attributed to their original sources; figures rendered with Google Gemini 3 Pro Image. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction, and is credited as a contributor. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author, because authorship entails accountability that a model cannot hold.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": null
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC",
+     "type": "Other"
+    }
+   ],
+   "keywords": [
+    "Hawking radiation",
+    "informational horizon",
+    "unitarity",
+    "KMS condition",
+    "surface gravity",
+    "regular black holes",
+    "Informational Cosmology"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 3,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20725882"
+      }
+     }
+    ]
+   },
+   "notes": "Version 3 (2026-06-24): 2026 literature refresh; the two positive results and the abstract are unchanged, so this is a literature-hardening revision, not a new result. (1) The lead identification (Sec. 2) is narrowed to credit the on-shell amplitude program (Akpinar-Aoki-Cristofoli, arXiv:2606.13599; Aoki et al., arXiv:2509.12111), which already frames Hawking emission as maximal absorption consistent with unitarity; the element retained as new is specifically the identification of that perfect-absorber locus with the informational horizon condition Delta I -&gt; 0. (2) The form/scale partition and falsifiable prediction (Sec. 4) are reinforced with two recent results: Boumali and Jafari (arXiv:2602.15216), a doubly-special-relativity horizon temperature of the form (kappa_0/2pi) x [g/f] with the scale imported; and Lutfuoglu et al. (arXiv:2605.28917), holonomy-corrected regular-core greybody factors instantiating the equal-radius / different-lapse-gradient test. (3) Minor supporting reference (Sec. 3): Pantig (arXiv:2511.03766). Authored by Cristian Ruvalcaba with the Saluca agentic AI research team (a multi-agent AI system with specialist roles in physics synthesis, quantum theory, theoretical/computational analysis, and information theory). Claims were filtered through an adversarial circularity review; standard results restated in informational language are attributed to their original sources. Not peer-reviewed."
+  },
+  "files": [
+   {
+    "filename": "paper.pdf",
+    "size": 618795,
+    "checksum": "md5:dc970b6139773a4e814c6f2b0a0ef1a8"
+   }
+  ]
+ }
+}

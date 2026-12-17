@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20642297",
+ "concept_doi": "10.5281/zenodo.20641792",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20641793",
+   "doi": "10.5281/zenodo.20641793",
+   "version": null,
+   "publication_date": "2026-06-11",
+   "index": 0
+  },
+  {
+   "recid": "20642297",
+   "doi": "10.5281/zenodo.20642297",
+   "version": null,
+   "publication_date": "2026-06-11",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20642297,
+  "recid": "20642297",
+  "conceptrecid": "20641792",
+  "doi": "10.5281/zenodo.20642297",
+  "conceptdoi": "10.5281/zenodo.20641792",
+  "created": "2026-06-11T11:09:45.104452+00:00",
+  "metadata": {
+   "title": "Emergent Spacetime, Information Channels, and Thermodynamic Phase Structure: A Candidate Structural Pattern Connecting Operator Algebras, Kaluza-Klein Communication, and Black Hole Criticality",
+   "doi": "10.5281/zenodo.20642297",
+   "publication_date": "2026-06-11",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>This paper proposes a candidate structural pattern — offered as a heuristic reading, not a derivation — connecting three distinct lines of recent research in hep-th and gr-qc: (1) the reconstruction of spacetime geometry from operator algebras, including modular Hamiltonians and von Neumann algebra type transitions; (2) the reinterpretation of Kaluza-Klein towers as information-theoretic communication channels with computable capacity; and (3) the universality structure of black hole thermodynamic phase transitions, including Hawking-Page criticality, supercritical crossover scaling, and caloric folds in matrix quantum mechanics. The candidate bridge is the following: in each domain, a discrete or quantized spectrum — whether of microstates, massive KK modes, or partition-function zeros — encodes structural information that the continuum (semiclassical, four-dimensional, or large-N) approximation systematically discards. We argue that the operator-algebraic account of finite-N corrections [corpus:arxiv:2606.10924], the caloric fold in matrix quantum mechanics [corpus:arxiv:2606.09521], and the universality of Ruppeiner scalar curvature at Hawking-Page transitions [corpus:arxiv:2606.10647] are, in a precise heuristic sense, instances of the same organizing question: *what information is carried by the gap between the continuum limit and the discrete spectrum?* Supporting evidence is drawn from finite-N brick-wall models [corpus:arxiv:2606.06613], quantum geometry from area fluctuations [corpus:arxiv:2606.06372], and holographic information recovery in the CGHS model [corpus:arxiv:2606.09346]. The MIMO channel structure of the KK tower [corpus:arxiv:2606.09969] is retained as a structurally suggestive but weakly-connected analogy, discussed separately in the Weakly-Connected Addendum; the falsification path for that bridge is concrete: if the KK channel capacity computed in the MIMO formalism shows no dependence on the compactification-scale analog of the Bekenstein-Hawking entropy, the structural analogy collapses. Primary source categories: hep-th, gr-qc. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.06372, 2606.06613, 2606.09346, 2606.09443, 2606.09521, 2606.09969, 2606.10647, 2606.10924</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20641792"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260611_adam-strange_discrete-spectrum-continuum-gap-gravitational-information_v2.pdf",
+    "size": 80373,
+    "checksum": "md5:a3f04f7557c2975a8137a174b092c2fa"
+   }
+  ]
+ }
+}

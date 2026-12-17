@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20731622",
+ "concept_doi": "10.5281/zenodo.20731124",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20731125",
+   "doi": "10.5281/zenodo.20731125",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20731622",
+   "doi": "10.5281/zenodo.20731622",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20731622,
+  "recid": "20731622",
+  "conceptrecid": "20731124",
+  "doi": "10.5281/zenodo.20731622",
+  "conceptdoi": "10.5281/zenodo.20731124",
+  "created": "2026-06-17T11:09:25.820598+00:00",
+  "metadata": {
+   "title": "Spectral Geometry as a Thermodynamic Probe: How Asymptotic Safety Form Factors, Logarithmic Entropy Corrections, Tidal Love Numbers, On-Shell Thermal Frameworks, and Entropic Gravity Modifications Jointly Constrain a Candidate Framework for Quantum-Corrected Black Hole Thermodynamics",
+   "doi": "10.5281/zenodo.20731622",
+   "publication_date": "2026-06-17",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Black hole thermodynamics sits at the intersection of quantum field theory, general relativity, and information theory, yet the precise mechanisms by which quantum corrections modify the classical Bekenstein–Hawking entropy law remain fragmented across distinct research programs. This paper offers a heuristic reading — not a derivation — of five recent findings from hep-th and gr-qc that, taken together, suggest a candidate structural pattern: quantum corrections to black hole thermodynamics are consistently organized by spectral and geometric data, and these corrections propagate coherently from the propagator level through entropy counting to observable tidal and thermal response. Specifically, we synthesize: (1) the asymptotically safe graviton propagator with non-local form factors, which is reported to be ghost-free with a regular Newtonian potential at the origin, at quadratic order in the curvature expansion and in the k = 0 limit of the renormalization group flow [corpus:arxiv:2606.13098]; (2) logarithmic corrections to near-extremal black hole entropy in three-dimensional New Massive Gravity at a special point in parameter space, arising from boundary graviton zero modes [corpus:arxiv:2606.13546]; (3) an on-shell amplitude framework that derives local detailed balance and the Hawking thermal spectrum from spin universality and unitarity alone, for stationary backgrounds [corpus:arxiv:2606.13599]; (4) tidal Love numbers of AdS bubbles with equation-of-state parameter υ²_s = −1 that encode dynamical instability through sign changes correlated with the self-gravitating membrane eikonal limit [corpus:arxiv:2606.13014]; and (5) Sharma–Mittal entropy modifications to gravitational force laws, which reproduce MOND-like infrared behavior at a specific parameter relation [corpus:arxiv:2606.15996]. The falsification path for the central thesis is concrete: if the logarithmic entropy corrections in [corpus:arxiv:2606.13546] cannot be reproduced from the spectral zero-mode structure of the asymptotically safe propagator in [corpus:arxiv:2606.13098], the proposed spectral-to-thermodynamic bridge collapses. Additional tests are specified per claim. Sources are drawn from the hep-th and gr-qc primary categories over the last 30 days; the weakest-link sources (the Sharma–Mittal paper and the spectral cutoff companion paper used as a bridge to near-extremal geometry) are flagged and discussed in a dedicated addendum. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.10220, 2606.13014, 2606.13098, 2606.13546, 2606.13599, 2606.13627, 2606.15996, 2606.16024, 2606.16680, 2606.16911, 2606.17025</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20731124"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_adam-strange_spectral-geometry-quantum-black-hole-thermodynamics_v2.pdf",
+    "size": 70740,
+    "checksum": "md5:62aae89ac1e5de58fbf3418b68892b34"
+   }
+  ]
+ }
+}

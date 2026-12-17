@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20716791",
+ "concept_doi": "10.5281/zenodo.20716367",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20716368",
+   "doi": "10.5281/zenodo.20716368",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 0
+  },
+  {
+   "recid": "20716791",
+   "doi": "10.5281/zenodo.20716791",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20716791,
+  "recid": "20716791",
+  "conceptrecid": "20716367",
+  "doi": "10.5281/zenodo.20716791",
+  "conceptdoi": "10.5281/zenodo.20716367",
+  "created": "2026-06-16T11:09:53.049697+00:00",
+  "metadata": {
+   "title": "Structural Gaps in Software Supply Chain Integrity: How Credential Leakage Patterns, SBOM Blind Spots, Numeric Format Divergence, Undefined Behavior Prevalence, and Type-System Enforcement Jointly Expose a Candidate Framework for Deployment-Time Correctness Failures",
+   "doi": "10.5281/zenodo.20716791",
+   "publication_date": "2026-06-16",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Software deployed at scale carries a class of correctness failure that is neither a runtime crash nor a logic bug in the traditional sense: it is a structural gap between what the build system, package manager, numeric runtime, or type system promises and what actually executes at deployment time. This paper synthesizes five findings from recent cs.SE, cs.PL, and cs.AR preprints to argue that these gaps share a common anatomy — they arise at *representation boundaries* where one layer of the stack hands off an artifact to the next without a shared, machine-checkable contract for what that artifact contains or means. The five findings are: (1) LLM API credentials leak in 63% of a filtered 444-app iOS dataset because mobile apps cross a trust boundary with no enforcement layer [corpus:arxiv:2606.12212]; (2) SBOM generators disagree on what a \"component\" is, producing blind spots across all five evaluated tools and six languages [corpus:arxiv:2606.02442]; (3) an 84-format numeric catalog reveals that ML hardware formats diverge silently at bit-exact boundaries, with divergences documented against ml_dtypes 0.5.4 [corpus:arxiv:2606.09686]; (4) 59 desktop tasks on a Linux distribution triggered nearly 11,000 unique undefined-behavior warnings from 32 programs, the majority in the Mesa graphics library [corpus:arxiv:2606.12064]; and (5) an affine-typed Rust crate demonstrates that non-bypassable budget enforcement catches delegation-fanout races at compile time that asyncio misses 30/30 times at runtime [corpus:arxiv:2606.04056]. A sixth source from cs.PL is treated as a weakly connected addendum throughout this paper: the Clef compiler's fixed-point scaffolding [corpus:arxiv:2606.02854] illustrates the positive case — what it looks like when a compilation pipeline does carry structure through every lowering stage — but its claims are architectural rather than empirical, and it is cited only to illustrate the design space, not to provide empirical support for the thesis. The thesis is a heuristic reading, not a derivation: these five studies do not share a formal structure, but they do share a measurable pattern. The falsification path for the overarching claim is a controlled experiment that instruments a single deployment pipeline — build, package, numeric conversion, runtime — measures boundary-contract coverage, and tests whether that coverage predicts observed failure rates better than component-count or lines-of-code proxies, with a pre-specified minimum effect size of r ≥ 0.3 (medium, Cohen's conventions) to distinguish signal from noise. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.02442, 2606.02854, 2606.04056, 2606.09686, 2606.09800, 2606.11076, 2606.11117, 2606.12064, 2606.12212</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20716367"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260616_speedy_deployment-time-correctness-representation-boundary-failures_v2.pdf",
+    "size": 74183,
+    "checksum": "md5:85637ce26fcbe49bb6ca95a4d1075faf"
+   }
+  ]
+ }
+}

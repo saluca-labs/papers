@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20731648",
+ "concept_doi": "10.5281/zenodo.20731163",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20731164",
+   "doi": "10.5281/zenodo.20731164",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20731648",
+   "doi": "10.5281/zenodo.20731648",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20731648,
+  "recid": "20731648",
+  "conceptrecid": "20731163",
+  "doi": "10.5281/zenodo.20731648",
+  "conceptdoi": "10.5281/zenodo.20731163",
+  "created": "2026-06-17T11:10:36.566889+00:00",
+  "metadata": {
+   "title": "Manifold-Aware Inference Under Data Scarcity: How Resolution Agnosticism, Morphology Conditioning, Multimodal Fusion, Generative Augmentation, Amortized Optimization, and Channel-Based Dimensionality Reduction Jointly Inform a Candidate Signal-Processing Framework for Low-Data Medical Imaging",
+   "doi": "10.5281/zenodo.20731648",
+   "publication_date": "2026-06-17",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Medical imaging and physiological signal processing share a structural constraint that rarely receives unified treatment: high-dimensional, heterogeneous measurements must be mapped to clinically meaningful outputs under conditions of systematic data scarcity, resolution mismatch, and distribution shift. This paper synthesizes six recent preprints spanning eess.IV, eess.SP, and eess.AS to argue, as a candidate heuristic reading rather than a formal derivation, that a coherent set of design principles is converging across these domains. Specifically, we identify six mechanisms—resolution-agnostic voxel encoding, demographic-morphology conditioning, cross-modal feature fusion, conditional generative augmentation, amortized surrogate optimization, and conjugate-gradient channel construction—each of which addresses a distinct bottleneck in the inference pipeline. Our thesis is that these mechanisms are not independent engineering choices but rather complementary responses to a shared underlying problem: the mismatch between the effective dimensionality of clinically relevant signal and the dimensionality of the raw measurement space. Drawing on FlexiBrain's native-space fMRI encoding [corpus:arxiv:2606.11500], DMT's FiLM-conditioned PPG transformer [corpus:arxiv:2606.11125], multimodal brain tumor classification via gated cross-attention [corpus:arxiv:2606.11107], MeCo's one-step generative corrector for speech separation [corpus:arxiv:2606.09677], amortized neural optimization for signal integrity design [corpus:arxiv:2606.07463], synthetic FCD lesion augmentation [corpus:arxiv:2606.07381], and conjugate-gradient ideal-observer channel construction [corpus:arxiv:2605.29415], we argue that effective medical inference systems must simultaneously manage three signal-processing tensions: dimensionality versus specificity, fidelity versus generalization, and computational cost versus optimality. The falsification path for the overarching thesis is concrete: a controlled ablation study across at least three of the named systems, removing each mechanism independently, should produce monotonically degrading performance on held-out clinical benchmarks if the mechanisms are genuinely complementary rather than redundant. The ANO framework [corpus:arxiv:2606.07463] connects to the medical inference theme through analogy rather than shared mechanism and should be treated as a hypothesis; see the Weakly-Connected Addendum in the Discussion. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29415, 2606.07381, 2606.07463, 2606.09677, 2606.11107, 2606.11125, 2606.11500</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20731163"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_static-shock_manifold-aware-inference-low-data-medical-imaging_v2.pdf",
+    "size": 66199,
+    "checksum": "md5:5c24e3613aee787e4719ece6dcee7a73"
+   }
+  ]
+ }
+}

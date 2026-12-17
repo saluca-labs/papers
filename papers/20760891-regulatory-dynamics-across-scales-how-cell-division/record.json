@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760893",
+ "concept_doi": "10.5281/zenodo.20760891",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20760892",
+   "doi": "10.5281/zenodo.20760892",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20760893",
+   "doi": "10.5281/zenodo.20760893",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20760893,
+  "recid": "20760893",
+  "conceptrecid": "20760891",
+  "doi": "10.5281/zenodo.20760893",
+  "conceptdoi": "10.5281/zenodo.20760891",
+  "created": "2026-06-19T11:03:44.030778+00:00",
+  "metadata": {
+   "title": "Regulatory Dynamics Across Scales: How Cell Division, Sampling Bias, Discrete-Continuous Gaps, and Epigenetic Context Jointly Reshape Gene Network Fate Decisions",
+   "doi": "10.5281/zenodo.20760893",
+   "publication_date": "2026-06-19",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Gene regulatory networks (GRNs) are canonically analyzed using static Boolean or continuous ODE frameworks, with the implicit assumption that the modeling layer faithfully represents the biology it abstracts. A convergent reading of five recent preprints (q-bio.MN, q-bio.GN, q-bio.PE) challenges this assumption from four mechanistically distinct directions. First, cell division is not a passive backdrop to toggle-switch dynamics: it actively reshapes the separatrix geometry of multistable systems, creating a \"region of disagreement\" where fate predictions made without division are qualitatively wrong [corpus:arxiv:2606.16803]. Second, the Boolean formalism itself introduces a systematic coarsening that suppresses intermediate behaviors—higher-order multistability and stable periodic orbits—that are recoverable only by embedding Boolean models into richer multilevel or ODE-consistent frameworks [corpus:arxiv:2606.14925]. Third, the ensembles used to benchmark GRN models carry a hidden sampling bias: parameter-uniform generation of canalizing Boolean functions exponentially suppresses high-sensitivity functions, with the abstract of [corpus:arxiv:2606.05196] indicating that this distortion propagates to conclusions about robustness and attractor structure; the paper reports revisiting 122 published network analyses, though the abstract does not summarize which specific biological conclusions are overturned versus quantitatively shifted. Fourth, the epitranscriptomic layer—specifically m6A RNA methylation—adds a site-specific, tissue-conserved regulatory dimension that current GRN inference pipelines largely ignore; [corpus:arxiv:2606.12219] identifies YTHDF2 as one of 19 reader, writer, and eraser proteins whose binding is predicted at m6A sites, and YTHDF2 recognition is associated with mRNA degradation, though the abstract does not establish YTHDF2-mediated decay as the sole or dominant mechanism. Fifth, GRN inference from single-cell data is further distorted by biologically unconstrained graph augmentation; a heterogeneous dynamic gating approach recovers biologically grounded regulatory structure under sparse, noisy conditions [corpus:arxiv:2606.14734]. This synthesis argues, as a heuristic reading rather than a formal derivation, that fate-decision modeling faces a layered error budget: division-induced boundary shifts, discrete-to-continuous coarsening, ensemble sampling bias, epitranscriptomic omission, and inference-graph distortion may compound rather than cancel. The primary falsification path is a computational experiment: re-run published Boolean network analyses flagged in [corpus:arxiv:2606.05196] using function-uniform ensembles, with and without division-corrected separatrices from [corpus:arxiv:2606.16803], and test whether attractor-structure conclusions change significantly. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.21945, 2605.25523, 2605.29958, 2606.02840, 2606.03071, 2606.05196, 2606.07372, 2606.08493, 2606.12219, 2606.12573, 2606.12712, 2606.14734, 2606.14925, 2606.15905, 2606.16803</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20760891"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_beast-boy_grn-fate-decision-layered-error-budget_v2.pdf",
+    "size": 80426,
+    "checksum": "md5:8bdd7d336ede558e6844651ffb6bf4d4"
+   }
+  ]
+ }
+}

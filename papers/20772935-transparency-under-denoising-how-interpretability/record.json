@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773264",
+ "concept_doi": "10.5281/zenodo.20772935",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20772936",
+   "doi": "10.5281/zenodo.20772936",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773264",
+   "doi": "10.5281/zenodo.20773264",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773264,
+  "recid": "20773264",
+  "conceptrecid": "20772935",
+  "doi": "10.5281/zenodo.20773264",
+  "conceptdoi": "10.5281/zenodo.20772935",
+  "created": "2026-06-20T11:12:42.603354+00:00",
+  "metadata": {
+   "title": "Transparency Under Denoising: How Interpretability Bottlenecks, Algebraic Dead Directions, Attention Surrogates, and Structured Inference Jointly Constrain Mechanistic Understanding of Learned Representations",
+   "doi": "10.5281/zenodo.20773264",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A central challenge in deploying learned models responsibly is the gap between a model's computational process and a human-interpretable account of that process. This paper synthesizes five findings from recent cs.LG and cs.AI preprints to articulate a candidate structural pattern: mechanistic transparency in neural networks is not a single property but a decomposable, layer-wise phenomenon, and recent work across diffusion models, transformer geometry, attention head surrogates, neurosymbolic inference, and structured probabilistic reasoning each independently identifies a distinct *bottleneck* at which interpretable signal either concentrates or dissipates. We argue—as a heuristic reading, not a derivation—that these bottlenecks share a common structural signature: a low-dimensional interface between opaque computation and interpretable state, whose fidelity can be measured, approximated, or exploited without full model access. Specifically, we synthesize: (1) the token bottleneck in diffusion LM transparency [corpus:arxiv:2606.20560]; (2) the algebraic dead-direction structure in LayerNorm transformers [corpus:arxiv:2606.19491]; (3) program-synthesis surrogates for attention heads [corpus:arxiv:2606.19317]; (4) cross-attention attribution of style conditioning in speech diffusion [corpus:arxiv:2606.20532]; and (5) as a heuristic addendum, Gibbs-style structured inference over LLM conditionals [corpus:arxiv:2606.19264]. The falsification path for the central claim is explicit: if interpretable bottleneck insertion degrades downstream task performance, or if the identified dead directions do not predict generalization gaps, the structural-bottleneck hypothesis is disconfirmed. We frame this as a candidate reading of a convergent pattern, not a theorem. **Primary corpus categories:** cs.LG, cs.AI. **Preprint status:** all sources are arXiv preprints, not peer-reviewed. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.18538, 2606.19264, 2606.19317, 2606.19410, 2606.19491, 2606.20532, 2606.20547, 2606.20560</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20772935"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_amazo_interpretable-bottlenecks-transparency-localization-neural-representations_v2.pdf",
+    "size": 68019,
+    "checksum": "md5:f455dbfcbe85f55745ceef3928584715"
+   }
+  ]
+ }
+}

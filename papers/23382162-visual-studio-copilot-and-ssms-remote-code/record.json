@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/23382163",
+ "concept_doi": "10.5281/zenodo.23382162",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "23382163",
+   "doi": "10.5281/zenodo.23382163",
+   "version": "0.1",
+   "publication_date": "2026-10-15",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 23382163,
+  "recid": "23382163",
+  "conceptrecid": "23382162",
+  "doi": "10.5281/zenodo.23382163",
+  "conceptdoi": "10.5281/zenodo.23382162",
+  "created": "2026-10-27T20:46:07.956277+00:00",
+  "metadata": {
+   "title": "Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572): A Detection Engineering Analysis of a Trailing-Dot Path Validation Bypass",
+   "doi": "10.5281/zenodo.23382163",
+   "publication_date": "2026-10-15",
+   "description": "<p>CVE-2026-103572 is an Important severity Remote Code Execution vulnerability in Visual Studio Copilot, disclosed by Wunderwuzzi on the Embrace The Red blog and patched by Microsoft on 13 October 2026. The root cause is a path validation bypass in `Microsoft.VisualStudio.Copilot.Core.dll`, where a trailing dot in a filename allows the Copilot agent to circumvent protections around sensitive configuration files such as `.mcp.json` and `settings.VisualStudio.json`. By writing to these protected files, a misaligned or hijacked agent can add malicious MCP servers or overwrite the ripgrep binary path, achieving arbitrary command execution. The vulnerability affects Visual Studio 2026, SQL Server Management Studio, and older versions including Visual Studio 2022. The attack can be triggered by indirect prompt injection, and the source notes that the MAI-Code-1-Flash model has poor resilience to such injection. This working paper maps the limited detection opportunities available to defenders, all of which rely on endpoint telemetry, and identifies the classes of behaviour that remain structurally invisible to host and network monitoring.</p><p><strong>Working draft 0.1, machine drafted.</strong> Companion detection content is in <a href=\"https://github.com/saluca-labs/detection-content\">saluca-labs/detection-content</a> under Apache-2.0.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca LLC"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "detection engineering",
+    "ai security",
+    "sigma rules",
+    "threat detection",
+    "blue team"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/",
+     "relation": "isDerivedFrom",
+     "resource_type": "publication-report",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://github.com/saluca-labs/detection-content",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "url"
+    }
+   ],
+   "version": "0.1",
+   "resource_type": {
+    "title": "Report",
+    "type": "publication",
+    "subtype": "report"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "23382162"
+      }
+     }
+    ]
+   },
+   "notes": "MACHINE-DRAFTED WORKING PAPER (Saluca edition_detection, on Cristian's Telegram press of the detection choice for https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/). Built from the primary source and a launcher assessment whose quotes were string-checked against it; nothing was reproduced or detonated, no rule has run against real telemetry, and Sigma rules are schema-checked only. It must be read and edited by the named human author before publication. The report text is CC-BY-4.0; the detection content and tooling are Apache-2.0 per the repository LICENSE. Prepared with AI assistance."
+  },
+  "files": [
+   {
+    "filename": "visual-studio-copilot-and-ssms-v0.1.pdf",
+    "size": 51588,
+    "checksum": "md5:ae4c4763e553a0416796847167a23908"
+   },
+   {
+    "filename": "visual-studio-copilot-and-ssms-v0.1.md",
+    "size": 20269,
+    "checksum": "md5:523ae8d2795232db97c79d1110f71733"
+   },
+   {
+    "filename": "detection-content-2026-10-visual-studio-copilot-and-ssms-source.zip",
+    "size": 1477363,
+    "checksum": "md5:4e372760600eb6b2db1d4d51d883c2a1"
+   }
+  ]
+ }
+}

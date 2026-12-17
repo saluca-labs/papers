@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20731625",
+ "concept_doi": "10.5281/zenodo.20731132",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20731133",
+   "doi": "10.5281/zenodo.20731133",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20731625",
+   "doi": "10.5281/zenodo.20731625",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20731625,
+  "recid": "20731625",
+  "conceptrecid": "20731132",
+  "doi": "10.5281/zenodo.20731625",
+  "conceptdoi": "10.5281/zenodo.20731132",
+  "created": "2026-06-17T11:09:35.658815+00:00",
+  "metadata": {
+   "title": "Discrete Approximations, Continuous Reality, and the Coarse-Graining Problem in Biological Network Modeling: A Candidate Framework for Scale-Aware Representation Across Regulatory, Evolutionary, and Chemical Networks",
+   "doi": "10.5281/zenodo.20731625",
+   "publication_date": "2026-06-17",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural tension in quantitative biology is the gap between the discrete representations used to model biological networks and the continuous, multi-scale dynamics those networks actually produce. This synthesis identifies a candidate framework — which we call the **coarse-graining fidelity problem** — that connects five specific findings from recent preprints spanning q-bio.MN, q-bio.GN, q-bio.PE, and q-bio.BM. The argument is a heuristic reading, not a formal derivation: the papers share a structural pattern rather than a common formalism. The core claim is that biological networks at every scale of organization — from gene regulatory logic to eco-evolutionary dynamics to chemical autocatalysis to RNA epitranscriptomics — systematically lose dynamically relevant information when coarse-grained by the most common discrete or summary representations. Concretely: Boolean models of gene regulatory networks provably miss intermediate dynamical behaviors including higher-order multistability and stable periodic orbits, with this result established for monotone Boolean models specifically [corpus:arxiv:2606.14925]; uniform sampling of Boolean functions with canalizing structure introduces exponential suppression of high-sensitivity functions, biasing conclusions about network robustness [corpus:arxiv:2606.05196]; information-theoretic analysis of the neuromuscular junction reveals that the Drosophila NMJ does not maximize information transmission, challenging a default assumption in neural coding theory [corpus:arxiv:2606.12712]; transformer-based modeling of N6-methyladenosine captures tissue-conserved regulatory sites that adenosine-centered formulations systematically miss [corpus:arxiv:2606.12219]; and elemental stoichiometry across 11,834 microbial metagenomic samples yields a biosignature that the authors propose could be developed to discriminate biological from abiotic chemistry, a signal invisible to compound-identity approaches [corpus:arxiv:2605.19252]. Two additional findings on eco-evolutionary dynamics [corpus:arxiv:2606.07372] and autocatalytic set theory [corpus:arxiv:2605.25523] are incorporated as mechanistically connected supporting evidence. The primary falsification path for the unifying claim is this: if a Boolean model augmented to the DSGRN parameter space fails to recover dynamics observed in matched ODE simulations for any specific network topology, the proposed hierarchy is falsified for that topology. Secondary falsification paths are named for each sub-claim. The synthesis is limited by abstract-only reading of all source papers. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.19071, 2605.19252, 2605.21945, 2605.25523, 2606.02840, 2606.03071, 2606.05196, 2606.07372, 2606.08493, 2606.12219, 2606.12573, 2606.12712, 2606.14925</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20731132"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_beast-boy_coarse-graining-fidelity-biological-network-modeling_v2.pdf",
+    "size": 67040,
+    "checksum": "md5:7ddeed7b1885fdfc4b5ae276a418988e"
+   }
+  ]
+ }
+}

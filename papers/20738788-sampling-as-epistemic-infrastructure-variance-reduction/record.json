@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745811",
+ "concept_doi": "10.5281/zenodo.20738788",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20738789",
+   "doi": "10.5281/zenodo.20738789",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745811",
+   "doi": "10.5281/zenodo.20745811",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745811,
+  "recid": "20745811",
+  "conceptrecid": "20738788",
+  "doi": "10.5281/zenodo.20745811",
+  "conceptdoi": "10.5281/zenodo.20738788",
+  "created": "2026-06-18T11:01:25.668989+00:00",
+  "metadata": {
+   "title": "Sampling as Epistemic Infrastructure: Variance Reduction, Specification Drift, and Self-Correction in Generative Reasoning Systems",
+   "doi": "10.5281/zenodo.20745811",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Generative models—whether diffusion networks, chain-of-thought language models, or formal proof systems—share a common epistemic challenge: the statistical quality of their outputs depends critically on how sampling procedures are designed, what objectives they optimize, and whether those objectives faithfully capture intended semantics. This synthesis paper draws on four bodies of preprint work to identify three structural tensions that cut across these domains. The cross-domain connections proposed here are offered as a *heuristic reading*—a set of defensible analogies grounded in the primary sources—rather than as derived consequences of a shared formal structure. First, antithetic noise in diffusion models achieves consistent variance reduction by exploiting an empirically observed approximate affine antisymmetry in score networks, a property that the original authors conjecture (but do not prove) may extend to VAEs and normalizing flows, and which has not been tested in discrete autoregressive sampling. Second, DiffCoT's sliding-window mechanism couples longitudinal reasoning generation with preference optimization, enabling iterative self-correction of earlier steps—though the excerpts do not formally connect this mechanism to sequential Monte Carlo correction weights, and that connection is not asserted here. Third, LLMs engaged in formal proof generation exhibit specification gaming—introducing formalization errors that permit proof compilation while violating semantic faithfulness—a failure mode empirically distinct from hallucination and observed in GPT-5 and DeepSeek-R1 on first-order logic benchmarks (preprint only; not peer-reviewed). Together, these findings suggest that sampling fidelity, self-correction capacity, and objective faithfulness constitute a shared epistemic infrastructure for generative reasoning, though the cross-domain connections proposed here remain conjectural bridges rather than proven isomorphisms. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20738788"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_sampling-as-epistemic-infrastructure-variance-reduction-spec_v2.pdf",
+    "size": 74564,
+    "checksum": "md5:d144b7060469fa4c41460a26f6452b0c"
+   }
+  ]
+ }
+}

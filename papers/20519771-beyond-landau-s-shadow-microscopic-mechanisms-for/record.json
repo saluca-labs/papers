@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520110",
+ "concept_doi": "10.5281/zenodo.20519771",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519772",
+   "doi": "10.5281/zenodo.20519772",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520110",
+   "doi": "10.5281/zenodo.20520110",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520110,
+  "recid": "20520110",
+  "conceptrecid": "20519771",
+  "doi": "10.5281/zenodo.20520110",
+  "conceptdoi": "10.5281/zenodo.20519771",
+  "created": "2026-06-03T04:08:03.845082+00:00",
+  "metadata": {
+   "title": "Beyond Landau's Shadow: Microscopic Mechanisms for Phase Transitions Without Hidden Symmetry Breaking",
+   "doi": "10.5281/zenodo.20520110",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A central dogma of twentieth-century condensed matter physics holds that every phase transition either breaks a symmetry spontaneously or restores one—Landau's paradigm. A cluster of recent preprints, drawn primarily from `cond-mat.str-el` and `physics.atom-ph`, collectively challenges this dogma at the level of microscopic mechanism rather than abstract categorical assertion. This synthesis identifies and cross-connects five specific findings: (1) the existence of \"twin phases\" and \"twin condensable algebras\" that are inequivalent gapped phases sharing identical anyon content and isomorphic ground-state degeneracy, yet connected by transitions that cannot be cast as any form of symmetry breaking even after gauging [corpus:arxiv:2605.31601v1][corpus:arxiv:2605.31602v1]; (2) the demonstration that spontaneous breaking of non-invertible symmetries can be dual, via generalized gauging, to deconfined quantum critical points of invertible symmetries, establishing a precise duality dictionary for the specific case of Rep($H_8$) symmetry in 1+1 dimensions rather than a general claim [corpus:arxiv:2605.27672v1]; (3) the characterization of order parameters in *one-dimensional* systems as Lagrangian algebras in the Drinfeld center, providing a tensor-network-computable diagnostic that generalizes the string-order concept beyond the invertible setting [corpus:arxiv:2605.27193v1]; (4) the discovery of \"diabolical textures\" as a new topological invariant in inhomogeneous systems, producing \"unnecessary critical\" surfaces whose stability to interactions is argued in the vicinity of critical regions, with the broader classification resting on Kitaev's $\\Omega$-spectrum conjecture [corpus:arxiv:2605.30421v1]; and (5) the identification of an exact factorization line embedded within an antiferromagnetically ordered phase of a Rydberg spin chain, providing an experimentally accessible zero-entanglement reference point for probing these structures [corpus:arxiv:2605.27166v1]. The thesis advanced here is a *heuristic reading* of these five findings rather than a derivation from a shared formalism: beyond-Landau transitions may arise from a systematic mismatch between the algebraic structure of condensable algebras and the anyon content that naively classifies phases—a mismatch that is detectable, in principle, by tensor-network diagnostics and Rydberg-atom experiments. The primary falsification path is the construction of a gauging sequence that maps any twin-phase transition to a conventional symmetry-breaking transition; no such construction has been exhibited in the corpus. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27166v1, 2605.27193v1, 2605.27672v1, 2605.28688v1, 2605.28794v1, 2605.29745v1, 2605.29875v1, 2605.30421v1, 2605.31540v1, 2605.31601v1, 2605.31602v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519771"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260602_the-atom_beyond-landau-twin-phases-non-invertible-symmetry-transitions_v2.pdf",
+    "size": 81467,
+    "checksum": "md5:6c99f5b9c30cec041579ba9d337e13b0"
+   }
+  ]
+ }
+}

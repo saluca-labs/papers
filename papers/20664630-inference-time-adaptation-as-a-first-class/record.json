@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20665107",
+ "concept_doi": "10.5281/zenodo.20664630",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20664631",
+   "doi": "10.5281/zenodo.20664631",
+   "version": null,
+   "publication_date": "2026-06-12",
+   "index": 0
+  },
+  {
+   "recid": "20665107",
+   "doi": "10.5281/zenodo.20665107",
+   "version": null,
+   "publication_date": "2026-06-12",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20665107,
+  "recid": "20665107",
+  "conceptrecid": "20664630",
+  "doi": "10.5281/zenodo.20665107",
+  "conceptdoi": "10.5281/zenodo.20664630",
+  "created": "2026-06-12T11:09:40.865414+00:00",
+  "metadata": {
+   "title": "Inference-Time Adaptation as a First-Class Design Variable: How Credit Assignment Granularity, Prediction-Feature Steering, Test-Time Gradient Guidance, and Target Distribution Design Jointly Constrain Policy Improvement Without Retraining",
+   "doi": "10.5281/zenodo.20665107",
+   "publication_date": "2026-06-12",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A structural pattern emerges across several recent preprints in cs.LG and cs.AI: policy improvement need not require updating model weights. Instead, a cluster of mechanisms — fine-grained credit assignment during rollout, prediction-feature-based behavioral steering, test-time gradient guidance through value functions, and token-level target distribution redesign — each independently suggest that *how inference is structured* is as consequential as *what was learned during training*. This paper offers a heuristic reading, not a derivation: we identify shared design logic across four lines of work and argue that the pattern is worth investigating as a candidate framework for inference-time adaptation. The four primary sources are drawn from cs.LG and cs.AI preprints posted in June 2026. Specifically, APPO [corpus:arxiv:2606.12384] shows that branching and credit assignment at fine-grained decision points — rather than coarse tool-call boundaries — consistently improves multi-turn agentic performance. Work on prediction features for reasoning model steering [corpus:arxiv:2606.11172] demonstrates that probes trained to anticipate *future* behavioral outcomes, rather than detect *current* behavior, enable effective steering with minimal output degradation. QGF [corpus:arxiv:2606.11087] establishes, on *offline* RL benchmarks, that test-time value-gradient guidance of a pre-trained flow policy can match or exceed training-time RL algorithms without any policy weight updates; whether this extends to online settings is not established by the abstract. Target-SFT [corpus:arxiv:2606.11189] reframes supervised fine-tuning as target distribution design, showing that the *shape* of the supervision signal at the token level governs what is learned more directly than the loss objective alone. Taken together, these four mechanisms suggest a falsifiable hypothesis: that inference-time structural choices constitute a distinct design layer whose contribution to policy quality is separable from, and potentially competitive with, weight-update-based learning. A concrete falsification path is proposed: ablating each mechanism against its weight-update equivalent on matched benchmarks with frozen base models would either confirm or refute the separability claim. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.11087, 2606.11172, 2606.11173, 2606.11189, 2606.12384</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20664630"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260612_amazo_inference-time-adaptation-credit-steering-value-guidance_v2.pdf",
+    "size": 65103,
+    "checksum": "md5:2ed5d0e0e93488bb632ba5cdadc721e7"
+   }
+  ]
+ }
+}

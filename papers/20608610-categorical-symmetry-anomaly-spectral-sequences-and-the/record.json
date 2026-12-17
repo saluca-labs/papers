@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20609608",
+ "concept_doi": "10.5281/zenodo.20608610",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20608611",
+   "doi": "10.5281/zenodo.20608611",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 0
+  },
+  {
+   "recid": "20609608",
+   "doi": "10.5281/zenodo.20609608",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20609608,
+  "recid": "20609608",
+  "conceptrecid": "20608610",
+  "doi": "10.5281/zenodo.20609608",
+  "conceptdoi": "10.5281/zenodo.20608610",
+  "created": "2026-06-09T11:10:03.024289+00:00",
+  "metadata": {
+   "title": "Categorical Symmetry, Anomaly Spectral Sequences, and the Microscopic Fabric of Beyond-Landau Criticality: A Candidate Structural Pattern in 1D and 2D Quantum Lattice Systems",
+   "doi": "10.5281/zenodo.20609608",
+   "publication_date": "2026-06-09",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A cluster of recent preprints from `cond-mat.str-el` and `cond-mat.mes-hall` converges on a structural pattern worth investigating: the organization of beyond-Landau phase transitions in quantum lattice systems is governed not merely by the presence of non-invertible symmetry, but by the specific algebraic data — F-symbols, Lagrangian algebras, Hopf monads, and spectral-sequence filtration classes — that distinguish otherwise superficially identical symmetry structures. This synthesis draws on seven papers spanning deconfined quantum criticality in spin chains, twin-phase transitions, non-invertible symmetry enriched topological orders, string-net models, Rydberg quantum simulators, and 't Hooft anomaly classification. The thesis, offered as a heuristic reading rather than a derivation, is the following: the microscopic identity of a beyond-Landau transition is encoded at the level of the full fusion category (including F-symbols and module structure), not merely at the level of the fusion ring or anyon content, and this distinction has observable consequences — distinct order parameters, inequivalent reduced topological orders, and non-isomorphic dual symmetry structures — even when the competing phases appear identical by coarser diagnostics. The falsification path is concrete: numerical DMRG or exact diagonalization studies comparing Rep(D₈)- versus Rep(H₈)-type DQCPs in microscopic spin-chain models with identical fusion rings but inequivalent F-symbols should produce distinguishable central charges, entanglement spectra, or finite-size gap scalings if the thesis is correct. If those signatures coincide, the F-symbol distinction is physically inert and the thesis fails. All sources are arXiv preprints; none is peer-reviewed at time of writing. Most cited papers work in 1D; the extension to 2D is speculative and not established by the abstracts. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27166v1, 2605.27193v1, 2605.27672v1, 2605.28688v1, 2605.28794v1, 2605.29745v1, 2605.29875v1, 2605.30421v1, 2605.31185v1, 2605.31540v1, 2605.31601v1, 2605.31602v1, 2606.04651v1, 2606.04748v1, 2606.04958v1, 2606.05845v1, 2606.05856v1, 2606.06343v1, 2606.06412v1, 2606.06432v1, 2606.06490v1, 2606.07041v1, 2606.07241v1, 2606.07247v1, 2606.07269v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20608610"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260609_the-atom_categorical-f-symbol-beyond-landau-criticality-1d_v2.pdf",
+    "size": 77590,
+    "checksum": "md5:e5cc5746d64dc208f61b7840b7a017da"
+   }
+  ]
+ }
+}

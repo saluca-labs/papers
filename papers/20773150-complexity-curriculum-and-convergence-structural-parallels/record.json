@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773151",
+ "concept_doi": "10.5281/zenodo.20773150",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20773151",
+   "doi": "10.5281/zenodo.20773151",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20773151,
+  "recid": "20773151",
+  "conceptrecid": "20773150",
+  "doi": "10.5281/zenodo.20773151",
+  "conceptdoi": "10.5281/zenodo.20773150",
+  "created": "2026-06-20T11:02:37.401498+00:00",
+  "metadata": {
+   "title": "Complexity, Curriculum, and Convergence: Structural Parallels Across Algorithmic Learning Systems",
+   "doi": "10.5281/zenodo.20773151",
+   "publication_date": "2026-06-20",
+   "description": "<p>Modern learning systems—spanning classical metaheuristics, distributed stochastic gradient descent, quantum machine learning, and network complexity theory—independently confront a shared structural tension: how to balance broad exploration with focused exploitation under resource and robustness constraints. This synthesis paper identifies and defends four cross-domain structural parallels grounded in primary sources, without claiming they constitute a unified theory. The parallels are offered as a *heuristic reading* of the corpus rather than as derivations from a shared formal structure; the connections are structural and analogical, not mechanistic. First, the exploration-to-exploitation schedule described in metaheuristic algorithms such as Particle Swarm Optimization and Harmony Search exhibits a temporal annealing structure that is structurally analogous to the easy-to-hard progression advocated in quantum curriculum learning, though the sources do not establish mechanistic identity. Second, Byzantine-resilient distributed SGD and population-based metaheuristics both rely on redundancy or diversity to guard against premature convergence to suboptimal solutions, though the mechanisms differ. Third, the multi-axis complexity rating in the Q-gen quantum circuit dataset resists reduction to a single scalar, paralleling the non-monotone medium articulation measure in network complexity theory—both suggesting that useful complexity measures require multiple orthogonal dimensions. Fourth, the stability-plasticity tradeoff in continual deep reinforcement learning and the intensification-diversification tension in metaheuristics share a common logical structure, though the sources support each framing independently rather than establishing mechanistic equivalence. We discuss implications for cross-domain algorithm design and flag where the parallels remain conjectural. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 0911.3482v5, 1003.1599v2, 1904.05483v2, 2407.02419v4, 2407.18697v2, 2504.08000v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20773150"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_complexity-curriculum-and-convergence-structural-parallels-a_v2.pdf",
+    "size": 79251,
+    "checksum": "md5:c9bf788fb0750b060be6573d34555f21"
+   }
+  ]
+ }
+}

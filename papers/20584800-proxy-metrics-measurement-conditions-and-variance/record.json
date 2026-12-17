@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20592857",
+ "concept_doi": "10.5281/zenodo.20584800",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20584801",
+   "doi": "10.5281/zenodo.20584801",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 0
+  },
+  {
+   "recid": "20592857",
+   "doi": "10.5281/zenodo.20592857",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20592857,
+  "recid": "20592857",
+  "conceptrecid": "20584800",
+  "doi": "10.5281/zenodo.20592857",
+  "conceptdoi": "10.5281/zenodo.20584800",
+  "created": "2026-06-08T11:08:52.138060+00:00",
+  "metadata": {
+   "title": "Proxy Metrics, Measurement Conditions, and Variance Suppression: A Cross-Domain Synthesis of Goodhart's Law, AI Benchmarking, and Statistical Estimation",
+   "doi": "10.5281/zenodo.20592857",
+   "publication_date": "2026-06-08",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Across systems engineering, AI evaluation, and Bayesian statistics, a common structural failure recurs: a summary metric is optimized or reported in place of a richer target, and the conditions under which that substitution is valid go undocumented. This paper offers a heuristic cross-domain reading of three independently developed bodies of work to argue that these failures share a common diagnostic logic. First, a formal analysis of Goodhart's Law establishes that the severity of proxy-target decoupling depends critically on the tail distribution of the measure-goal discrepancy: normal-tailed discrepancies produce only slow correlation decay, while power-law-tailed discrepancies can produce catastrophic or even sign-reversed divergence. Second, AI cognitive benchmarking literature documents how mismatched testing conditions—such as zero-shot model evaluation against trained human subjects—confound performance comparisons independently of any Goodhart dynamic. Third, the nested sampling literature demonstrates that scalar log-evidence estimates can be produced without posterior uncertainty quantification, and that SMC-based reformulations address this gap by yielding unbiased, consistent estimators. We argue that these three domains converge on a shared prescription: proxy metrics require explicit acknowledgment of proxy-target divergence, and benchmark and estimator reports require documentation of the conditions under which the headline figure holds. All cross-domain connections are analogical and heuristic rather than formally derived; no new empirical results are claimed. All primary sources are preprints and carry the caveats appropriate to that status.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 1805.03924v8, 2405.04048v1, 2410.09638v1, 2605.29740v1, 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20584800"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260607_proxy-metrics-measurement-conditions-and-variance-suppressio_v2.pdf",
+    "size": 70008,
+    "checksum": "md5:97de66827ba41c208011d8ca5fd93ebd"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20665122",
+ "concept_doi": "10.5281/zenodo.20664649",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20664650",
+   "doi": "10.5281/zenodo.20664650",
+   "version": null,
+   "publication_date": "2026-06-12",
+   "index": 0
+  },
+  {
+   "recid": "20665122",
+   "doi": "10.5281/zenodo.20665122",
+   "version": null,
+   "publication_date": "2026-06-12",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20665122,
+  "recid": "20665122",
+  "conceptrecid": "20664649",
+  "doi": "10.5281/zenodo.20665122",
+  "conceptdoi": "10.5281/zenodo.20664649",
+  "created": "2026-06-12T11:10:10.180621+00:00",
+  "metadata": {
+   "title": "Noise as a Resource: How Channel Superposition, Purification Scaling, Exceptional-Point Sensitivity, and Complexity-Driven Observability Jointly Suggest a Candidate Constraint on the Extractability of Quantum Advantage from Decoherence",
+   "doi": "10.5281/zenodo.20665122",
+   "publication_date": "2026-06-12",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A persistent assumption in quantum information science holds that noise is an adversary to be suppressed — a substrate degradation that must be overcome before quantum advantage can be realized. A candidate structural pattern visible across several recent preprints challenges this framing: decoherence, understood not as a scalar loss but as a *structured channel*, can serve as an active design variable. This synthesis assembles findings from quant-ph and math-ph preprints (with one cond-mat.stat-mech result relocated to a weakly-connected addendum) to argue that four mechanisms jointly *suggest* — but do not yet formally derive — conditions under which noise transitions from adversarial to exploitable: (1) coherent channel superposition enables destructive interference of noise, including superactivation of otherwise zero quantum capacity [corpus:arxiv:2606.10744]; (2) channel purification under sequential versus parallel strategies reveals that the geometry of channel use — not merely its count — determines noise suppression scaling [corpus:arxiv:2606.12394]; (3) exceptional-point (EP) sensitivity enhancement in non-Hermitian systems offers a route to amplified response at the cost of a precisely characterised fragility [corpus:arxiv:2606.10865]; and (4) a complexity-driven hidden-to-visible transition establishes that quantum information is fundamentally inaccessible below critical measurement circuit depths, regardless of noise level [corpus:arxiv:2606.09765]. Together, these findings suggest that the boundary between quantum advantage and quantum degradation is not a fixed noise threshold but a geometry-dependent, complexity-conditioned surface. **This is a heuristic reading, not a derivation:** the four mechanisms share vocabulary (channel structure, Fisher information, resource extractability) but do not yet share a common formalism, and the bridges between them are argued by analogy rather than by mechanism. The primary falsification path is a joint experiment that simultaneously tunes channel superposition order, purification strategy, EP proximity, and measurement circuit depth, testing whether the predicted advantage surface is separable or exhibits genuine cross-term coupling. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.09716, 2606.09765, 2606.10141, 2606.10700, 2606.10719, 2606.10744, 2606.10865, 2606.12313, 2606.12394</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20664649"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260612_doctor-manhattan_noise-as-resource-channel-geometry-advantage-surface_v2.pdf",
+    "size": 78109,
+    "checksum": "md5:25459437f75ac167650a356cc3a13881"
+   }
+  ]
+ }
+}

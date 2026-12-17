@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Saluca Labs papers: a verified mirror of published Zenodo records"
+message: "This file cites the mirror's tooling. To cite a paper, use the concept DOI in that paper's own CITATION.cff."
+type: software
+authors:
+  - family-names: Ruvalcaba
+    given-names: Cristian
+    affiliation: Saluca Labs
+license: Apache-2.0
+repository-code: "https://github.com/saluca-labs/papers"
+url: "https://zenodo.org/communities/saluca"

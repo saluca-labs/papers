@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/24040220",
+ "concept_doi": "10.5281/zenodo.24040219",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "24040220",
+   "doi": "10.5281/zenodo.24040220",
+   "version": "0.1",
+   "publication_date": "2026-11-07",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 24040220,
+  "recid": "24040220",
+  "conceptrecid": "24040219",
+  "doi": "10.5281/zenodo.24040220",
+  "conceptdoi": "10.5281/zenodo.24040219",
+  "created": "2026-11-07T17:11:57.378502+00:00",
+  "metadata": {
+   "title": "Storm-3358 ARTEX Abuse: A Detection Engineering Analysis of Agentic AI-Driven Intrusions Against the Financial Sector",
+   "doi": "10.5281/zenodo.24040220",
+   "publication_date": "2026-11-07",
+   "description": "<p>In October 2026, the financially motivated threat actor Storm-3358 began targeting organisations in the financial sector using the agentic AI offensive framework ARTEX. Microsoft Threat Intelligence tracks Storm-3358 as a Cambodia-based intrusion cluster that primarily targets financial organisations in Southeast Asia, alongside a smaller number of large financial organisations globally. The actor used ARTEX in combination with conventional automated tools to scan internet-connected systems, exploit security flaws including anonymous file upload and server-side request forgery, and install open-source remote access trojans including WISP, vshell, and AdaptixC2. ARTEX agents leveraged common utilities such as netcat and curl to download these RATs to compromised systems, and used web shells for persistence on compromised web servers. This working paper translates the behavioural patterns described in the Microsoft Security Blog publication into concrete detection opportunities, each tied to a Sigma rule, and identifies the classes of activity that remain invisible to defenders. The analysis covers network connections to published IOC infrastructure, curl-based file downloads, shell execution spawned by PHP processes, and executable permission modifications on downloaded files. It also addresses the limitations of IP-based detection given the actor's use of proxies and VPNs, and the challenge of distinguishing agentic AI tooling from legitimate administrative automation.</p><p><strong>Working draft 0.1, machine drafted.</strong> Companion detection content is in <a href=\"https://github.com/saluca-labs/detection-content\">saluca-labs/detection-content</a> under Apache-2.0.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Ruvalcaba, Cristian",
+     "affiliation": "Saluca LLC"
+    },
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "detection engineering",
+    "ai security",
+    "sigma rules",
+    "threat detection",
+    "blue team"
+   ],
+   "related_identifiers": [
+    {
+     "identifier": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
+     "relation": "isDerivedFrom",
+     "resource_type": "publication-report",
+     "scheme": "url"
+    },
+    {
+     "identifier": "https://github.com/saluca-labs/detection-content",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "url"
+    }
+   ],
+   "version": "0.1",
+   "resource_type": {
+    "title": "Report",
+    "type": "publication",
+    "subtype": "report"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "24040219"
+      }
+     }
+    ]
+   },
+   "notes": "MACHINE-DRAFTED WORKING PAPER (Saluca edition_detection, on Cristian's Telegram press of the detection choice for https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/). Built from the primary source and a launcher assessment whose quotes were string-checked against it; nothing was reproduced or detonated, no rule has run against real telemetry, and Sigma rules are schema-checked only. It must be read and edited by the named human author before publication. The report text is CC-BY-4.0; the detection content and tooling are Apache-2.0 per the repository LICENSE. Prepared with AI assistance."
+  },
+  "files": [
+   {
+    "filename": "detection-content-2026-11-artex-abuse-expands-as-cybercr-source.zip",
+    "size": 1468714,
+    "checksum": "md5:1bdb68779c0cfa4d05987be3a6ee3730"
+   },
+   {
+    "filename": "artex-abuse-expands-as-cybercr-v0.1.md",
+    "size": 20840,
+    "checksum": "md5:a86bdbac713a167f55e6f9b78dadc519"
+   },
+   {
+    "filename": "artex-abuse-expands-as-cybercr-v0.1.pdf",
+    "size": 42544,
+    "checksum": "md5:fe8678c47ba9cf319aae9c6629d9707b"
+   }
+  ]
+ }
+}

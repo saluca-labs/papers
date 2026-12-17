@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773159",
+ "concept_doi": "10.5281/zenodo.20773158",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20773159",
+   "doi": "10.5281/zenodo.20773159",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20773159,
+  "recid": "20773159",
+  "conceptrecid": "20773158",
+  "doi": "10.5281/zenodo.20773159",
+  "conceptdoi": "10.5281/zenodo.20773158",
+  "created": "2026-06-20T11:02:50.793743+00:00",
+  "metadata": {
+   "title": "From Cache to Cognition: Importance-Aware, Multi-Granularity Retention as a Unifying Heuristic for Memory-Efficient Long-Context LLM Inference",
+   "doi": "10.5281/zenodo.20773159",
+   "publication_date": "2026-06-20",
+   "description": "<p>The KV cache is a central memory management challenge in long-context LLM inference: its size scales as O(B·T·n_l·n_h·d_h), and at sequence lengths of thousands of tokens it can dominate total memory consumption, exceeding even model-parameter storage. Existing compression strategies address this challenge along three largely independent dimensions—sequence-wise token eviction, layer-wise budget reallocation, and storage-tier offloading to DRAM or NVMe SSD—yet no single prior work frames these as instantiations of a common principle. This paper proposes that **importance-aware, multi-granularity retention** constitutes a useful *heuristic reading* of these strategies: each selectively preserves high-importance information at a different granularity (token, layer, or storage tier), and the orthogonality of these dimensions suggests—but does not yet demonstrate—that their combination could yield additive efficiency gains. We ground this reading in four preprint-stage systems—XKV, SqueezeAttention, Dual-Blade, and xKV—and note structural parallels to classical OS virtual memory hierarchies, while carefully scoping the analogy and its limits. We identify token eviction's irreversibility as a key limitation that distinguishes inference-time cache management from classical caching, and flag joint co-optimization of all three dimensions as an under-explored research direction. All quantitative figures are attributed to specific preprint sources and hedged accordingly. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2404.04793v2, 2412.05896v1, 2503.18893v2, 2511.00321v1, 2604.26557v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20773158"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_from-cache-to-cognition-importance-aware-multi-granularity-r_v2.pdf",
+    "size": 70139,
+    "checksum": "md5:737c6a4866726dfbe25d2cd8de986106"
+   }
+  ]
+ }
+}

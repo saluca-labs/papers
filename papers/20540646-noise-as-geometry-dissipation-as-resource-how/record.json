@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20541084",
+ "concept_doi": "10.5281/zenodo.20540646",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20540647",
+   "doi": "10.5281/zenodo.20540647",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 0
+  },
+  {
+   "recid": "20541084",
+   "doi": "10.5281/zenodo.20541084",
+   "version": null,
+   "publication_date": "2026-06-04",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20541084,
+  "recid": "20541084",
+  "conceptrecid": "20540646",
+  "doi": "10.5281/zenodo.20541084",
+  "conceptdoi": "10.5281/zenodo.20540646",
+  "created": "2026-06-04T11:09:53.312019+00:00",
+  "metadata": {
+   "title": "Noise as Geometry, Dissipation as Resource: How Quantum Phase Slips, Programmable Decoherence, and Thermodynamic Precision Constraints Reveal a Unified Role for Fluctuations in Quantum Dynamics",
+   "doi": "10.5281/zenodo.20541084",
+   "publication_date": "2026-06-04",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A persistent assumption in quantum information and quantum thermodynamics holds that noise and dissipation are adversaries to be suppressed. A candidate heuristic reading of several recent preprints across quant-ph and cond-mat.stat-mech suggests a more structured picture: fluctuations — quantum phase slips, engineered logical decoherence, and thermodynamic irreversibility — occupy a spectrum from obstacle to resource, and the position on that spectrum is governed by identifiable geometric and thermodynamic mechanisms rather than by the magnitude of the noise alone. This synthesis draws on six findings: the Keldysh path-integral analysis of quantum synchronization breakdown via phase-slip proliferation [corpus:arxiv:2605.30302]; the companion result on Fock-state limit cycles where phase slips decay exponentially and synchronization is achievable [corpus:arxiv:2605.30271]; the programmable-dissipation framework that repurposes fault-tolerant error correction to sculpt target open-system dynamics [corpus:arxiv:2605.30217]; a geometric argument that non-unital noise expands the manifold of reachable pure states, accelerating approach to Haar-like distributions in a one-qubit model [corpus:arxiv:2605.30026]; the universal thermokinetic decomposition — derived for classical Langevin dynamics — showing that dissipation suppresses fluctuations of predictability rather than enhancing mean predictability at short times [corpus:arxiv:2605.29957]; and the non-linear spin-noise scaling in warm atomic vapors that reveals many-body correlations through a quadratic density dependence [corpus:arxiv:2605.31262]. A weakly connected addendum discusses the improved Lindbladian simulation sample-complexity bounds [corpus:arxiv:2605.30301] as a computational analogue of the same resource-vs-overhead tension. The synthesis is a heuristic reading, not a derivation: the sources share vocabulary and structural analogies but do not share a single formal framework, and the cross-domain bridges are argued at the level of mechanism-level parallel rather than formal equivalence. The central falsification path is: if non-unital noise channels can be shown to *not* accelerate convergence to Haar-like distributions in systems where phase-slip rates are independently controlled, the geometric expansion argument fails. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29957, 2605.30026, 2605.30139, 2605.30217, 2605.30271, 2605.30301, 2605.30302, 2605.31262, 2605.31544</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20540646"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260604_doctor-manhattan_noise-geometry-dissipation-resource-quantum-dynamics_v2.pdf",
+    "size": 68346,
+    "checksum": "md5:96beb83045d0ec0821bdc9d4a31e1f52"
+   }
+  ]
+ }
+}

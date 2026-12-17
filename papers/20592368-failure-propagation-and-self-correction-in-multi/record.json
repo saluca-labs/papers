@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981441",
+ "concept_doi": "10.5281/zenodo.20592368",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20592369",
+   "doi": "10.5281/zenodo.20592369",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 0
+  },
+  {
+   "recid": "20592870",
+   "doi": "10.5281/zenodo.20592870",
+   "version": null,
+   "publication_date": "2026-06-08",
+   "index": 1
+  },
+  {
+   "recid": "22981441",
+   "doi": "10.5281/zenodo.22981441",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981441,
+  "recid": "22981441",
+  "conceptrecid": "20592368",
+  "doi": "10.5281/zenodo.22981441",
+  "conceptdoi": "10.5281/zenodo.20592368",
+  "created": "2026-09-26T20:58:09.528547+00:00",
+  "metadata": {
+   "title": "Failure Propagation and Self-Correction in Multi-Agent LLM Systems: How Deliberative Consensus, Credit Assignment, and Architectural Isolation Jointly Determine Systemic Reliability",
+   "doi": "10.5281/zenodo.22981441",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>This version corrects the use of a withdrawn preprint. Version 2 cited the CONCAT framework (<a href=\"https://arxiv.org/abs/2605.29612\">arXiv:2605.29612</a>) in Section 3.4 and reported its results of up to 2.02x higher efficiency and a 50.1% latency reduction. On 2026-09-22 its authors withdrew the manuscript, writing: \"We identified a potential issue in the repeated-run evaluation of our method that may have caused unintended prompt overlap across runs and affected the reported results. We therefore withdraw the manuscript for further investigation and re-evaluation\". Those results are removed from the body and the Discussion, and CONCAT is no longer used as evidence; the claim it supported rests, as before, on its two other sources. The Limitations section records the withdrawal. Typographic dashes are removed, mathematical symbols now render in the PDF, and the file carries a neutral name. The abstract below is unchanged apart from punctuation. The problem was found by an automated check and confirmed by hand against arXiv; this version has not had a full claim-by-claim audit.</strong></p><p>Multi-agent LLM systems are increasingly deployed in settings where individual agent failures can cascade across the collective, yet the mechanisms by which such failures propagate, and the structural conditions under which they are contained or corrected, remain poorly characterised. This paper synthesises seven findings from recent cs.MA and cs.DC preprints to argue a <strong>candidate structural pattern</strong> (a heuristic reading, not a derivation from a shared formal structure): systemic reliability in multi-agent LLM systems is not primarily a function of individual agent capability, but of the interaction between (a) the topology through which errors can propagate, (b) the credit-assignment mechanisms that identify which components generated the error, and (c) the architectural isolation boundaries that prevent a failure in one execution channel from contaminating others. We argue the analogy by naming specific mechanisms in each case rather than by appeal to a unified formalism.</p><p>The corpus draws from cs.MA papers on multi-agent deliberation, self-evolution, coordination policy learning, and governance infrastructure, supplemented by cs.DC work on federated orchestration and zero-trust enforcement at physical actuation boundaries. Key findings include: deliberative consensus among LLM agents can <em>degrade</em> accuracy below single-model baselines when high-confidence wrong agents flip correct ones <a href=\"https://arxiv.org/abs/2605.30802\">arXiv:2605.30802</a>; architectural channel isolation failures silently block cross-agent memory injection regardless of agent-level correctness <a href=\"https://arxiv.org/abs/2606.04896\">arXiv:2606.04896</a>; governance layers at the execution boundary reduce unsafe executions from 88% to near-zero without modifying underlying generators <a href=\"https://arxiv.org/abs/2606.04306\">arXiv:2606.04306</a>; and temporal plus structural credit decomposition substantially reduces query complexity in MAS optimisation <a href=\"https://arxiv.org/abs/2605.30227\">arXiv:2605.30227</a>. Together these findings suggest that failure propagation and self-correction are topology-dependent phenomena that cannot be addressed by improving agent intelligence alone.</p><p>Falsification path: if deliberative degradation disappears when inter-agent error correlation is experimentally reduced below 0.3, the error-propagation mechanism is confirmed; if it persists, the topology hypothesis is insufficient and capability variance must be the primary driver.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-08, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20592368"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_failure-propagation-and-self-correction-in-multi-agent-llm-systems-how_v3.pdf",
+    "size": 80273,
+    "checksum": "md5:2f8a69024c1ad87cbe56374d34224a57"
+   }
+  ]
+ }
+}

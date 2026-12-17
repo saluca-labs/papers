@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773290",
+ "concept_doi": "10.5281/zenodo.20772956",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20772957",
+   "doi": "10.5281/zenodo.20772957",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773290",
+   "doi": "10.5281/zenodo.20773290",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773290,
+  "recid": "20773290",
+  "conceptrecid": "20772956",
+  "doi": "10.5281/zenodo.20773290",
+  "conceptdoi": "10.5281/zenodo.20772956",
+  "created": "2026-06-20T11:13:44.924758+00:00",
+  "metadata": {
+   "title": "Iterative Repair as a Software Engineering Primitive: How Feedback-Driven Loops, Harness Integrity, and Behavioral Fingerprinting Jointly Define Agent Reliability",
+   "doi": "10.5281/zenodo.20773290",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A structural pattern emerges across a cluster of recent software engineering and programming-language preprints: **iterative repair loops**, in which an agent or tool repeatedly generates, executes, observes failure, and patches, are both the primary mechanism by which LLM-based systems achieve non-trivial correctness and the primary mechanism by which they fail silently when the feedback signal is corrupted, absent, or mismeasured. This synthesis draws on eight papers spanning cs.SE and cs.PL (arXiv IDs: 2606.20512, 2606.19725, 2606.06324, 2606.07314, 2606.04056, 2606.18168, 2606.16988, 2606.02494) to argue, as a **candidate heuristic reading** rather than a formal derivation, that iterative repair is not merely a useful engineering trick but the load-bearing epistemological primitive of current agentic software development—and that its reliability is determined almost entirely by three upstream factors: (1) the quality of the oracle signal feeding each repair iteration, (2) the structural integrity of the harness executing and observing the agent, and (3) the behavioral fingerprint the agent leaves in its trajectory, which is currently the only practical instrument for auditing whether the repair process is sound. The sources share a common engineering substrate but not a shared formal framework; the three-factor structure is a reading imposed by the synthesiser, not derived from the papers themselves. The falsification path is concrete: instrument a controlled SWE-bench variant in which oracle strength is systematically degraded from ground-truth test execution to assertion-free presence checks, and measure whether resolve rates track oracle quality monotonically. If they do not, the oracle-primacy claim fails. The synthesis selects from a candidate pool of roughly 31 papers; selection criteria and dropped candidates are disclosed in the dedicated Selection Process subsection (§2.1). ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27328, 2605.27332, 2605.29490, 2605.31389, 2606.01490, 2606.02442, 2606.02494, 2606.02854, 2606.04056, 2606.06324, 2606.06492, 2606.07314, 2606.07412, 2606.09686, 2606.09800, 2606.11076, 2606.11117, 2606.12064, 2606.12212, 2606.16187, 2606.16988, 2606.16999, 2606.18168, 2606.19055, 2606.19616, 2606.19725, 2606.20243, 2606.20512, 2606.31004, 2606.31520</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20772956"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_speedy_iterative-repair-oracle-harness-fingerprint-agent-reliability_v2.pdf",
+    "size": 72438,
+    "checksum": "md5:db7ae1a15bb60183177eb2e1f0bc654e"
+   }
+  ]
+ }
+}

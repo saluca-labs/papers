@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520109",
+ "concept_doi": "10.5281/zenodo.20519769",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519770",
+   "doi": "10.5281/zenodo.20519770",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520109",
+   "doi": "10.5281/zenodo.20520109",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520109,
+  "recid": "20520109",
+  "conceptrecid": "20519769",
+  "doi": "10.5281/zenodo.20520109",
+  "conceptdoi": "10.5281/zenodo.20519769",
+  "created": "2026-06-03T04:07:59.311013+00:00",
+  "metadata": {
+   "title": "Dimensionality, Channels, and the Limits of Ideal Observers: A Signal-Processing Synthesis of Computational Tractability in Task-Based Medical Image Quality Assessment",
+   "doi": "10.5281/zenodo.20520109",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Medical imaging systems are routinely designed and optimized against figures of merit (FOMs) that are meant to capture how well a system supports a clinician's diagnostic task — not merely how a reconstructed image looks. The gold standard for such task-based image quality (IQ) assessment is the ideal observer: either the Bayesian Ideal Observer (IO), which is optimal over all possible decision strategies, or its tractable linear cousin, the Hotelling Observer (HO). Both, however, become computationally intractable when applied directly to high-dimensional image data, a barrier that has long prevented their routine use in practical imaging system optimization pipelines. This paper synthesizes the theoretical and algorithmic landscape surrounding this tractability problem, drawing on a recent corpus contribution that introduces a conjugate gradient (CG)-based method for constructing efficient channels — dimensionality-reduction operators that project image data into a subspace where IO and HO computations become feasible [corpus:arxiv:2605.29415]. The thesis advanced here is offered as a *heuristic reading*, not a formal derivation: the channel-construction problem can be productively viewed as a signal subspace estimation problem, and iterative Krylov-space methods such as conjugate gradient appear well-matched to its structure because they implicitly exploit the low-rank geometry of the task-relevant signal manifold without requiring explicit eigendecomposition of the full covariance operator. Whether this reading captures the operative mechanism, rather than merely a structural analogy at the level of formalism, is an open empirical question identified throughout. We situate this contribution within the broader signal-processing framework of dimensionality reduction, matched filtering, and Fisher information geometry, arguing — as a candidate interpretive framing — that the CG-channel approach resembles an adaptive matched filter in a statistical detection sense. We identify the key falsification paths: the approach's practical advantage over prior channel-construction methods (e.g., PCA-based or Laguerre-Gauss channels) is hypothesized to hold when the task-relevant signal occupies a low-dimensional but non-trivially structured subspace — a condition that should fail, and thereby falsify the advantage, when the signal covariance is nearly isotropic or when the background covariance is highly non-stationary in ways that defeat Krylov convergence. We discuss implications for adaptive imaging system design, open algorithmic questions, and the fundamental information-theoretic limits that no channel mechanism can circumvent. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29415</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519769"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260602_static-shock_cg-channels-ideal-observers-medical-imaging_v2.pdf",
+    "size": 85162,
+    "checksum": "md5:345241df4eebc1a9923c0854c6c6b5c2"
+   }
+  ]
+ }
+}

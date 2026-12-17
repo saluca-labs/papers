@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20701361",
+ "concept_doi": "10.5281/zenodo.20700895",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20700896",
+   "doi": "10.5281/zenodo.20700896",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 0
+  },
+  {
+   "recid": "20701361",
+   "doi": "10.5281/zenodo.20701361",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20701361,
+  "recid": "20701361",
+  "conceptrecid": "20700895",
+  "doi": "10.5281/zenodo.20701361",
+  "conceptdoi": "10.5281/zenodo.20700895",
+  "created": "2026-06-15T11:09:59.896214+00:00",
+  "metadata": {
+   "title": "Burst Codes, Compressed Policies, and Criticality-Indexed Representations: A Candidate Framework for How Neural Coding Geometry Constrains Cognitive Computation",
+   "doi": "10.5281/zenodo.20701361",
+   "publication_date": "2026-06-15",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>How does the geometric structure of neural population activity constrain the computations that neural circuits can support? This paper synthesizes five to seven recent findings from the q-bio.NC and cs.CL literature to argue—as a heuristic reading, not a formal derivation—that neural coding geometry is not merely a description of population activity but may function as an active constraint on cognitive computation. Specifically, we draw together evidence that: (1) burst-fraction coding in motor cortex implements a bilinear gate separating goal from state information at the single-neuron level [corpus:arxiv:2606.10891]; (2) inhibition-dominated threshold-linear networks can support compositional computation through low-rank gluing rules that constrain global fixed points to combinations of local fixed points [corpus:arxiv:2606.07336]; (3) hyperbolic geometry in hippocampal population codes is theoretically linked to larger associative memory capacity than Euclidean alternatives, though the empirical grounding of this link is indirect [corpus:arxiv:2606.10238]; (4) scale-free multifractal dynamics—whose progressive collapse toward monofractality tracks both aging and dementia severity—reflect a criticality-indexed regime whose deviation may characterize early psychosis and prodromal neurodegeneration, as suggested by correlational evidence across three distinct modalities [corpus:arxiv:2606.10889][corpus:arxiv:2606.10222][corpus:arxiv:2606.05870]; and (5) chaotic recurrent dynamics are theoretically shown to induce local roughness and global smoothness in representational manifolds, a structure proposed to act as an intrinsic regularizer [corpus:arxiv:2606.04426]. Together these findings suggest—as a candidate heuristic, not a proven principle—that the *shape* of neural representations may mechanistically determine what computations a circuit can reliably perform. The falsification path is concrete: if hyperbolic geometry in hippocampus is surgically replaced by Euclidean geometry (e.g., via targeted optogenetic disruption of place-cell tuning curves) without degrading memory capacity, the capacity-geometry link is refuted. We note that the cross-domain bridge between geometry and computation is argued by mechanism where available, and flagged as analogical where it is not. All sources are preprints; peer-review status is unconfirmed. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.01841, 2606.02305, 2606.03700, 2606.04066, 2606.04426, 2606.05870, 2606.07336, 2606.09770, 2606.10222, 2606.10238, 2606.10889, 2606.10891, 2606.13132</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20700895"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260615_martian-manhunter_neural-coding-geometry-computational-constraint_v2.pdf",
+    "size": 69613,
+    "checksum": "md5:b8a06cf75df6fad10f4b86d40e81469b"
+   }
+  ]
+ }
+}

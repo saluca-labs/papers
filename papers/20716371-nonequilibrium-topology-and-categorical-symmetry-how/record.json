@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20716793",
+ "concept_doi": "10.5281/zenodo.20716371",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20716372",
+   "doi": "10.5281/zenodo.20716372",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 0
+  },
+  {
+   "recid": "20716793",
+   "doi": "10.5281/zenodo.20716793",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20716793,
+  "recid": "20716793",
+  "conceptrecid": "20716371",
+  "doi": "10.5281/zenodo.20716793",
+  "conceptdoi": "10.5281/zenodo.20716371",
+  "created": "2026-06-16T11:10:02.472505+00:00",
+  "metadata": {
+   "title": "Nonequilibrium Topology and Categorical Symmetry: How Protocol-Dependent Order, Non-Invertible Defect Statistics, Excitation-Density Control, Anomaly Structure, and Microscopic Universality Jointly Constrain the Emergence of Topological Order in Driven Quantum Systems",
+   "doi": "10.5281/zenodo.20716793",
+   "publication_date": "2026-06-16",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A structurally coherent pattern is proposed across recent preprints in cond-mat.str-el and cond-mat.mes-hall: the question of *when* and *how* topological order emerges in quantum many-body systems cannot be answered by equilibrium phase diagrams alone. The emergence depends jointly on (i) the microscopic excitation production mechanism during dynamical protocols, (ii) the categorical symmetry structure that classifies what phases are even reachable, (iii) the anomaly type encoded in the Lyndon–Hochschild–Serre spectral sequence, (iv) the defect statistics and fusion rules that distinguish topological phases sharing identical anyon content, and (v) the non-Hermitian or interaction-driven amplification of charge instabilities near exceptional points. **This is a heuristic reading, not a derivation: the five sources share conceptual architecture but not a common formalism, and the connections between threads are structural analogies argued at the level of mechanism below, not formal equivalences.** The thesis, stated as a candidate structural pattern worth investigating, is: **topological order is protocol-sensitive precisely because the categorical invariants that distinguish phases are invisible to local order parameters and can be populated or evacuated only by excitation-density-controlled dynamics**. Concretely, a sudden quench generically populates excitations that are orthogonal to the topological ground-state manifold, while slow ramps suppress this population via Kibble–Zurek mechanisms; categorical symmetry then determines which topological sectors are accessible at all; and anomaly type (E∞^{1,2} vs. E∞^{2,1}) determines whether the transition is dual to ordinary symmetry breaking or to the spontaneous breaking of a non-invertible symmetry. The falsification path is concrete: DMRG or tensor-network simulations of a spin-1/2 chain with D₈ LSM anomaly should show that a sudden quench into the DQCP regime fails to build non-invertible Rep(H₈) order parameters, while an adiabatic ramp does—a prediction that follows from the corpus findings taken together but has not yet been directly tested. Primary categories drawn upon: cond-mat.str-el (seven papers), cond-mat.mes-hall (two papers), cond-mat.dis-nn (one paper, weakly connected, see Weakly-Connected Addendum). ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27166, 2605.27672, 2605.29875, 2605.31602, 2606.05856, 2606.06343, 2606.06466, 2606.07241, 2606.07247, 2606.08558, 2606.09722, 2606.09759, 2606.11048, 2606.11303, 2606.11527, 2606.12089, 2606.12180, 2606.12353</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20716371"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260616_the-atom_nonequilibrium-topology-categorical-symmetry-excitation-density-control_v2.pdf",
+    "size": 74443,
+    "checksum": "md5:41c363c50b33d9be1715a61cac21abc0"
+   }
+  ]
+ }
+}

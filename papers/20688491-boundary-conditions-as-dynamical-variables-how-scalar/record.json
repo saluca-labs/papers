@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20688774",
+ "concept_doi": "10.5281/zenodo.20688491",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20688492",
+   "doi": "10.5281/zenodo.20688492",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 0
+  },
+  {
+   "recid": "20688774",
+   "doi": "10.5281/zenodo.20688774",
+   "version": null,
+   "publication_date": "2026-06-14",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20688774,
+  "recid": "20688774",
+  "conceptrecid": "20688491",
+  "doi": "10.5281/zenodo.20688774",
+  "conceptdoi": "10.5281/zenodo.20688491",
+  "created": "2026-06-14T11:09:04.446790+00:00",
+  "metadata": {
+   "title": "Boundary Conditions as Dynamical Variables: How Scalar Clouds, Robin Boundaries, Hagedorn Transitions, Stochastic Open Systems, Quantum Post-Selection, Entanglement Harvesting, and a Fluctuating Wall Jointly Suggest a Candidate Framework for Boundary-Mediated Phase Transitions in Curved Spacetime",
+   "doi": "10.5281/zenodo.20688774",
+   "publication_date": "2026-06-14",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern across several recent preprints in hep-th and gr-qc suggests that **boundary conditions**, rather than bulk dynamics alone, act as primary control parameters for phase transitions, spectral structure, and information transport in curved-spacetime quantum systems. This paper offers a heuristic reading — explicitly not a derivation — of six corpus findings through this lens. The sources span: stationary scalar clouds around rotating black holes governed by Robin boundary conditions [corpus:arxiv:2606.09694], the open-quantum-system formulation of stochastic inflation in which coarse-graining boundaries generate GKLS dynamics for a free test field [corpus:arxiv:2606.12636], a post-selected cosmological model in which boundary conditions on the quantum ensemble replace dark energy [corpus:arxiv:2606.12297], quantum entanglement harvested near a Lorentz-violating BTZ black hole where the spatial placement of detectors mediates asymmetric steering [corpus:arxiv:2606.12766], the Hagedorn transition in which the thermal scalar boundary state controls the exit problem [corpus:arxiv:2606.13611], and a fluctuating conducting wall that entangles field modes across sub-cavities through mechanical boundary fluctuations [corpus:arxiv:2606.12338]. A weakly-connected addendum discusses the Hawking–Page universality result [corpus:arxiv:2606.10680] as a thermodynamic boundary analogue. The synthesising hypothesis is: **in each case, the boundary condition is not merely a constraint on a solution but a dynamical variable whose variation drives qualitatively distinct phases**. The falsification path for this reading is concrete: for the scalar-cloud case, varying the Robin parameter continuously through its critical value should produce a measurable bifurcation in the quasinormal mode spectrum; this is a computation the abstract of [corpus:arxiv:2606.09694] partially establishes but does not exhaust. We identify where the analogy holds at the level of mechanism and where it is merely structural vocabulary, and we flag every abstract-level caveat that limits the scope of each claim. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.09694, 2606.10647, 2606.10680, 2606.11504, 2606.12297, 2606.12338, 2606.12636, 2606.12766, 2606.12929, 2606.13167, 2606.13611, 2606.13642, 2606.13665</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20688491"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260614_adam-strange_boundary-conditions-phase-transitions-curved-spacetime_v2.pdf",
+    "size": 75467,
+    "checksum": "md5:5e1a5ea864da7c4fcfdb88ade98dfce4"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20760914",
+ "concept_doi": "10.5281/zenodo.20760911",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20760912",
+   "doi": "10.5281/zenodo.20760912",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 0
+  },
+  {
+   "recid": "20760914",
+   "doi": "10.5281/zenodo.20760914",
+   "version": null,
+   "publication_date": "2026-06-19",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20760914,
+  "recid": "20760914",
+  "conceptrecid": "20760911",
+  "doi": "10.5281/zenodo.20760914",
+  "conceptdoi": "10.5281/zenodo.20760911",
+  "created": "2026-06-19T11:04:37.269771+00:00",
+  "metadata": {
+   "title": "Representational Geometry as a Shared Constraint: How Neural Population Codes, LLM Semantic Spaces, and Cortical Dynamics Jointly Suggest a Candidate Framework for Structured Inference",
+   "doi": "10.5281/zenodo.20760914",
+   "publication_date": "2026-06-19",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern across recent neuroscience and language-model research is that useful computation depends not merely on the dimensionality or raw capacity of a representational space, but on the *geometry* of that space — the angles, distances, curvatures, and factorization structure that determine what can be decoded, generalized, or composed from stored representations. This paper synthesizes six to seven findings from recent arXiv preprints in q-bio.NC and cs.CL to argue, as a heuristic reading rather than a derivation, that representational geometry functions as a shared structural constraint across three domains: neural population coding in biological cortex, semantic alignment between large language models and human brains, and the compositional dynamics of recurrent networks. Specific findings anchor the synthesis: hyperbolic geometry in hippocampal population codes is theoretically proposed to improve memory capacity and decoding accuracy [corpus:arxiv:2606.10238]; linear contrastive decoders outperform nonlinear alternatives for brain decoding, a result the authors interpret as evidence that fMRI measurements linearize neural representations [corpus:arxiv:2606.19081]; LLMs and humans share multidimensional but geometrically non-identical semantic spaces, with larger models converging more closely but not fully [corpus:arxiv:2606.11598]; chaotic recurrent networks are theoretically shown to produce smooth global representational manifolds through local roughness that acts as an intrinsic regularizer [corpus:arxiv:2606.04066]; compositional fixed points in threshold-linear networks are geometrically constrained by low-rank inter-module couplings [corpus:arxiv:2606.07336]; and single-neuron burst fractions encode goal information through a bilinear gating mechanism that separates goal and state geometry in motor cortex [corpus:arxiv:2606.10891]. The falsification path is concrete: if representational geometry is the operative constraint, then interventions that preserve behavioral outputs while scrambling geometric structure (e.g., isometric re-embedding into a different curvature) should degrade downstream computation in predictable ways. All sources are preprints; claims are hedged accordingly. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.04066, 2606.07336, 2606.10238, 2606.10891, 2606.11598, 2606.19081</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20760911"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_martian-manhunter_representational-geometry-neural-llm-computation_v2.pdf",
+    "size": 71100,
+    "checksum": "md5:b52c0f90d5ccaa0f31e609c806af65be"
+   }
+  ]
+ }
+}

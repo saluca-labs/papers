@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20579964",
+ "concept_doi": "10.5281/zenodo.20579684",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20579685",
+   "doi": "10.5281/zenodo.20579685",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 0
+  },
+  {
+   "recid": "20579964",
+   "doi": "10.5281/zenodo.20579964",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20579964,
+  "recid": "20579964",
+  "conceptrecid": "20579684",
+  "doi": "10.5281/zenodo.20579964",
+  "conceptdoi": "10.5281/zenodo.20579684",
+  "created": "2026-06-07T11:10:56.843404+00:00",
+  "metadata": {
+   "title": "Topological Degeneracy, Morphological Ambiguity, and the Limits of Waveform Discrimination: How Domain-Wall Mimicry, Orbital Eccentricity Systematics, and Optical Shadow Degeneracy Converge on a Shared Inference Boundary",
+   "doi": "10.5281/zenodo.20579964",
+   "publication_date": "2026-06-07",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring pattern emerges across three nominally independent sub-fields of gravitational-wave and compact-object astrophysics: the existence of a **morphological degeneracy boundary** at which fundamentally distinct physical hypotheses produce observationally indistinguishable signals, even in principle, at current or near-future detector sensitivities. This paper is a heuristic reading, not a derivation — the structural analogy identified here is supported by independent evidence but does not rest on a shared formal framework. We synthesize findings from gravitational-wave source modeling (hep-th/gr-qc), black-hole optical imaging (gr-qc), and compact-binary parameter estimation (gr-qc) to argue that three specific degeneracy mechanisms — (1) domain-wall/binary-black-hole waveform morphology overlap [corpus:arxiv:2606.06478], (2) systematic bias and model-dependent eccentricity estimation in highly eccentric or unbound binaries [corpus:arxiv:2605.28716] [corpus:arxiv:2605.28715], and (3) shadow-profile degeneracy between horizonless objects and multi-horizon black holes [corpus:arxiv:2605.29974] — share a common structural feature: the observable that would discriminate hypotheses lies *below* the resolution floor imposed by noise, waveform systematics, or geometric projection. A fourth source concerning quantum geometry fluctuations [corpus:arxiv:2606.06372] is included as a weakly-connected addendum, motivating why the degeneracy may persist even in principle at Planck-adjacent scales. The central falsification path is concrete: the domain-wall degeneracy is broken by multi-event joint parameter consistency at the level of a shared scalar-field mass, testable with three or more anomalous events in O5/O6; the eccentricity degeneracy is broken by waveform mismatch below 2% across the full inspiral-merger-ringdown for eccentricities up to ~0.9, as reported for the SXS-calibrated SEOBNRv6EHM model [corpus:arxiv:2605.28715]; and the optical shadow degeneracy is broken by radial-profile diagnostics at fixed versus rescaled impact parameter [corpus:arxiv:2605.29974]. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.28715, 2605.28716, 2605.29974, 2606.06372, 2606.06376, 2606.06478</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20579684"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260607_adam-strange_morphological-degeneracy-boundary-compact-object-inference_v2.pdf",
+    "size": 71995,
+    "checksum": "md5:56dea7cbf71e1ea14dac7200cf7ebe77"
+   }
+  ]
+ }
+}

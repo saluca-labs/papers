@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20701379",
+ "concept_doi": "10.5281/zenodo.20700908",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20700909",
+   "doi": "10.5281/zenodo.20700909",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 0
+  },
+  {
+   "recid": "20701379",
+   "doi": "10.5281/zenodo.20701379",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20701379,
+  "recid": "20701379",
+  "conceptrecid": "20700908",
+  "doi": "10.5281/zenodo.20701379",
+  "conceptdoi": "10.5281/zenodo.20700908",
+  "created": "2026-06-15T11:10:28.379224+00:00",
+  "metadata": {
+   "title": "Excitation Topology and Symmetry-Breaking Without Landau: How Non-Invertible Symmetries, Defect Statistics, Anomaly Structure, and Excitation-Density Control Jointly Constrain Beyond-Landau Phase Transitions in Correlated Quantum Systems",
+   "doi": "10.5281/zenodo.20701379",
+   "publication_date": "2026-06-15",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>The Landau paradigm—classifying phases by local order parameters and transitions by spontaneous symmetry breaking—has long been understood to be incomplete. Deconfined quantum critical points (DQCPs), topological orders, and symmetry-protected phases resist Landau characterization. A candidate structural pattern now emerging across the cond-mat.str-el corpus is that the failure of the Landau paradigm is not merely an exception but a systematic consequence of three interlocking mechanisms: (1) the presence of non-invertible symmetries whose breaking generates order parameters obeying generalized algebraic structures rather than group representations; (2) the role of anomaly type—specifically the position of the Lieb-Schultz-Mattis (LSM) anomaly class in the Lyndon-Hochschild-Serre spectral sequence—in determining whether a critical point is dual to ordinary symmetry breaking or to non-invertible symmetry breaking; and (3) excitation-density control as the decisive factor separating phases that merely enter the topological regime from those that develop genuine topological order. This synthesis draws on six papers from cond-mat.str-el and one from cond-mat.mes-hall (as a mechanistic comparator), all posted within the last 30 days. The thesis is presented as a *heuristic structural reading*, not a derivation from a shared formalism: the cited papers use distinct mathematical frameworks (fusion categories, spectral sequences, sequential circuits, tensor networks, quadratic fermion mappings), and we argue that these frameworks share a common organizational principle—the algebra of defects and condensable objects—rather than a common Lagrangian. This interpretive bridge is itself a hypothesis, not a theorem. The primary falsification path is explicit: if a direct DQCP transition between twin phases (as defined by [corpus:arxiv:2605.31601v1]) can be shown to be continuously connected to a hidden symmetry-breaking transition upon deformation of the Hamiltonian, the structural independence of beyond-Landau transitions claimed here would be overturned. Numerical DMRG or tensor-network studies on the specific models of [corpus:arxiv:2606.06343v1] and [corpus:arxiv:2605.27672v1] with explicitly broken categorical symmetry would constitute such a test. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27166v1, 2605.27193v1, 2605.27672v1, 2605.31601v1, 2605.31602v1, 2606.05856v1, 2606.06343v1, 2606.11303v1, 2606.11527v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20700908"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260615_the-atom_beyond-landau-non-invertible-symmetry-anomaly-excitation-density_v2.pdf",
+    "size": 76001,
+    "checksum": "md5:5cec4c298e714da76fa05a6925f3764e"
+   }
+  ]
+ }
+}

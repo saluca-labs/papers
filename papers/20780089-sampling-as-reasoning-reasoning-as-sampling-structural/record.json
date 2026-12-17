@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783679",
+ "concept_doi": "10.5281/zenodo.20780089",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20780090",
+   "doi": "10.5281/zenodo.20780090",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  },
+  {
+   "recid": "20783679",
+   "doi": "10.5281/zenodo.20783679",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20783679,
+  "recid": "20783679",
+  "conceptrecid": "20780089",
+  "doi": "10.5281/zenodo.20783679",
+  "conceptdoi": "10.5281/zenodo.20780089",
+  "created": "2026-06-21T11:02:02.982901+00:00",
+  "metadata": {
+   "title": "Sampling as Reasoning, Reasoning as Sampling: Structural Parallels and Their Limits Across Generative Inference and Chain-of-Thought",
+   "doi": "10.5281/zenodo.20783679",
+   "publication_date": "2026-06-21",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Chain-of-thought (CoT) reasoning in large language models and sequential Monte Carlo (SMC) inference in probabilistic graphical models share a common mathematical skeleton: both decompose a joint distribution as a product of conditional distributions over sequential steps. This paper consolidates that structural parallel and examines where it yields actionable insights and where it breaks down. We draw on recent preprints to establish four grounded observations. First, the autoregressive product-of-conditionals formulation of CoT reasoning is formally analogous to the sequential factorization used in SMC, though the primary sources do not derive principled resampling or degeneracy diagnostics from this analogy; the parallel is therefore offered as a *heuristic reading* of shared mathematical form, not a derivation. Second, antithetic sampling demonstrably reduces variance and improves diversity in diffusion model outputs (a preprint-only, conjecture-dependent result); whether an analogous construction for reasoning traces would reduce answer variance remains speculative. Third, sample-consistency hallucination detectors such as SelfCheckGPT measure inter-sample disagreement as a proxy for hallucination risk, bearing surface resemblance to SMC variance diagnostics, but the sources do not characterize them as such. Fourth, faithfulness failures in CoT involve distinct causal and coverage dimensions that formal verification does not resolve. Throughout, we carefully distinguish what the cited sources establish from what remains conjecture, offering a hedged map of where sampling theory may—and may not—illuminate language model reasoning. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30327v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20780089"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_sampling-as-reasoning-reasoning-as-sampling-structural-paral_v2.pdf",
+    "size": 87798,
+    "checksum": "md5:10c63e804565d986dce1a14b1c34fca1"
+   }
+  ]
+ }
+}

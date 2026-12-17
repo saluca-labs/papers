@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981454",
+ "concept_doi": "10.5281/zenodo.20716333",
+ "mirror": {
+  "status": "corrected",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20716334",
+   "doi": "10.5281/zenodo.20716334",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 0
+  },
+  {
+   "recid": "20716767",
+   "doi": "10.5281/zenodo.20716767",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 1
+  },
+  {
+   "recid": "22981454",
+   "doi": "10.5281/zenodo.22981454",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981454,
+  "recid": "22981454",
+  "conceptrecid": "20716333",
+  "doi": "10.5281/zenodo.22981454",
+  "conceptdoi": "10.5281/zenodo.20716333",
+  "created": "2026-09-26T21:07:52.925211+00:00",
+  "metadata": {
+   "title": "Coordination Topology as a Performance Variable: How Communication Structure, Fairness Geometry, Fault Propagation, Consensus Dynamics, and Latency Asymmetry Jointly Constrain Multi-Agent System Behavior",
+   "doi": "10.5281/zenodo.22981454",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>This version corrects two citation problems in the list of weakly connected sources on communication overhead. arXiv:2605.29612 (CONCAT) was withdrawn by its authors on 2026-09-22 because a potential issue in its repeated-run evaluation \"may have caused unintended prompt overlap across runs and affected the reported results\"; the synthesis now says so and no longer counts it as support. The same list cited the identifier 2605.25741, a paper on threat-aware trajectory planning for unmanned vehicles, where the passage fits arXiv:2605.26178 (ATOM: Instantiating Budget-Controllable Multi-Agent Collaboration via Nucleus-Electron Hierarchy); the citation now points there. The main synthesis is unchanged. Mathematical symbols that the previous PDF failed to render are now typeset. This version corrects specific citation errors found by an automated check and confirmed by hand; it has not had a full claim-by-claim audit. The full list of corrections is at the top of the PDF.</strong></p><p>Multi-agent systems (MAS) are typically designed by fixing a task objective and then selecting a coordination topology as an afterthought. This synthesis argues for inverting that priority: topology is not a passive scaffold but an active performance variable whose choice simultaneously determines convergence speed, fairness distribution, adversarial vulnerability, communication efficiency, and fault propagation dynamics. We draw on seven findings from recent cs.MA, cs.DC, and cs.NI preprints to construct a candidate heuristic framework, explicitly not a formal derivation, in which coordination topology interacts with four orthogonal system properties: (1) memory depth at each node, (2) the information-entropy budget of inter-agent messages, (3) the correction capacity available at topology boundaries, and (4) the latency of observation delivery. Each interaction produces a distinct failure mode that topology-agnostic design cannot anticipate. Specifically, we synthesize evidence that centralized topologies accelerate consensus but lock in fragmented conventions (<a href=\"https://arxiv.org/abs/2606.04197\">arXiv:2606.04197</a>), that linear pipelines become catastrophically compliant at scale but can be rescued by terminal correction stages (<a href=\"https://arxiv.org/abs/2606.12709\">arXiv:2606.12709</a>), that short interaction horizons outperform long ones in decentralized safety-critical scheduling (<a href=\"https://arxiv.org/abs/2606.13068\">arXiv:2606.13068</a>), that fairness-aware objectives require topological contention mechanisms to resist free-riding (<a href=\"https://arxiv.org/abs/2606.06162\">arXiv:2606.06162</a>), that communication entropy can be minimized without sacrificing task performance (<a href=\"https://arxiv.org/abs/2606.07200\">arXiv:2606.07200</a>), that proactive simulation of message propagation across the interaction graph reduces attack success more than reactive agent isolation (<a href=\"https://arxiv.org/abs/2606.12474\">arXiv:2606.12474</a>), and that observation delay degrades coordination in proportion to task dynamism (<a href=\"https://arxiv.org/abs/2605.26286\">arXiv:2605.26286</a>). The primary falsification path is a controlled topology-swap experiment holding all other parameters constant and measuring the four failure modes across centralized, ring, and fully-connected graphs. This is a heuristic reading of structurally distinct papers; the bridges named are mechanistic analogies, not shared formalisms. The entropy budget source (<a href=\"https://arxiv.org/abs/2606.07200\">arXiv:2606.07200</a>) is a weaker link than the remaining six and is treated as such throughout.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-16, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>Cited arXiv preprints:</strong> <a href=\"https://arxiv.org/abs/2605.26178\">arXiv:2605.26178</a>, <a href=\"https://arxiv.org/abs/2605.26286\">arXiv:2605.26286</a>, <a href=\"https://arxiv.org/abs/2605.29612\">arXiv:2605.29612</a>, <a href=\"https://arxiv.org/abs/2605.30802\">arXiv:2605.30802</a>, <a href=\"https://arxiv.org/abs/2606.04197\">arXiv:2606.04197</a>, <a href=\"https://arxiv.org/abs/2606.06162\">arXiv:2606.06162</a>, <a href=\"https://arxiv.org/abs/2606.06910\">arXiv:2606.06910</a>, <a href=\"https://arxiv.org/abs/2606.07200\">arXiv:2606.07200</a>, <a href=\"https://arxiv.org/abs/2606.07316\">arXiv:2606.07316</a>, <a href=\"https://arxiv.org/abs/2606.07487\">arXiv:2606.07487</a>, <a href=\"https://arxiv.org/abs/2606.07491\">arXiv:2606.07491</a>, <a href=\"https://arxiv.org/abs/2606.08701\">arXiv:2606.08701</a>, <a href=\"https://arxiv.org/abs/2606.10662\">arXiv:2606.10662</a>, <a href=\"https://arxiv.org/abs/2606.12474\">arXiv:2606.12474</a>, <a href=\"https://arxiv.org/abs/2606.12709\">arXiv:2606.12709</a>, <a href=\"https://arxiv.org/abs/2606.13068\">arXiv:2606.13068</a>, <a href=\"https://arxiv.org/abs/2606.13639\">arXiv:2606.13639</a></p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20716333"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_coordination-topology-as-a-performance-variable-how-communication_v3.pdf",
+    "size": 78986,
+    "checksum": "md5:264746efaaa3fd85d2fffc8785765f44"
+   }
+  ]
+ }
+}

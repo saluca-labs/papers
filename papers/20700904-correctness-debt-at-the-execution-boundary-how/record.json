@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/22981453",
+ "concept_doi": "10.5281/zenodo.20700904",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20700905",
+   "doi": "10.5281/zenodo.20700905",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 0
+  },
+  {
+   "recid": "20701371",
+   "doi": "10.5281/zenodo.20701371",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 1
+  },
+  {
+   "recid": "22981453",
+   "doi": "10.5281/zenodo.22981453",
+   "version": "3",
+   "publication_date": "2026-09-26",
+   "index": 2
+  }
+ ],
+ "latest": {
+  "id": 22981453,
+  "recid": "22981453",
+  "conceptrecid": "20700904",
+  "doi": "10.5281/zenodo.22981453",
+  "conceptdoi": "10.5281/zenodo.20700904",
+  "created": "2026-09-26T21:07:56.682384+00:00",
+  "metadata": {
+   "title": "Correctness Debt at the Execution Boundary: How Type-System Gaps, Semantic Ambiguity, Harness Lifecycle Debt, Format Divergence, and Verification Theater Jointly Define a Structural Deficit in Deployed Software Infrastructure",
+   "doi": "10.5281/zenodo.22981453",
+   "publication_date": "2026-09-26",
+   "description": "<p><strong>This version (2026-09-26) corrects a citation error found by an automated check and confirmed by hand against the arXiv abstracts. Version 2 cited the identifier 2607.07314, an unrelated federated-learning paper posted after this synthesis was drafted, for the quantum software debugging paper that notes quantum bugs \"often yield silent, incorrect outputs rather than explicit errors\". That paper is <a href=\"https://arxiv.org/abs/2606.07314\">arXiv:2606.07314</a> (QBugLM); all three citations are corrected, and its duplicate appearance in the list of papers dropped during selection is removed. The thesis is unchanged. This version has not had a full claim-by-claim audit. The full list of corrections is at the top of the PDF.</strong></p><p>Modern software infrastructure accumulates what we term <em>correctness debt</em>: a class of defects that are not random bugs but structural properties of the deployment pipeline itself, properties that testing and monitoring rarely catch because the failure mode is either silent, pre-runtime, or masked by a layer that was supposed to prevent it. This paper synthesizes five specific findings from recent cs.SE, cs.PL, and cs.AR preprints into a candidate reading of why correctness debt is growing faster than the tools meant to address it. The thesis is a <strong>heuristic reading, not a derivation</strong>: the five mechanisms are analogous in structure but do not share a single formal framework, and the analogy could be falsified by showing the mechanisms are causally independent in practice.</p><p>The five mechanisms are: (1) type systems that cannot enforce resource-ownership invariants at compile time, leaving cost-bearing values aliasable at runtime <a href=\"https://arxiv.org/abs/2606.04056\">arXiv:2606.04056</a>; (2) undefined behavior that executes silently in production C/C++ code, generating thousands of warnings even under routine desktop tasks <a href=\"https://arxiv.org/abs/2606.12064\">arXiv:2606.12064</a>; (3) numeric format proliferation across ML accelerators that produces silent divergence without a shared bit-exact reference <a href=\"https://arxiv.org/abs/2606.09686\">arXiv:2606.09686</a>; (4) SBOM tooling that cannot agree on what a <em>component</em> is, leaving supply-chain blind spots even when all tools are run <a href=\"https://arxiv.org/abs/2606.02442\">arXiv:2606.02442</a>; and (5) harness lifecycle debt in LLM-agent systems, where structural defects mask task-level error signals and make conventional monitoring unreliable <a href=\"https://arxiv.org/abs/2606.02494\">arXiv:2606.02494</a>.</p><p>The unifying structural pattern is <em>verification theater</em>: each layer nominally provides a correctness guarantee, but the guarantee is either non-enforceable, scope-limited, or defeated by the layer below it. The falsification path for the thesis is concrete: instrument a single production deployment with all five detection mechanisms simultaneously and measure whether the failure-mode categories are statistically independent, using a chi-squared test of co-occurrence with α = 0.05 as the threshold. If they cluster (reject independence), the structural-deficit framing is supported; if they are independent (fail to reject), the thesis reduces to five unrelated engineering problems.</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from an arXiv preprint corpus, originally drafted 2026-06-15, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not peer-reviewed.</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v3"
+   ],
+   "version": "3",
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 2,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20700904"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260926_correctness-debt-at-the-execution-boundary-how-type-system-gaps_v3.pdf",
+    "size": 74187,
+    "checksum": "md5:f2e04ffa0dbd8686d0ccc937e84f50fc"
+   }
+  ]
+ }
+}

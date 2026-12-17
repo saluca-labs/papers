@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20609604",
+ "concept_doi": "10.5281/zenodo.20608591",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20608592",
+   "doi": "10.5281/zenodo.20608592",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 0
+  },
+  {
+   "recid": "20609604",
+   "doi": "10.5281/zenodo.20609604",
+   "version": null,
+   "publication_date": "2026-06-09",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20609604,
+  "recid": "20609604",
+  "conceptrecid": "20608591",
+  "doi": "10.5281/zenodo.20609604",
+  "conceptdoi": "10.5281/zenodo.20608591",
+  "created": "2026-06-09T11:09:40.978786+00:00",
+  "metadata": {
+   "title": "Blanets, Axion Streams, and Compact Binary Populations: How AGN-Disk Planetary Bodies, Dark Matter Substructure, and Gravitational-Wave Catalogs Jointly Probe the Multi-Messenger Transient Sky",
+   "doi": "10.5281/zenodo.20609604",
+   "publication_date": "2026-06-09",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A candidate structural pattern emerges from three nominally separate lines of recent astrophysical inquiry: the tidal disruption of planetary-mass bodies (blanets) orbiting supermassive black holes in AGN disks, the rapid dilution and ultra-narrow spectral signatures of tidally disrupted axion minicluster streams in the Galactic halo, and the population-level inference of compact binary mergers from GWTC-5.0. **This is a heuristic reading, not a derivation.** The common thread is *transience under tidal disruption*: in each case, a gravitationally bound substructure is dismembered by a more massive object, and the observable signature is set not by the steady-state background but by the statistics of rare, recent disruption events. The mechanisms differ fundamentally — Kerr-spacetime tidal disruption, stellar-flyby disruption of self-gravitating scalar-field clumps, and dynamical assembly in dense stellar environments — and the analogy is statistical, not dynamical. The synthesis draws primarily on astro-ph.HE and astro-ph.GA sources, with supporting context from astro-ph.CO dark-matter and gravitational-wave papers. We argue that (1) blanet tidal disruption events (TDEs) produce multi-wavelength transients potentially distinguishable from stellar TDEs across SMBHs up to ~10^10 solar masses, with peak timescales of hours to months, though full distinguishability against AGN variability requires modelling beyond what the cited abstract establishes; (2) axion minicluster stream densities near the Solar circle are suppressed by factors up to ~10^−9 over Galactic timescales, making observable encounters dominated by rare, nearby, recent events rather than a persistent background, with stream linewidths reported as many orders of magnitude narrower than current haloscope bandwidths (the precise numerical value is not fully recoverable from the abstract as available to us); and (3) the GWTC-5.0 binary black hole population shows evidence for a rapidly-spinning hierarchical-merger subpopulation at two distinct mass scales, whose event-rate statistics similarly reflect rare dynamical assembly channels rather than a smooth background, with the spin inference dependent on population model assumptions. The falsification path common to all three claims is: a sufficiently large, well-characterised transient survey (optical/X-ray for blanet TDEs; haloscope cadence for axion streams; next-generation GW catalogs for BBH subpopulations) should either confirm or statistically exclude the rare-event-dominated interpretation against a null hypothesis of Poissonian steady-state emission. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.26749, 2605.27217, 2605.27226, 2605.27227, 2605.27230, 2605.27231, 2605.27301, 2605.27357, 2605.28005, 2605.29069, 2605.29187, 2605.30139, 2605.30175, 2605.30259, 2605.30548, 2605.31323, 2605.31600, 2606.06134, 2606.06410, 2606.06484, 2606.06884</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20608591"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260609_power-girl_rare-event-transients-blanets-axions-gravitational-waves_v2.pdf",
+    "size": 79684,
+    "checksum": "md5:cd561d8cea6081f3db27a5549a237839"
+   }
+  ]
+ }
+}

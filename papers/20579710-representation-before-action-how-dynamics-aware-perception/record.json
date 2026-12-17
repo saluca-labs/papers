@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20579991",
+ "concept_doi": "10.5281/zenodo.20579710",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20579711",
+   "doi": "10.5281/zenodo.20579711",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 0
+  },
+  {
+   "recid": "20579991",
+   "doi": "10.5281/zenodo.20579991",
+   "version": null,
+   "publication_date": "2026-06-07",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20579991,
+  "recid": "20579991",
+  "conceptrecid": "20579710",
+  "doi": "10.5281/zenodo.20579991",
+  "conceptdoi": "10.5281/zenodo.20579710",
+  "created": "2026-06-07T11:13:57.110241+00:00",
+  "metadata": {
+   "title": "Representation Before Action: How Dynamics-Aware Perception, Factored World Models, and Fine-Grained Instruction Alignment Jointly Determine Robot Policy Generalization",
+   "doi": "10.5281/zenodo.20579991",
+   "publication_date": "2026-06-07",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring bottleneck in robot learning is the gap between what a policy *sees* and what it needs to *do*. This synthesis argues — as a heuristic reading across complementary mechanisms, not a unified formal derivation — that three structurally distinct research threads converge on a single diagnostic: policy generalization fails not primarily because policies are underpowered, but because the representations fed into them are misaligned with the causal structure of manipulation. Drawing on cs.RO and eess.SY preprints from May–June 2026, we examine how DynaFLIP's simplex-volume alignment pushes motion understanding upstream into perception [corpus:arxiv:2605.30350], how World-Task Factorization's Bayesian model-evidence argument formalizes the asymmetry between environment priors and task intent [corpus:arxiv:2606.02027], and how FineVLA's fine-grained instruction supervision closes the gap between coarse goal-level language and execution-critical motor detail [corpus:arxiv:2605.27284]. We further consider how architecture-matched monitoring (SafeContract) reveals that failure signatures are representation-class-specific [corpus:arxiv:2605.28726] and how the CoP tactile representation achieves zero-shot sim-to-real transfer by preserving physics-grounded contact geometry [corpus:arxiv:2605.28812]. A weakly-connected extension to the temporal dimension — TempoVLA's speed-conditioned augmentation [corpus:arxiv:2606.06491] — is discussed in a dedicated addendum with appropriate hedging. The synthesis proposes that *representation specificity* — the degree to which an encoder captures action-relevant causal structure rather than static scene statistics — is a candidate organizing concept across these findings. A concrete falsification path for the synthesis-level claim: assemble a single system combining dynamics-aware encoding, world-task factorization, and fine-grained instruction alignment, and test it against a matched monolithic VLA baseline on the RoboWits mutation protocol [corpus:arxiv:2605.30326]. If the combined system does not outperform the monolithic baseline by more than the sum of individual gains would predict, the representation-specificity thesis as a unified lever is not supported. A component-level falsification path: train matched policies on DynaFLIP versus standard CLIP encoders under the RoboWits mutation protocol and measure performance degradation slope across geometry, material, and assembly mutations. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.27284, 2605.28726, 2605.28812, 2605.29091, 2605.30280, 2605.30326, 2605.30350, 2606.01478, 2606.02027, 2606.02562, 2606.06423, 2606.06491, 2606.06493</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20579710"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260607_cyborg_representation-specificity-robot-policy-generalization_v2.pdf",
+    "size": 66216,
+    "checksum": "md5:99a00e4c98c891ad6b216ca3e4cc0862"
+   }
+  ]
+ }
+}

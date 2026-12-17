@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20525991",
+ "concept_doi": "10.5281/zenodo.20525488",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525489",
+   "doi": "10.5281/zenodo.20525489",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20525991",
+   "doi": "10.5281/zenodo.20525991",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20525991,
+  "recid": "20525991",
+  "conceptrecid": "20525488",
+  "doi": "10.5281/zenodo.20525991",
+  "conceptdoi": "10.5281/zenodo.20525488",
+  "created": "2026-06-03T11:08:52.575284+00:00",
+  "metadata": {
+   "title": "Implicit Structure as the Bottleneck: How Representation Opacity, State Tracking Failure, and Evaluation Blindness Compound Across Long-Horizon Agentic Tasks",
+   "doi": "10.5281/zenodo.20525991",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A structural pattern emerges across several recent preprints in cs.AI and cs.LG: long-horizon agentic tasks systematically fail not because individual reasoning steps are wrong, but because the *implicit* structure underlying those tasks—information-acquisition sequences, analytical state dependencies, search tree topology, and behavioral configuration drift—is never made explicit enough for agents to track reliably. This paper synthesizes five to seven specific findings into a candidate thesis: **representation opacity is the primary bottleneck in long-horizon agentic performance, and making latent structure explicit—whether in search histories, analytical states, behavioral trajectories, or evaluation protocols—consistently yields measurable gains or reveals previously invisible failure modes.** We draw on findings from cs.AI and cs.LG preprints covering clinical decision simulation [corpus:arxiv:2606.02568], long-horizon data analysis [corpus:arxiv:2605.30434], explicit search-tree structure in reasoning [corpus:arxiv:2605.31492], behavioral trajectory tracking [corpus:arxiv:2606.02536], continual learning evaluation [corpus:arxiv:2606.02461], multi-hop question-answering routing [corpus:arxiv:2606.02488], and agentic tool use in personalized applications [corpus:arxiv:2606.02470]. This is a heuristic reading, not a derivation: the papers share no common formal framework, but they do share a common diagnostic pattern—implicit structure that agents cannot inspect causes degradation that outcome-only metrics cannot detect. The primary falsification path is concrete: take any two of these benchmarks, add an explicit structural annotation layer (parent pointers, state checksums, acquisition logs), and measure whether the performance gap between early and late task stages narrows. If it does not, the thesis reduces to a selection artifact. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.30434, 2605.31492, 2606.02461, 2606.02470, 2606.02488, 2606.02536, 2606.02568</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525488"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260603_amazo_implicit-structure-bottleneck-long-horizon-agentic-tasks_v2.pdf",
+    "size": 62818,
+    "checksum": "md5:b0c6d42d95ea50aeecaf12fb66f54e29"
+   }
+  ]
+ }
+}

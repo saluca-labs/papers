@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783667",
+ "concept_doi": "10.5281/zenodo.20783666",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20783667",
+   "doi": "10.5281/zenodo.20783667",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20783667,
+  "recid": "20783667",
+  "conceptrecid": "20783666",
+  "doi": "10.5281/zenodo.20783667",
+  "conceptdoi": "10.5281/zenodo.20783666",
+  "created": "2026-06-21T11:01:40.173664+00:00",
+  "metadata": {
+   "title": "Complexity as Curriculum: Structural Parallels and Disanalogies Across Algorithmic Information Theory, Metaheuristic Optimization, and Machine Learning",
+   "doi": "10.5281/zenodo.20783667",
+   "publication_date": "2026-06-21",
+   "description": "<p>This paper examines whether a coherent \"complexity-as-curriculum\" principle connects three bodies of work: (1) the diversification-to-intensification schedule in metaheuristic algorithms such as PSO and harmony search, (2) information-theoretic complexity measures for graph-structured networks, and (3) curriculum learning strategies proposed for quantum machine learning under resource constraints. Drawing exclusively on primary sources, we find that each domain exhibits a temporal or structural ordering along some gradient—exploration-to-exploitation in metaheuristics, information content in network complexity, and easy-to-hard task sequencing in quantum curriculum learning—but that the formal connections between these orderings are not established by the available evidence. The \"complexity-as-curriculum\" framing advanced here is a *heuristic reading* of these three literatures, not a derivation from any shared formal structure. Specifically, we show that the diversification-to-intensification schedule in PSO and harmony search is structurally analogous to, but not formally isomorphic with, curriculum learning's difficulty ordering; that algorithmic complexity of networks can distinguish real-world from random graphs but has not been tested as a curriculum signal; and that quantum curriculum learning extends classical curriculum techniques under quantum resource constraints without providing a unified resource-aware framework spanning arbitrary learning settings. We also examine why Byzantine-resilient distributed SGD and meta-mathematical unprovability results, while thematically adjacent, do not constitute components of a unified complexity-as-curriculum thesis. The paper's contribution is a precise mapping of where cross-domain analogies hold, where they break down, and what empirical tests would be required to strengthen them. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 0911.3482v5, 1003.1599v2, 2005.07866v1, 2407.02419v4, 2412.07151v1, 2504.04416v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20783666"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260620_complexity-as-curriculum-structural-parallels-and-disanalogi_v2.pdf",
+    "size": 74160,
+    "checksum": "md5:03078f89372fe8967dcf4f7280dfaa5b"
+   }
+  ]
+ }
+}

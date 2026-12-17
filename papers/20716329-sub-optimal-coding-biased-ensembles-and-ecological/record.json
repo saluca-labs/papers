@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20716765",
+ "concept_doi": "10.5281/zenodo.20716329",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20716330",
+   "doi": "10.5281/zenodo.20716330",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 0
+  },
+  {
+   "recid": "20716765",
+   "doi": "10.5281/zenodo.20716765",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20716765,
+  "recid": "20716765",
+  "conceptrecid": "20716329",
+  "doi": "10.5281/zenodo.20716765",
+  "conceptdoi": "10.5281/zenodo.20716329",
+  "created": "2026-06-16T11:09:03.221314+00:00",
+  "metadata": {
+   "title": "Sub-Optimal Coding, Biased Ensembles, and Ecological Stoichiometry: How Information Constraints, Network Topology, and Elemental Composition Jointly Shape Biological System Organization Across Scales",
+   "doi": "10.5281/zenodo.20716765",
+   "publication_date": "2026-06-16",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A recurring structural pattern appears across disparate levels of biological organization: biological systems do not occupy the full theoretical space available to them, and the specific sub-regions they do occupy carry mechanistic fingerprints of the constraints that shaped them. This synthesis proposes a candidate heuristic reading — explicitly not a derivation — that three independently motivated findings from recent q-bio preprints are consistent with a shared organizational principle: *biological systems are systematically offset from theoretical optima, and the geometry of that offset is informative about underlying constraints*. Specifically, we draw on findings from q-bio.MN, q-bio.PE, q-bio.GN, and q-bio.BM preprints spanning neuromuscular information transmission, Boolean network sampling bias, ecological interaction-strength distributions, elemental stoichiometry as a biosignature, autocatalytic network unification, tissue-graph counterfactuals, eco-evolutionary dynamics, and transcription-factor binding-site architecture. The Drosophila neuromuscular junction demonstrably fails to maximize information transmission [corpus:arxiv:2606.12712], Boolean network ensembles are systematically biased toward low-sensitivity functions under conventional sampling schemes [corpus:arxiv:2606.05196], and ecological communities occupy a skewed but structured region of interaction-strength space rather than a uniform one [corpus:arxiv:2605.17220]. Elemental stoichiometry of microbial metabolomes occupies a statistically distinct, heteroatom-enriched sub-region of chemical space [corpus:arxiv:2605.19252], and transcription-factor binding architectures are condition-dependent and compressible [corpus:arxiv:2605.19071]. Taken together, these findings are consistent with the candidate reading that *constraint geometry* — the shape of the occupied sub-space relative to the available space — may be a more informative descriptor of biological organization than proximity to any single theoretical optimum. The primary falsification path is direct: if uniform sampling of biological ensembles (correcting for parameterization bias) yields sensitivity distributions indistinguishable from information-maximizing predictions, the proposed offset-geometry framework collapses to a sampling artifact. We name this as a candidate structural pattern worth investigating, not a paradigm-level claim. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.17220, 2605.19071, 2605.19252, 2605.25523, 2605.29958, 2606.03071, 2606.05196, 2606.07372, 2606.08493, 2606.12573, 2606.12712</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20716329"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260616_beast-boy_constraint-geometry-fingerprints-biological-sub-optimal-occupancy_v2.pdf",
+    "size": 71005,
+    "checksum": "md5:bc00254115571548dacb8f53f84089f9"
+   }
+  ]
+ }
+}

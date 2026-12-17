@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20520098",
+ "concept_doi": "10.5281/zenodo.20519753",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20519754",
+   "doi": "10.5281/zenodo.20519754",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20520098",
+   "doi": "10.5281/zenodo.20520098",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20520098,
+  "recid": "20520098",
+  "conceptrecid": "20519753",
+  "doi": "10.5281/zenodo.20520098",
+  "conceptdoi": "10.5281/zenodo.20519753",
+  "created": "2026-06-03T04:07:35.760347+00:00",
+  "metadata": {
+   "title": "Predictive Geometry as Shared Substrate: How Behavioral Strategy, Neural Dimensionality, and Language Model Representations Converge on a Common Organizational Principle",
+   "doi": "10.5281/zenodo.20520098",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A cluster of recent findings across computational neuroscience, cognitive theory, and language model interpretability points toward a single, underexplored *candidate hypothesis*: the geometric organization of internal representations — not the particular substrate that instantiates them — may be a primary determinant of behavioral and computational competence. This synthesis draws on eight corpus sources spanning q-bio.NC and cs.CL to offer a heuristic reading (not a formal derivation) of what those sources, taken together, suggest: predictive representations in biological neural networks, artificial digital twins of sensory cortex, and large language models may share a common organizing principle — geometry shaped by behavioral regime, task constraint, and predictive horizon that encodes functional structure recoverable across substrates. Specifically, we synthesize evidence that (1) exploratory behavioral strategy produces spatially organized, transition-preserving representational geometry in predictive-coding agents, while exploitative strategy yields flatter, less structured manifolds [corpus:arxiv:2605.27929]; (2) digital twins of mouse V1 that better predict neural responses exhibit higher-dimensional, flatter eigenspectra — a geometric signature also reported in biological V1 [corpus:arxiv:2605.23122]; (3) sparse autoencoder decompositions of LLM intermediate layers recover semantic feature geometries that show encoding-model alignment with known cortical topography [corpus:arxiv:2605.23035]; (4) syntactic word-class structure emerges spontaneously from successor representations trained on language, with geometric organization that depends systematically on predictive horizon [corpus:arxiv:2605.24585]; (5) brain-LLM alignment tracks training-data composition rather than linguistic typology, with syntax-associated regions showing steeper degradation gradients than lexico-semantic regions [corpus:arxiv:2605.23032]; (6) object representational geometry in human cortex is dynamically remapped by contextual role, revealing that flexibility and invariance operate at different levels of the same system [corpus:arxiv:2605.23111]; and (7) efficient coding under resource constraint theoretically drives neural populations toward criticality and sloppiness — geometric signatures that are candidates for the mechanistic basis of the dimensionality patterns observed empirically, though the connection remains inferential [corpus:arxiv:2605.22598]. The synthesis thesis is offered as a heuristic reading: representational geometry may be a functional variable that bridges behavioral, neural, and artificial systems, and the geometry may be shaped by the predictive regime under which representations are acquired. The primary falsification path is: if exploratory and exploitative agents trained on identical transition statistics develop representations of equivalent geometric organization (measured by spatial structure preservation and manifold dimensionality), claim (1) fails; if a model with a steep eigenspectrum achieves equivalent neural prediction accuracy to a flat-eigenspectrum model under controlled architectural comparison, claim (2) fails; and if equivalent behavioral competence is achievable with representations of arbitrarily different geometry across all domains — that is, if geometry is epiphenomenal to function — the synthesis thesis fails in full. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.22598, 2605.23032, 2605.23035, 2605.23111, 2605.23122, 2605.24585, 2605.27929, 2605.28693, 2605.30882</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20519753"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260602_martian-manhunter_predictive-geometry-neural-llm-representational-convergence_v2.pdf",
+    "size": 74710,
+    "checksum": "md5:01a5e07d945496192b41a231f7235755"
+   }
+  ]
+ }
+}

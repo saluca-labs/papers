@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20701363",
+ "concept_doi": "10.5281/zenodo.20700900",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20700901",
+   "doi": "10.5281/zenodo.20700901",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 0
+  },
+  {
+   "recid": "20701363",
+   "doi": "10.5281/zenodo.20701363",
+   "version": null,
+   "publication_date": "2026-06-15",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20701363,
+  "recid": "20701363",
+  "conceptrecid": "20700900",
+  "doi": "10.5281/zenodo.20701363",
+  "conceptdoi": "10.5281/zenodo.20700900",
+  "created": "2026-06-15T11:10:08.975428+00:00",
+  "metadata": {
+   "title": "Decoding the Hubble Tension Ecosystem: How Spin-Encoded Merger Histories, Dark Matter Microphysics, Stochastic Gravitational-Wave Backgrounds, Supernovae Systematics, and Dark Energy Reconstruction Jointly Constrain the Post-Recombination Expansion History",
+   "doi": "10.5281/zenodo.20701363",
+   "publication_date": "2026-06-15",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>The persistent discrepancy between early- and late-Universe measurements of the Hubble constant — the so-called Hubble tension — has resisted resolution within the standard ΛCDM framework for over a decade. This synthesis argues that five recently reported findings, spanning astro-ph.CO and astro-ph.HE, collectively define a candidate multi-messenger diagnostic ecosystem capable of triangulating where ΛCDM breaks down: (1) the GWTC-5.0 gravitational-wave standard-siren measurement of H₀ = 71.0⁺⁹·⁰₋₇.₁ km s⁻¹ Mpc⁻¹ and its constraints on modified gravitational-wave propagation; (2) evidence from the GWTC-5.0 population catalog for hierarchical black hole mergers encoded in the effective spin distribution, which constrains dynamical formation environments including AGN disks; (3) the Pantheon+ supernovae result that progenitor age-dependent luminosity corrections shift the deceleration parameter monopole to positive values, suggesting a systematic that partially mimics dark energy; (4) the out-of-equilibrium axion dark matter model that claims to reconcile SH0ES and DESI H₀ values through late-Universe modifications at z ≲ 1; and (5) ultralight axion constraints from ACT/SPT/Planck CMB lensing that bound the fraction of fuzzy dark matter and thereby restrict the parameter space available to dark-matter-driven Hubble tension solutions. This is explicitly a heuristic reading, not a derivation: the five findings do not share a common formal structure but are linked by their joint sensitivity to the post-recombination expansion history and to the astrophysical environments that produce the gravitational-wave standard-siren population. The primary falsification path is concrete: if future LISA/Einstein Telescope standard-siren catalogs resolve H₀ to ≲ 2% and find a value inconsistent with both SH0ES and Planck at &gt;3σ, the axion late-Universe modification scenario is disfavored independently of supernovae systematics. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.26749, 2605.27217, 2605.27226, 2605.27227, 2605.27230, 2605.27301, 2605.30139, 2606.05479, 2606.06410, 2606.06884, 2606.09427, 2606.09650, 2606.12205, 2606.13369</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20700900"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260615_power-girl_hubble-tension-multimessenger-constraint-ecosystem_v2.pdf",
+    "size": 69730,
+    "checksum": "md5:6946b030718074034f6ca23bbf774002"
+   }
+  ]
+ }
+}

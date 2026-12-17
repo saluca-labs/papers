@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20716792",
+ "concept_doi": "10.5281/zenodo.20716369",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20716370",
+   "doi": "10.5281/zenodo.20716370",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 0
+  },
+  {
+   "recid": "20716792",
+   "doi": "10.5281/zenodo.20716792",
+   "version": null,
+   "publication_date": "2026-06-16",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20716792,
+  "recid": "20716792",
+  "conceptrecid": "20716369",
+  "doi": "10.5281/zenodo.20716792",
+  "conceptdoi": "10.5281/zenodo.20716369",
+  "created": "2026-06-16T11:09:57.788922+00:00",
+  "metadata": {
+   "title": "Structured Heterogeneity as a Design Constraint: How Resolution Agnosticism, Morphology Conditioning, Multimodal Fusion, Generative Augmentation, Manifold Correction, Amortized Optimization, and Channel-Mediated Dimensionality Reduction Jointly Define a Candidate Signal-Processing Vocabulary for Heterogeneous Biomedical and Engineering Inference",
+   "doi": "10.5281/zenodo.20716792",
+   "publication_date": "2026-06-16",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Deployed biomedical and engineering signal-processing systems face a shared structural adversary: **data heterogeneity**. Sources differ in spatial resolution, temporal sampling rate, sensor modality, demographic covariate distribution, lesion prevalence, and channel count. Classical pipelines respond by enforcing uniformity — rigid preprocessing, fixed input dimensions, single-modality streams — at the cost of discarding subject-specific information and accumulating computational overhead. A candidate alternative, suggested by a cluster of recent eess.IV, eess.SP, and eess.AS preprints, is to treat heterogeneity not as noise to be suppressed but as a structural feature to be encoded, conditioned upon, or corrected within the model itself. This paper offers a **heuristic reading** — not a derivation from a shared formalism — of six specific findings from that corpus as a candidate design vocabulary. The sources span fMRI foundation models [corpus:arxiv:2606.11500], cuffless blood-pressure estimation from PPG signals [corpus:arxiv:2606.11125], multimodal brain-tumor classification [corpus:arxiv:2606.11107], multi-channel speech separation with generative correction [corpus:arxiv:2606.09677], pre-layout signal-integrity design-space exploration [corpus:arxiv:2606.07463], synthetic-lesion augmentation for focal cortical dysplasia detection [corpus:arxiv:2606.07463v1], and channel-based dimensionality reduction for ideal observers in medical imaging [corpus:arxiv:2605.29415]. The thesis is that **four recurring mechanisms** — (1) resolution-agnostic or morphology-aware encoding, (2) covariate conditioning, (3) generative manifold correction, and (4) amortized or channel-mediated dimensionality reduction — constitute complementary responses to heterogeneity that can, in principle, be composed within a single system architecture. Whether they compose beneficially in practice is an open empirical question, not a finding of this paper. The primary falsification path is compositional: a controlled ablation that activates each mechanism independently and in combination on a shared heterogeneous benchmark should produce monotonically improving performance; if any mechanism degrades performance when added to another, the composability claim fails. All cited sources are preprints; none has completed peer review at the time of writing. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29415, 2606.07463, 2606.07463v1, 2606.09677, 2606.11107, 2606.11125, 2606.11500</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20716369"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260616_static-shock_structured-heterogeneity-biomedical-signal-processing-vocabulary_v2.pdf",
+    "size": 68522,
+    "checksum": "md5:fb561b2657b5223bdf9a924a8678a5aa"
+   }
+  ]
+ }
+}

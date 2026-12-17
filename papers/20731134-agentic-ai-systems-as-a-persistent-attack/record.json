@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20731628",
+ "concept_doi": "10.5281/zenodo.20731134",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20731135",
+   "doi": "10.5281/zenodo.20731135",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 0
+  },
+  {
+   "recid": "20731628",
+   "doi": "10.5281/zenodo.20731628",
+   "version": null,
+   "publication_date": "2026-06-17",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20731628,
+  "recid": "20731628",
+  "conceptrecid": "20731134",
+  "doi": "10.5281/zenodo.20731628",
+  "conceptdoi": "10.5281/zenodo.20731134",
+  "created": "2026-06-17T11:09:40.432935+00:00",
+  "metadata": {
+   "title": "Agentic AI Systems as a Persistent Attack Surface: How Memory Poisoning, Skill Injection, Trace Leakage, Delegation Opacity, Instruction Hierarchy Collapse, and Prompt Injection Jointly Define a Candidate Framework for Runtime Integrity Failure",
+   "doi": "10.5281/zenodo.20731628",
+   "publication_date": "2026-06-17",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Agentic AI systems — LLM-powered agents that plan, invoke tools, maintain persistent memory, and delegate to sub-agents — are being deployed in production at a pace that has outrun the security primitives available to protect them. This paper synthesizes seven recent findings from the cs.CR corpus to argue that agentic AI systems exhibit a structurally coherent runtime integrity attack surface that is qualitatively distinct from the attack surfaces of either traditional software or single-turn LLMs. The thesis is a heuristic reading, not a derivation: the seven findings share a common threat geometry — an adversary who can write to any writable interface (memory, skill documentation, trace output, prompt context, grammar constraints) can influence agent behavior without touching model weights or privileged code — but they do not share a single formal structure. The corpus sources span several sub-areas: multi-session memory poisoning and certified defenses [corpus:arxiv:2606.12703], graph-memory selection integrity and provenance-blind retrieval [corpus:arxiv:2606.12290], dynamic malicious skill injection via natural-language documentation [corpus:arxiv:2606.16287], procedural skill leakage through execution traces [corpus:arxiv:2606.10813], delegation-scoped attribution failure in audit infrastructure [corpus:arxiv:2606.09692], instruction hierarchy collapse and gravity-weighted preference optimization [corpus:arxiv:2606.10860], and a lifecycle-based synthesis of 247 papers on LLM agent security [corpus:arxiv:2606.10749]. The unifying observation is that every attack channel exploits the same structural feature: agentic systems grant behavioral authority to content that is written at runtime by principals of lower trust than the agent's operator. The falsification path for the central thesis is concrete: if a system enforces strict write-isolation between trust tiers at every runtime interface (memory, skill, trace, context, grammar), and if the attack surface shrinks proportionally, the thesis is supported; if high-severity attacks persist despite write-isolation, the thesis is not. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2606.09692, 2606.10749, 2606.10813, 2606.10860, 2606.12290, 2606.12703, 2606.12918, 2606.16287</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20731134"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260617_black-lightning_agentic-ai-runtime-integrity-attack-surface-framework_v2.pdf",
+    "size": 64284,
+    "checksum": "md5:4d4575d799cada0e9d57cfda3e99fd3d"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20526002",
+ "concept_doi": "10.5281/zenodo.20525502",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525503",
+   "doi": "10.5281/zenodo.20525503",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20526002",
+   "doi": "10.5281/zenodo.20526002",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20526002,
+  "recid": "20526002",
+  "conceptrecid": "20525502",
+  "doi": "10.5281/zenodo.20526002",
+  "conceptdoi": "10.5281/zenodo.20525502",
+  "created": "2026-06-03T11:09:14.686220+00:00",
+  "metadata": {
+   "title": "Electrically Tunable Chirality, Heralded Macroscopic States, and Superradiant Sensing: Optical Mode Engineering as a Unifying Thread in Quantum Photonics",
+   "doi": "10.5281/zenodo.20526002",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A structural pattern emerges across several recent preprints in quantum optics and photonics: the deliberate engineering of *optical mode structure*—spatial, polarization, temporal, and chiral degrees of freedom—as the primary handle for controlling quantum state generation, light–matter coupling, and sensing precision. This synthesis draws on six corpus papers spanning physics.optics and quant-ph, connecting (1) electrically switchable chirality in slow-light photonic-crystal waveguides [corpus:arxiv:2605.30047], (2) bright squeezed vacuum (BSV) as a driver for macroscopic quantum state preparation in matter [corpus:arxiv:2605.30224], (3) BSV-driven strong-field photon subtraction via above-threshold ionization [corpus:arxiv:2605.31160], (4) superradiant intensity-correlation LIDAR exploiting collective thermal-source emission [corpus:arxiv:2605.28378], (5) engineered random states achieving Heisenberg-limited metrology across exponential-dimensional Hilbert space [corpus:arxiv:2605.31442], and (6) security metrics for four-wave-mixing sources derived from interferometric field reconstruction [corpus:arxiv:2605.28695]. The thesis—advanced as a heuristic reading, not a derivation—is that these findings collectively suggest *optical mode structure* (chirality handedness, quadrature phase, photon-number distribution, spatial correlation order, and polarization coherence) as a tunable control knob that simultaneously governs state macroscopicity, directionality of coupling, sensing precision, and information-theoretic security. The falsification path is concrete: if the claimed mode-structure dependences are primary, then removing mode selectivity (e.g., replacing chiral coupling with achiral emission, replacing squeezed with coherent driving, replacing correlated multi-source LIDAR with single-source) should degrade each figure of merit in a predictable, mode-geometry-calculable way. The synthesis is bounded by abstract-only reading and does not claim a shared mathematical formalism across all six papers. The sixth paper [corpus:arxiv:2605.28695] connects to the thesis through a weaker bridge than the other five and is treated in a dedicated weakly-connected addendum subsection. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.28378, 2605.28695, 2605.28815, 2605.30013, 2605.30047, 2605.30224, 2605.30301, 2605.31160, 2605.31409, 2605.31442</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525502"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260603_dr-light_optical-mode-structure-quantum-photonics-control-knob_v2.pdf",
+    "size": 79206,
+    "checksum": "md5:5d773213d1664dcf9e0d274e62836128"
+   }
+  ]
+ }
+}

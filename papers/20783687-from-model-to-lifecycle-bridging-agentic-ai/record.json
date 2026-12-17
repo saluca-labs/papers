@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20783688",
+ "concept_doi": "10.5281/zenodo.20783687",
+ "mirror": {
+  "status": "current",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20783688",
+   "doi": "10.5281/zenodo.20783688",
+   "version": null,
+   "publication_date": "2026-06-21",
+   "index": 0
+  }
+ ],
+ "latest": {
+  "id": 20783688,
+  "recid": "20783688",
+  "conceptrecid": "20783687",
+  "doi": "10.5281/zenodo.20783688",
+  "conceptdoi": "10.5281/zenodo.20783687",
+  "created": "2026-06-21T11:02:14.601542+00:00",
+  "metadata": {
+   "title": "From Model to Lifecycle: Bridging Agentic AI Failure Modes and Governance Architecture for Trustworthy Deployment",
+   "doi": "10.5281/zenodo.20783688",
+   "publication_date": "2026-06-21",
+   "description": "<p>Agentic AI systems—large language models augmented with planning, tool use, memory, and long-horizon interaction—introduce failure modes that are distributed across multi-step autonomous trajectories rather than concentrated at a single decision point. This paper argues that these distributed failure modes create a structural mismatch with governance approaches that treat AI oversight as a point-in-time compliance exercise. Drawing on a set of recent preprints spanning agentic AI trustworthiness surveys, governance control stack architectures, sociotechnical analyses, and multi-agent anti-collusion frameworks, we identify a partial but meaningful *heuristic* bridge: lifecycle-spanning governance mechanisms—including staged rollouts, continuous auditing, drift detection, and capability-sensitive oversight—address the same temporal distribution of risk that agentic workflow taxonomies expose across perceive, plan, act, reflect, and learn stages. We further argue that the formal separation of safety/robustness from security/privacy as distinct trustworthiness dimensions in agentic AI research suggests governance frameworks may benefit from dimension-differentiated controls, though this structural proposal has not been empirically validated. We conclude by identifying the boundaries of the synthesis: the reviewed sources support conceptual overlap and motivate further investigation, but do not establish that stage-granular governance architectures are empirically superior to existing lifecycle frameworks for agentic AI specifically. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2307.03198v2, 2512.11931v1, 2601.00360v3, 2601.06064v1, 2604.03262v1, 2605.23989v1, 2605.27827v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 0,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20783687"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260621_from-model-to-lifecycle-bridging-agentic-ai-failure-modes-an_v2.pdf",
+    "size": 77364,
+    "checksum": "md5:c40c5f5ba6cd594b095811c7c5b5a886"
+   }
+  ]
+ }
+}

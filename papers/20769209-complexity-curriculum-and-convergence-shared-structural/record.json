@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20773149",
+ "concept_doi": "10.5281/zenodo.20769209",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20769210",
+   "doi": "10.5281/zenodo.20769210",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 0
+  },
+  {
+   "recid": "20773149",
+   "doi": "10.5281/zenodo.20773149",
+   "version": null,
+   "publication_date": "2026-06-20",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20773149,
+  "recid": "20773149",
+  "conceptrecid": "20769209",
+  "doi": "10.5281/zenodo.20773149",
+  "conceptdoi": "10.5281/zenodo.20769209",
+  "created": "2026-06-20T11:02:34.558701+00:00",
+  "metadata": {
+   "title": "Complexity, Curriculum, and Convergence: Shared Structural Tensions in Algorithmic Learning Systems",
+   "doi": "10.5281/zenodo.20773149",
+   "publication_date": "2026-06-20",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>Modern learning systems—spanning classical machine learning, quantum machine learning, and metaheuristic optimization—each grapple with a common structural tension: how to balance broad exploration of a solution space against focused exploitation of promising regions. This paper offers a **heuristic reading** of findings across four domains (metaheuristic algorithms, quantum circuit complexity, network information theory, and distributed learning) to identify where genuine structural parallels exist and, equally importantly, where apparent analogies break down under scrutiny. We establish that the diversification-intensification trade-off in metaheuristics such as Particle Swarm Optimization and Harmony Search is a well-characterised mechanism involving gradual reduction of randomness as search progresses. We document that complexity ratings in the Q-gen quantum circuit dataset operationalise difficulty via simulation time and gate statistics—an explicitly practical notion distinct from both circuit-depth complexity and algorithmic information content as used in network complexity theory. We further note that the network complexity measure 'medium articulation' peaks at intermediate connectivity, a structural property with no established connection to learning difficulty. We argue that while these parallels are suggestive, the sources do not support a unified complexity-theoretic account spanning these domains, and we identify the specific gaps that future work would need to close to make such a synthesis defensible. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 0911.3482v5, 1003.1599v2, 1609.04846v1, 2005.07866v1, 2407.02419v4, 2407.18697v2, 2503.12687v1, 2605.29944v1</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20769209"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260619_complexity-curriculum-and-convergence-shared-structural-tens_v2.pdf",
+    "size": 78719,
+    "checksum": "md5:2267b2e00862e3ade928bce8dc796d87"
+   }
+  ]
+ }
+}

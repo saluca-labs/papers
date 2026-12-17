@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20526020",
+ "concept_doi": "10.5281/zenodo.20525522",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20525523",
+   "doi": "10.5281/zenodo.20525523",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 0
+  },
+  {
+   "recid": "20526020",
+   "doi": "10.5281/zenodo.20526020",
+   "version": null,
+   "publication_date": "2026-06-03",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20526020,
+  "recid": "20526020",
+  "conceptrecid": "20525522",
+  "doi": "10.5281/zenodo.20526020",
+  "conceptdoi": "10.5281/zenodo.20525522",
+  "created": "2026-06-03T11:09:51.027906+00:00",
+  "metadata": {
+   "title": "Transient Chaos, Bifurcation Structure, and Emergent Computation: How Dynamical Instability Organizes Collective Behavior Across Coupled Systems",
+   "doi": "10.5281/zenodo.20526020",
+   "publication_date": "2026-06-03",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A structural pattern appears across several recent preprints in nonlinear dynamics and complex systems: transient dynamical instability — rather than asymptotic chaos or equilibrium synchronization — serves as the organizing substrate for collective behavior, computation, and pattern selection. This synthesis draws on six to eight findings from the nlin.AO, nlin.CD, and math.DS corpus to argue, as a *heuristic reading rather than a derivation*, that the interplay between bifurcation structure, finite-time Lyapunov instability, and network topology determines not just whether a system synchronizes, but *what it computes and how it patterns itself* during the approach to any attractor. Specific findings examined include: an exact analytical expression for transient maximum Lyapunov exponents (MLEs) in computation-capable networks [corpus:arxiv:2605.21174]; the role of higher-order hypergraph interactions in generating bistability and explosive synchronization transitions [corpus:arxiv:2605.24701]; dead-zone-induced phase drifting as a mechanism for flexible phase organization beyond classical Kuramoto dynamics [corpus:arxiv:2605.29167]; the finite-wavelength instability selecting spatial scale in adaptive transport networks [corpus:arxiv:2605.16130]; symmetry-breaking routes to high-dimensional extensive chaos in sparse neural networks [corpus:arxiv:2605.15872]; the bifurcation analysis of load imbalance in softmax mixture-of-experts routers [corpus:arxiv:2605.29121]; and the energetic characterization of transient clustering in aggregation-diffusion systems [corpus:arxiv:2605.30243]. The unifying claim is that the *transient regime before attractor settling* is where functional differentiation, spatial organization, and information processing are primarily encoded. The falsification path is explicit: if the MLE during transients in computation-capable networks were shown to be consistently negative (i.e., the hypothesized positive transient MLE is an artifact of the specific network class studied), the central thesis would be substantially weakened. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.07614, 2605.11713, 2605.15872, 2605.16130, 2605.17490, 2605.21174, 2605.24701, 2605.27058, 2605.28297, 2605.28997, 2605.29121, 2605.29167, 2605.29231, 2605.29323, 2605.30243, 2605.30432</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20525522"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260603_vibe_transient-chaos-bifurcation-emergent-computation-coupled-systems_v2.pdf",
+    "size": 67620,
+    "checksum": "md5:6aade5a3ff424e04f3cf518edb73f3fc"
+   }
+  ]
+ }
+}

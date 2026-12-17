@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "source": "https://zenodo.org/records/20745850",
+ "concept_doi": "10.5281/zenodo.20745546",
+ "mirror": {
+  "status": "revised",
+  "mode": "files",
+  "removed_detected": null
+ },
+ "versions": [
+  {
+   "recid": "20745547",
+   "doi": "10.5281/zenodo.20745547",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 0
+  },
+  {
+   "recid": "20745850",
+   "doi": "10.5281/zenodo.20745850",
+   "version": null,
+   "publication_date": "2026-06-18",
+   "index": 1
+  }
+ ],
+ "latest": {
+  "id": 20745850,
+  "recid": "20745850",
+  "conceptrecid": "20745546",
+  "doi": "10.5281/zenodo.20745850",
+  "conceptdoi": "10.5281/zenodo.20745546",
+  "created": "2026-06-18T11:02:47.491750+00:00",
+  "metadata": {
+   "title": "Amortized Inference as a Unifying Primitive: How Learned Optimization, Manifold-Constrained Generation, Resolution Agnosticism, Morphology Conditioning, and Dimensionality Reduction Jointly Define a Candidate Signal-Processing Framework for Efficient Medical and Engineering Inference",
+   "doi": "10.5281/zenodo.20745850",
+   "publication_date": "2026-06-18",
+   "description": "<p><strong>Version 2 — revised in response to an external structural review and an automated critique pass. See \"Response to Review\" appendix in the PDF for the change log.</strong></p><p>A structural pattern worth investigating has emerged across several recent preprints in signal processing, medical imaging, and audio engineering: the repeated replacement of iterative, instance-specific inference procedures with *amortized* or *one-pass* mechanisms that encode prior knowledge about signal structure directly into learned representations. This paper synthesizes five to seven specific findings from a corpus of recent eess.SP, eess.IV, and eess.AS preprints into a candidate framework centered on **amortized inference as a unifying primitive**. We argue — as a heuristic reading, not a derivation — that the computational and statistical gains reported across these disparate domains share a common structural logic: offline learning absorbs the cost of repeated search or standardization, while conditioning on physically meaningful covariates (morphology, demographics, resolution, modality) preserves the signal-relevant variation that generic preprocessing destroys. Specifically, we draw on: amortized neural optimization for signal integrity design space exploration [corpus:arxiv:2606.07463], MeanFlow-based one-step generative correction for speech separation [corpus:arxiv:2606.09677], resolution-agnostic voxel encoding for native fMRI [corpus:arxiv:2606.11500], demographic and morphology conditioning for cuffless blood pressure estimation from PPG signals [corpus:arxiv:2606.11125], multimodal gated fusion for brain tumor classification [corpus:arxiv:2606.11107], and synthetic lesion augmentation for focal cortical dysplasia detection under data scarcity [corpus:arxiv:2606.07381]. A seventh paper — conjugate-gradient channel construction for ideal observer approximation in image quality assessment [corpus:arxiv:2605.29415] — is retained in the corpus but treated as a weakly-connected addendum to the main thesis (see Section 3.5 and the Weakly-Connected Addendum). The falsification path for the central thesis is concrete: if amortized policies trained offline exhibit substantially worse out-of-distribution generalization than iterative black-box methods when tested on held-out channel contexts, the claimed efficiency–fidelity trade-off collapses and the framework reduces to a domain-specific engineering trick rather than a general principle. We identify this test and analogous tests for each sub-claim throughout the Synthesis section. ---</p><p><strong>Authorship:</strong> Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the date in the filename.</p><p><strong>Cited arXiv preprints:</strong> 2605.29415, 2606.07381, 2606.07463, 2606.09677, 2606.11107, 2606.11125, 2606.11500</p><p><strong>AI disclosure.</strong> This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.</p>",
+   "access_right": "open",
+   "creators": [
+    {
+     "name": "Saluca Agentic AI Research Team",
+     "affiliation": "Saluca LLC"
+    }
+   ],
+   "keywords": [
+    "AI-drafted synthesis",
+    "arXiv",
+    "preprint review",
+    "v2"
+   ],
+   "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+   },
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "communities": [
+    {
+     "id": "saluca"
+    }
+   ],
+   "relations": {
+    "version": [
+     {
+      "index": 1,
+      "is_last": true,
+      "parent": {
+       "pid_type": "recid",
+       "pid_value": "20745546"
+      }
+     }
+    ]
+   },
+   "notes": "This paper was AI-drafted by an internal multi-persona research agent over a curated arXiv corpus. It is not peer-reviewed. All cited works are listed by arXiv ID; readers should follow those links to verify claims against the primary preprints."
+  },
+  "files": [
+   {
+    "filename": "20260618_static-shock_amortized-inference-signal-processing-medical-engineering_v2.pdf",
+    "size": 69794,
+    "checksum": "md5:da9abaa740918ff8d4f80127868e233b"
+   }
+  ]
+ }
+}
